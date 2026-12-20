@@ -1,2 +1,2 @@
-// Nom provisoire : à remplacer quand le vrai nom sera choisi.
-export const NOM_APPLI = "Application food";
+// Nom en test (choisi par anaël le 20/12).
+export const NOM_APPLI = "Hopanier";

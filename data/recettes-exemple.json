@@ -1,259 +1,4648 @@
 [
   {
-    "slug": "pates-ail-huile-piment",
-    "titre": "Pâtes ail, huile et piment",
-    "description": "Le classique italien des fins de mois : quatre ingrédients, quinze minutes, et beaucoup de goût.",
+    "slug": "poulet-tikka-masala",
+    "titre": "Poulet tikka masala",
+    "description": "Du poulet mariné au yaourt et aux épices, mijoté dans une sauce tomate onctueuse aux noix de cajou.",
+    "origine": "indienne",
+    "difficulte": "moyen",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 30,
+    "portions": 4,
+    "cout_par_portion_euros": 2.1,
+    "regimes": [
+      "halal",
+      "sans_gluten"
+    ],
+    "credit_source": "@unesoeur_quicuisine",
+    "credit_source_url": "https://www.tiktok.com/@unesoeur_quicuisine/video/7478668704406883606",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 600,
+        "unite": "g"
+      },
+      {
+        "nom": "Yaourt nature",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "pot"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Gingembre en poudre",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curry en poudre",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Tomates concassées",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Noix de cajou",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "cl"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en morceaux. Mélange le yaourt avec la moitié des épices, du sel, du poivre, le concentré de tomate, l'ail haché et un trait de jus de citron.",
+      "Enrobe le poulet de cette marinade et laisse-le au frigo une heure.",
+      "Fais dorer le poulet à feu vif 10 à 15 minutes, puis mets-le de côté.",
+      "Dans la même poêle, fais fondre le beurre et revenir l'oignon émincé. Ajoute les tomates, le reste des épices, les noix de cajou et un peu de jus de citron, puis laisse cuire 10 minutes.",
+      "Mixe la sauce avec un verre d'eau pour la rendre lisse.",
+      "Remets le poulet dans la sauce, verse la crème, réchauffe quelques minutes et parsème de persil."
+    ]
+  },
+  {
+    "slug": "cheese-naan-poulet",
+    "titre": "Cheese naan au poulet",
+    "description": "Des petits pains à la poêle fourrés au poulet à la crème et au fromage qui file.",
+    "origine": "indienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 15,
+    "portions": 3,
+    "cout_par_portion_euros": 2.4,
+    "regimes": [
+      "halal"
+    ],
+    "credit_source": "@malcomsfood2",
+    "credit_source_url": "https://www.tiktok.com/@malcomsfood2/video/7398946171516898592",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 300,
+        "unite": "g"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curry en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Ail en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 10,
+        "unite": "cl"
+      },
+      {
+        "nom": "Fromage râpé",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Pâte à pizza",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "rouleau"
+      },
+      {
+        "nom": "Cheddar en tranches",
+        "rayon": "frais",
+        "quantite": 6,
+        "unite": "tranche"
+      },
+      {
+        "nom": "Mozzarella",
+        "rayon": "frais",
+        "quantite": 125,
+        "unite": "g"
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en petits dés et assaisonne-le avec le sel, le poivre, le paprika, le curry, l'ail et l'huile.",
+      "Fais-le cuire à la poêle, puis ajoute la crème et le fromage râpé et mélange.",
+      "Découpe la pâte à pizza en 6 morceaux. Pose sur chacun une tranche de cheddar, un peu de poulet à la crème et de la mozzarella.",
+      "Referme chaque morceau en pinçant bien les bords, puis aplatis-le avec la main.",
+      "Fais cuire les naans à la poêle environ 2 minutes de chaque côté, jusqu'à ce qu'ils soient dorés."
+    ]
+  },
+  {
+    "slug": "butter-chicken-express",
+    "titre": "Butter chicken express",
+    "description": "Une version rapide du butter chicken, prête en un quart d'heure, avec du fromage blanc pour l'onctuosité.",
+    "origine": "indienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 15,
+    "portions": 2,
+    "cout_par_portion_euros": 2.3,
+    "regimes": [
+      "halal",
+      "sans_gluten"
+    ],
+    "credit_source": "@totocuistot",
+    "credit_source_url": "https://www.tiktok.com/@totocuistot/video/7444613708073930006",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 2,
+        "unite": "filet"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Coriandre moulue",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Gingembre en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Piment en flocons",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Garam masala",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Coulis de tomate",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g",
+        "precision": "idéalement à l'huile d'olive, moins acide"
+      },
+      {
+        "nom": "Fromage blanc",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "c. à soupe",
+        "precision": "ou 1 yaourt grec"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 10,
+        "unite": "cl"
+      },
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 150,
+        "unite": "g",
+        "precision": "pour servir"
+      }
+    ],
+    "etapes": [
+      "Lance la cuisson du riz. Coupe le poulet en morceaux.",
+      "Fais fondre le beurre dans une poêle et fais-y revenir l'ail haché.",
+      "Ajoute le poulet et laisse-le dorer quelques minutes de chaque côté, puis saupoudre toutes les épices et mélange.",
+      "Verse le coulis de tomate, puis le fromage blanc, et remue jusqu'à obtenir une sauce lisse.",
+      "Ajoute la coriandre ciselée, le miel et la crème, mélange une dernière fois et sers avec le riz."
+    ]
+  },
+  {
+    "slug": "pates-poivron-speck-fromage-frais",
+    "titre": "Pâtes poivron, speck et fromage frais",
+    "description": "Un plat italien à petit prix : speck croustillant, poivron fondant et une sauce crémeuse au fromage frais.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 15,
+    "portions": 3,
+    "cout_par_portion_euros": 1.7,
+    "regimes": [],
+    "credit_source": "@micheleelorenzo",
+    "credit_source_url": "https://www.tiktok.com/@micheleelorenzo/video/7442659161827069206",
+    "ingredients": [
+      {
+        "nom": "Pâtes courtes",
+        "rayon": "epicerie",
+        "quantite": 240,
+        "unite": "g"
+      },
+      {
+        "nom": "Poivron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Speck",
+        "rayon": "boucherie",
+        "quantite": 100,
+        "unite": "g",
+        "precision": "ou jambon cru"
+      },
+      {
+        "nom": "Fromage frais",
+        "rayon": "frais",
+        "quantite": 80,
+        "unite": "g",
+        "precision": "robiola en Italie, type Saint Môret en France"
+      }
+    ],
+    "etapes": [
+      "Coupe le speck en lanières et fais-le dorer à la poêle jusqu'à ce qu'il soit croustillant, puis réserve-le.",
+      "Coupe le poivron en petits morceaux et fais-le revenir dans la même poêle.",
+      "Fais cuire les pâtes, en les égouttant un peu avant la fin, et garde une louche d'eau de cuisson.",
+      "Termine la cuisson des pâtes dans la poêle avec le poivron et l'eau de cuisson.",
+      "Coupe le feu, ajoute le fromage frais et mélange pour obtenir une sauce crémeuse. Parsème de speck et sers."
+    ]
+  },
+  {
+    "slug": "orecchiette-cremeuses-legumes",
+    "titre": "Orecchiette crémeuses aux légumes",
+    "description": "Des petites pâtes en sauce crémeuse et épicée, avec tomates, poivron, champignons et épinards.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 2.2,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@lifewithzee99",
+    "credit_source_url": "https://www.tiktok.com/@lifewithzee99/photo/7395812207163985158",
+    "ingredients": [
+      {
+        "nom": "Orecchiette",
+        "rayon": "epicerie",
+        "quantite": 350,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Tomates cerises",
+        "rayon": "fruits_legumes",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Tomates séchées",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Poivron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Courgette",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "rayon": "fruits_legumes",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Bouillon cube",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "facultatif, aux légumes pour rester végétarien"
+      },
+      {
+        "nom": "Herbes italiennes",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Piment en flocons",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      },
+      {
+        "nom": "Ail en poudre",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "cl"
+      },
+      {
+        "nom": "Sauce Alfredo",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "en bocal"
+      },
+      {
+        "nom": "Fromage râpé",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Épinards",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "poignée"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les orecchiette dans l'eau salée et garde un verre d'eau de cuisson.",
+      "Dans une grande poêle, fais fondre le beurre puis revenir l'ail et l'oignon hachés.",
+      "Ajoute les tomates cerises coupées en deux, les tomates séchées, le poivron et la courgette en lamelles, puis les champignons émincés.",
+      "Émiette le bouillon cube, ajoute toutes les épices, du sel et du poivre, et mélange bien.",
+      "Verse l'eau de cuisson, la crème et la sauce Alfredo, puis le fromage râpé, et laisse épaissir quelques minutes.",
+      "Ajoute les épinards et laisse-les fondre, puis mélange avec les pâtes et sers."
+    ]
+  },
+  {
+    "slug": "pinsa-pesto-mortadelle-mozzarella",
+    "titre": "Pinsa pesto, mortadelle et mozzarella",
+    "description": "Une pinsa romaine croustillante garnie de pesto, de mozzarella fondante et de fines tranches de mortadelle.",
     "origine": "italienne",
     "difficulte": "facile",
     "temps_preparation_min": 5,
     "temps_cuisson_min": 10,
     "portions": 2,
-    "cout_par_portion_euros": 0.6,
-    "regimes": ["vegetarien", "vegan", "halal", "casher", "sans_lactose"],
+    "cout_par_portion_euros": 3.2,
+    "regimes": [],
+    "credit_source": "@kitcheneatt",
+    "credit_source_url": "https://www.tiktok.com/@kitcheneatt/video/7382148136074005793",
     "ingredients": [
-      { "nom": "Spaghetti", "rayon": "epicerie", "quantite": 200, "unite": "g" },
-      { "nom": "Ail", "rayon": "fruits_legumes", "quantite": 3, "unite": "gousse" },
-      { "nom": "Huile d'olive", "rayon": "epicerie", "quantite": 4, "unite": "c. à soupe" },
-      { "nom": "Piment séché", "rayon": "epicerie", "quantite": 1, "unite": "pincée" },
-      { "nom": "Persil", "rayon": "fruits_legumes", "quantite": 1, "unite": "poignée", "precision": "facultatif" }
+      {
+        "nom": "Base de pinsa",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "ou pâte à pizza"
+      },
+      {
+        "nom": "Pesto",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Mozzarella",
+        "rayon": "frais",
+        "quantite": 125,
+        "unite": "g"
+      },
+      {
+        "nom": "Mortadelle",
+        "rayon": "boucherie",
+        "quantite": 80,
+        "unite": "g"
+      }
     ],
     "etapes": [
-      "Fais cuire les pâtes dans une grande casserole d'eau salée.",
-      "Pendant ce temps, coupe l'ail en fines lamelles.",
-      "Fais chauffer l'huile à feu doux avec l'ail et le piment, sans laisser l'ail brunir.",
-      "Égoutte les pâtes en gardant un petit verre d'eau de cuisson.",
-      "Mélange les pâtes avec l'huile parfumée et un peu d'eau de cuisson, ajoute le persil et sers."
+      "Préchauffe le four à 230 °C.",
+      "Étale le pesto sur la base de pinsa.",
+      "Fais-la cuire 8 à 10 minutes, jusqu'à ce que les bords soient dorés.",
+      "À la sortie du four, ajoute la mozzarella déchirée et les tranches de mortadelle, puis sers aussitôt."
     ]
   },
   {
-    "slug": "tortilla-de-patatas",
-    "titre": "Tortilla de patatas",
-    "description": "L'omelette espagnole épaisse aux pommes de terre, à manger chaude ou froide le lendemain.",
-    "origine": "espagnole",
-    "difficulte": "moyen",
-    "temps_preparation_min": 10,
-    "temps_cuisson_min": 25,
+    "slug": "pates-pesto-burrata",
+    "titre": "Pâtes pesto et burrata",
+    "description": "La recette des soirs de flemme : des pâtes nappées de pesto crémeux, avec une burrata entière par-dessus.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 2,
+    "temps_cuisson_min": 12,
+    "portions": 2,
+    "cout_par_portion_euros": 2.8,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@food_lounge_",
+    "credit_source_url": "https://www.tiktok.com/@food_lounge_/video/7532806057203174678",
+    "ingredients": [
+      {
+        "nom": "Mafaldine",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "ou d'autres pâtes"
+      },
+      {
+        "nom": "Pesto",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Crème fraîche épaisse",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Burrata",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "pièce",
+        "precision": "petites, une par assiette"
+      },
+      {
+        "nom": "Parmesan",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les pâtes et garde un peu d'eau de cuisson.",
+      "Dans une poêle, fais chauffer le pesto avec un petit peu d'eau de cuisson.",
+      "Ajoute la crème et mélange pour obtenir une sauce lisse.",
+      "Mets les pâtes égouttées dans la sauce et remue bien.",
+      "Sers dans les assiettes, pose une burrata sur chacune, avec un filet d'huile d'olive et du parmesan."
+    ]
+  },
+  {
+    "slug": "pates-cremeuses-pesto-tomates-cerises",
+    "titre": "Pâtes crémeuses au pesto et tomates cerises",
+    "description": "Une sauce crème et pesto relevée d'une pointe de piment, avec des tomates cerises qui éclatent en bouche.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 15,
     "portions": 4,
-    "cout_par_portion_euros": 0.9,
-    "regimes": ["vegetarien", "halal", "casher", "sans_gluten", "sans_lactose"],
+    "cout_par_portion_euros": 1.7,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@sophia.elms",
+    "credit_source_url": "https://www.tiktok.com/@sophia.elms/video/7556310559235362079",
     "ingredients": [
-      { "nom": "Pommes de terre", "rayon": "fruits_legumes", "quantite": 500, "unite": "g" },
-      { "nom": "Œufs", "rayon": "frais", "quantite": 6, "unite": "pièce" },
-      { "nom": "Oignon", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Huile d'olive", "rayon": "epicerie", "quantite": 6, "unite": "c. à soupe" }
+      {
+        "nom": "Pâtes courtes",
+        "rayon": "epicerie",
+        "quantite": 340,
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Tomates cerises",
+        "rayon": "fruits_legumes",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Pesto",
+        "rayon": "epicerie",
+        "quantite": 120,
+        "unite": "g"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 25,
+        "unite": "cl"
+      },
+      {
+        "nom": "Piment en flocons",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Ail en poudre",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Oignon en poudre",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Parmesan",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Basilic",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée",
+        "precision": "facultatif"
+      }
     ],
     "etapes": [
-      "Épluche et coupe les pommes de terre en fines tranches, émince l'oignon.",
-      "Fais-les cuire doucement 15 minutes dans l'huile, à couvert, jusqu'à ce qu'elles soient tendres.",
-      "Bats les œufs avec du sel, ajoute les pommes de terre égouttées et mélange.",
-      "Verse dans la poêle chaude et laisse cuire 5 minutes à feu moyen.",
-      "Retourne la tortilla à l'aide d'une assiette et cuis encore 3 minutes."
+      "Fais cuire les pâtes dans l'eau salée et garde un demi-verre d'eau de cuisson.",
+      "Pendant ce temps, fais chauffer l'huile dans une poêle et fais revenir les tomates cerises entières avec l'ail haché 5 à 7 minutes, jusqu'à ce que leur peau éclate.",
+      "Baisse le feu, ajoute le pesto, la crème, le piment, l'ail et l'oignon en poudre et du poivre, puis laisse frémir 3 à 4 minutes.",
+      "Ajoute les pâtes et un peu d'eau de cuisson pour bien les enrober.",
+      "Sale si besoin et sers avec le parmesan râpé et le basilic."
     ]
   },
   {
-    "slug": "dal-lentilles-corail",
-    "titre": "Dal de lentilles corail",
-    "description": "Un plat indien réconfortant, crémeux sans crème, qui coûte presque rien.",
+    "slug": "carbonara-lardons-volaille",
+    "titre": "Carbonara aux lardons de volaille",
+    "description": "La vraie carbonara sans crème, en version sans porc avec des lardons de volaille.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 12,
+    "portions": 2,
+    "cout_par_portion_euros": 1.5,
+    "regimes": [
+      "halal"
+    ],
+    "credit_source": "@ammey.food",
+    "credit_source_url": "https://www.tiktok.com/@ammey.food/video/7505808690453368086",
+    "ingredients": [
+      {
+        "nom": "Spaghetti",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Lardons de volaille",
+        "rayon": "boucherie",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "pièce",
+        "precision": "seulement les jaunes"
+      },
+      {
+        "nom": "Parmesan",
+        "rayon": "frais",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Poivre noir",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les spaghetti al dente.",
+      "Fais dorer les lardons dans une poêle bien chaude, sans huile. Retire-les et garde leur graisse.",
+      "Dans un bol, fouette les jaunes avec le parmesan râpé et beaucoup de poivre.",
+      "Ajoute la graisse des lardons et un peu d'eau de cuisson, et fouette pour obtenir une crème.",
+      "Verse les spaghetti bien chauds dans le bol, ajoute les lardons et mélange. Goûte et sale seulement si besoin."
+    ]
+  },
+  {
+    "slug": "carbonara-traditionnelle",
+    "titre": "Carbonara traditionnelle",
+    "description": "La recette romaine : pancetta, jaunes d'œufs, pecorino et parmesan, sans une goutte de crème.",
+    "origine": "italienne",
+    "difficulte": "moyen",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 12,
+    "portions": 4,
+    "cout_par_portion_euros": 2.0,
+    "regimes": [],
+    "credit_source": "@seizemay",
+    "credit_source_url": "https://www.tiktok.com/@seizemay/video/7173741628534836486",
+    "ingredients": [
+      {
+        "nom": "Linguine",
+        "rayon": "epicerie",
+        "quantite": 320,
+        "unite": "g"
+      },
+      {
+        "nom": "Pancetta",
+        "rayon": "boucherie",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 5,
+        "unite": "pièce",
+        "precision": "seulement les jaunes"
+      },
+      {
+        "nom": "Pecorino",
+        "rayon": "frais",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Parmesan",
+        "rayon": "frais",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Poivre noir",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les linguine dans l'eau peu salée, le fromage et la pancetta salent déjà.",
+      "Coupe la pancetta en dés et fais-la dorer à la poêle à feu moyen, sans matière grasse.",
+      "Fouette les jaunes avec le pecorino et le parmesan râpés et le poivre, en ajoutant un peu d'eau de cuisson.",
+      "Hors du feu, verse les pâtes égouttées dans la poêle avec la pancetta, puis la crème d'œufs, et mélange vite pour que la sauce nappe sans cuire en omelette.",
+      "Sers aussitôt avec un tour de poivre."
+    ]
+  },
+  {
+    "slug": "dahl-lentilles-corail",
+    "titre": "Dahl de lentilles corail",
+    "description": "Un plat indien complet et réconfortant, à base de lentilles corail, de tomates et de lait de coco.",
     "origine": "indienne",
     "difficulte": "facile",
     "temps_preparation_min": 10,
-    "temps_cuisson_min": 20,
-    "portions": 4,
-    "cout_par_portion_euros": 0.7,
-    "regimes": ["vegetarien", "vegan", "halal", "casher", "sans_gluten", "sans_lactose", "leger"],
+    "temps_cuisson_min": 25,
+    "portions": 3,
+    "cout_par_portion_euros": 1.0,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@plansennord",
+    "credit_source_url": "https://www.tiktok.com/@plansennord/video/7189301449778564358",
     "ingredients": [
-      { "nom": "Lentilles corail", "rayon": "epicerie", "quantite": 250, "unite": "g" },
-      { "nom": "Lait de coco", "rayon": "epicerie", "quantite": 200, "unite": "ml" },
-      { "nom": "Tomates concassées", "rayon": "epicerie", "quantite": 400, "unite": "g" },
-      { "nom": "Oignon", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Curry en poudre", "rayon": "epicerie", "quantite": 2, "unite": "c. à café" },
-      { "nom": "Riz basmati", "rayon": "epicerie", "quantite": 250, "unite": "g", "precision": "pour servir" }
+      {
+        "nom": "Lentilles corail",
+        "rayon": "epicerie",
+        "quantite": 160,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Tomates concassées",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Lait de coco",
+        "rayon": "epicerie",
+        "quantite": 25,
+        "unite": "cl"
+      },
+      {
+        "nom": "Bouillon cube",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "aux légumes pour rester végétarien"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Garam masala",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 150,
+        "unite": "g",
+        "precision": "pour servir, facultatif"
+      }
     ],
     "etapes": [
-      "Fais revenir l'oignon émincé avec le curry dans un filet d'huile.",
-      "Ajoute les lentilles rincées, les tomates et 500 ml d'eau.",
-      "Laisse mijoter 20 minutes en remuant de temps en temps.",
-      "Verse le lait de coco, sale et sers avec du riz."
+      "Émince l'oignon et rince les lentilles à l'eau froide.",
+      "Fais revenir l'oignon dans l'huile avec l'ail, les épices et une pincée de sel. Si tu n'as que du curcuma, ça suffit.",
+      "Ajoute les lentilles, le lait de coco, les tomates, 25 cl d'eau et le bouillon cube émietté.",
+      "Laisse mijoter 20 minutes en remuant de temps en temps, jusqu'à ce que le dahl soit épais.",
+      "Sers avec du riz, du pain ou un naan. C'est encore meilleur réchauffé le lendemain."
     ]
   },
   {
-    "slug": "riz-saute-aux-oeufs",
-    "titre": "Riz sauté aux œufs",
-    "description": "La meilleure façon d'utiliser le riz de la veille, à la façon chinoise.",
+    "slug": "nouilles-sautees-pak-choi",
+    "titre": "Nouilles sautées au pak choï",
+    "description": "Un plat chinois express avec un paquet de nouilles, un pak choï et une sauce soja bien parfumée.",
     "origine": "chinoise",
     "difficulte": "facile",
-    "temps_preparation_min": 5,
+    "temps_preparation_min": 10,
     "temps_cuisson_min": 10,
-    "portions": 2,
-    "cout_par_portion_euros": 0.8,
-    "regimes": ["vegetarien", "halal", "casher", "sans_lactose"],
+    "portions": 1,
+    "cout_par_portion_euros": 1.8,
+    "regimes": [
+      "vegetarien",
+      "sans_lactose"
+    ],
+    "credit_source": "@lerizjaune",
+    "credit_source_url": "https://www.tiktok.com/@lerizjaune/video/7314723481189502241",
     "ingredients": [
-      { "nom": "Riz cuit", "rayon": "epicerie", "quantite": 400, "unite": "g", "precision": "de la veille" },
-      { "nom": "Œufs", "rayon": "frais", "quantite": 3, "unite": "pièce" },
-      { "nom": "Petits pois surgelés", "rayon": "surgeles", "quantite": 100, "unite": "g" },
-      { "nom": "Oignon nouveau", "rayon": "fruits_legumes", "quantite": 2, "unite": "pièce" },
-      { "nom": "Sauce soja", "rayon": "epicerie", "quantite": 2, "unite": "c. à soupe" }
+      {
+        "nom": "Nouilles chinoises",
+        "rayon": "epicerie",
+        "quantite": 120,
+        "unite": "g"
+      },
+      {
+        "nom": "Pak choï",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 2.5,
+        "unite": "c. à soupe",
+        "precision": "claire"
+      },
+      {
+        "nom": "Sauce soja noire",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sauce huître",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "ou sauce végétarienne aux champignons"
+      },
+      {
+        "nom": "Huile de sésame",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Oignon nouveau",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "facultatif"
+      }
     ],
     "etapes": [
-      "Fais chauffer une grande poêle avec un peu d'huile à feu vif.",
-      "Brouille les œufs rapidement, puis mets-les de côté.",
-      "Fais sauter le riz et les petits pois 5 minutes.",
-      "Remets les œufs, ajoute la sauce soja et l'oignon nouveau émincé, mélange et sers."
+      "Lave le pak choï et coupe-le en tronçons d'un centimètre et demi. Émince le demi-oignon et hache l'ail.",
+      "Dans un bol, mélange les deux sauces soja, la sauce huître, 4 cuillères à soupe d'eau, l'huile de sésame et du poivre.",
+      "Fais cuire les nouilles selon le paquet, égoutte-les et passe-les vite sous l'eau froide.",
+      "Dans une poêle chaude avec l'huile, fais sauter l'ail et l'oignon 20 secondes, puis le pak choï 3 à 4 minutes.",
+      "Ajoute les nouilles et la sauce, et remue sans arrêt jusqu'à ce que la sauce soit absorbée. Parsème d'oignon nouveau."
     ]
   },
   {
-    "slug": "borani-banjan",
-    "titre": "Borani banjan",
-    "description": "Aubergines fondantes à la tomate et sauce yaourt à l'ail, un grand classique afghan.",
-    "origine": "afghane",
+    "slug": "one-pot-pasta-tomate-mozza",
+    "titre": "One pot pasta tomate-mozza",
+    "description": "Tout cuit dans la même poêle : les pâtes absorbent la sauce tomate et deviennent ultra crémeuses avec la mozzarella.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 20,
+    "portions": 2,
+    "cout_par_portion_euros": 1.6,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@papillonmignon",
+    "credit_source_url": "https://www.tiktok.com/@papillonmignon/video/7332445135172586785",
+    "ingredients": [
+      {
+        "nom": "Pâtes courtes",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Tomates cerises",
+        "rayon": "fruits_legumes",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 10,
+        "unite": "cl"
+      },
+      {
+        "nom": "Mozzarella",
+        "rayon": "frais",
+        "quantite": 125,
+        "unite": "g"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Ail en poudre",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Basilic",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Émince finement l'oignon et fais-le dorer 5 minutes dans l'huile.",
+      "Ajoute les tomates cerises, le sel, le poivre, les herbes et l'ail, et laisse cuire 4 minutes.",
+      "Ajoute le concentré de tomate, la crème et les pâtes crues, puis verse juste assez d'eau pour les couvrir.",
+      "Laisse cuire une dizaine de minutes en remuant, jusqu'à ce que les pâtes soient cuites et l'eau absorbée.",
+      "Ajoute une bonne partie de la mozzarella, laisse fondre 2 minutes et mélange. Sers avec le reste de mozzarella, un filet d'huile et du basilic."
+    ]
+  },
+  {
+    "slug": "tortilla-de-patata",
+    "titre": "Tortilla de patata",
+    "description": "L'omelette espagnole aux pommes de terre et à l'oignon, parfaite avec une salade.",
+    "origine": "espagnole",
     "difficulte": "moyen",
     "temps_preparation_min": 15,
     "temps_cuisson_min": 30,
-    "portions": 3,
-    "cout_par_portion_euros": 1.3,
-    "regimes": ["vegetarien", "halal", "sans_gluten"],
+    "portions": 4,
+    "cout_par_portion_euros": 0.9,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@guillauminetherond",
+    "credit_source_url": "https://www.tiktok.com/@guillauminetherond/video/7351811759163903265",
     "ingredients": [
-      { "nom": "Aubergines", "rayon": "fruits_legumes", "quantite": 2, "unite": "pièce" },
-      { "nom": "Tomates concassées", "rayon": "epicerie", "quantite": 400, "unite": "g" },
-      { "nom": "Yaourt nature", "rayon": "frais", "quantite": 250, "unite": "g" },
-      { "nom": "Ail", "rayon": "fruits_legumes", "quantite": 2, "unite": "gousse" },
-      { "nom": "Menthe séchée", "rayon": "epicerie", "quantite": 1, "unite": "c. à café" },
-      { "nom": "Curcuma", "rayon": "epicerie", "quantite": 1, "unite": "c. à café" }
+      {
+        "nom": "Pommes de terre",
+        "rayon": "fruits_legumes",
+        "quantite": 5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 6,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "gros"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 5,
+        "unite": "c. à soupe"
+      }
     ],
     "etapes": [
-      "Coupe les aubergines en rondelles et fais-les dorer des deux côtés à la poêle avec de l'huile.",
-      "Ajoute les tomates et le curcuma, couvre et laisse mijoter 20 minutes.",
-      "Mélange le yaourt avec l'ail écrasé, la menthe et une pincée de sel.",
-      "Étale la sauce yaourt dans le plat, dépose les aubergines par-dessus et sers avec du pain."
+      "Épluche les pommes de terre et coupe-les en lamelles fines, d'environ 2 mm. Émince l'oignon.",
+      "Fais revenir l'oignon dans une bonne quantité d'huile, ajoute les pommes de terre et laisse-les dorer, puis couvre 5 à 10 minutes pour finir la cuisson.",
+      "Écrase-les grossièrement avec une cuillère.",
+      "Bats les œufs avec du sel et du poivre dans un grand saladier et ajoute les pommes de terre.",
+      "Verse le tout dans la poêle huilée et fais cuire quelques minutes à feu moyen.",
+      "Quand les bords sont pris, retourne la tortilla à l'aide d'une assiette, laisse cuire encore quelques minutes et sers."
     ]
   },
   {
-    "slug": "oyakodon",
-    "titre": "Oyakodon",
-    "description": "Bol de riz japonais au poulet et à l'œuf mollet, prêt en moins d'une demi-heure.",
+    "slug": "chakchouka-une-poele",
+    "titre": "Chakchouka en une poêle",
+    "description": "Des œufs cuits dans une sauce tomate et poivron bien épicée, avec du yaourt frais et de la feta par-dessus.",
+    "origine": "maghrebine",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 35,
+    "portions": 2,
+    "cout_par_portion_euros": 1.6,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@laurenbouffe",
+    "credit_source_url": "https://www.tiktok.com/@laurenbouffe/video/7231950802812767514",
+    "ingredients": [
+      {
+        "nom": "Poivron rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Coriandre moulue",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika fumé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Vin blanc",
+        "rayon": "epicerie",
+        "quantite": 5,
+        "unite": "cl",
+        "precision": "facultatif, ou un peu d'eau"
+      },
+      {
+        "nom": "Tomates concassées",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g"
+      },
+      {
+        "nom": "Origan séché",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Laurier",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Yaourt grec",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Feta",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Pain",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "tranche",
+        "precision": "pour servir"
+      }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon émincé 5 minutes dans l'huile à feu moyen.",
+      "Quand il colore, ajoute le poivron en lamelles et les épices, puis verse le vin blanc et laisse mijoter 5 à 8 minutes.",
+      "Ajoute les tomates, un peu d'eau, l'origan, le laurier, le sucre, du sel et du poivre, et laisse mijoter 15 minutes.",
+      "Creuse deux trous dans la sauce et casse un œuf dans chacun.",
+      "Laisse cuire à feu doux jusqu'à ce que le blanc soit pris et que le jaune reste coulant.",
+      "Garnis de yaourt grec, de feta émiettée et de persil, et sers avec du pain grillé."
+    ]
+  },
+  {
+    "slug": "taboule-libanais",
+    "titre": "Taboulé libanais",
+    "description": "Le vrai taboulé : beaucoup de persil et de menthe, un peu de boulgour, des tomates et du citron.",
+    "origine": "libanaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 0,
+    "portions": 4,
+    "cout_par_portion_euros": 1.3,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@cookwithbash",
+    "credit_source_url": "https://www.tiktok.com/@cookwithbash/video/7485018723095481622",
+    "ingredients": [
+      {
+        "nom": "Persil plat",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "botte"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte",
+        "precision": "petite"
+      },
+      {
+        "nom": "Boulgour fin",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Tomates",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce",
+        "precision": "fermes"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "jaune, rouge ou nouveau"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sumac",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Rince le boulgour et laisse-le gonfler 15 minutes dans un peu d'eau froide ou de jus de citron.",
+      "Lave le persil, retire les tiges et hache les feuilles le plus finement possible. Fais pareil avec la menthe.",
+      "Cisèle l'oignon et coupe les tomates en tout petits dés.",
+      "Mets tout dans un saladier avec le boulgour égoutté et le jus du citron.",
+      "Ajoute l'huile, du sel, du poivre et le sumac, mélange et goûte pour ajuster. Un peu de zeste de citron à la fin, c'est parfait."
+    ]
+  },
+  {
+    "slug": "saumon-teriyaki",
+    "titre": "Saumon teriyaki",
+    "description": "Des dés de saumon laqués dans une sauce sucrée-salée, servis avec du riz et de l'avocat.",
     "origine": "japonaise",
     "difficulte": "facile",
     "temps_preparation_min": 10,
     "temps_cuisson_min": 15,
     "portions": 2,
-    "cout_par_portion_euros": 1.9,
-    "regimes": ["sans_lactose", "prise_de_masse"],
+    "cout_par_portion_euros": 3.9,
+    "regimes": [
+      "halal",
+      "casher",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@unzestepourdeux",
+    "credit_source_url": "https://www.tiktok.com/@unzestepourdeux/video/7299136115733204256",
     "ingredients": [
-      { "nom": "Cuisses de poulet désossées", "rayon": "boucherie", "quantite": 300, "unite": "g" },
-      { "nom": "Œufs", "rayon": "frais", "quantite": 3, "unite": "pièce" },
-      { "nom": "Oignon", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Sauce soja", "rayon": "epicerie", "quantite": 3, "unite": "c. à soupe" },
-      { "nom": "Sucre", "rayon": "epicerie", "quantite": 1, "unite": "c. à soupe" },
-      { "nom": "Riz rond", "rayon": "epicerie", "quantite": 200, "unite": "g" }
+      {
+        "nom": "Pavé de saumon",
+        "rayon": "surgeles",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 6,
+        "unite": "cl"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Gingembre frais",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "morceau",
+        "precision": "petit"
+      },
+      {
+        "nom": "Maïzena",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Graines de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Ciboulette",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Avocat",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      }
+    ],
+    "etapes": [
+      "Lance la cuisson du riz. Coupe le saumon en cubes.",
+      "Fais-les revenir 4 à 5 minutes dans une poêle chaude avec l'huile, puis réserve-les.",
+      "Dans la même poêle, verse la sauce soja, le sucre, le miel, 15 cl d'eau, l'ail et le gingembre râpés, puis la maïzena délayée dans un peu d'eau.",
+      "Laisse mijoter jusqu'à ce que la sauce devienne sirupeuse.",
+      "Remets le saumon 2 à 3 minutes pour l'enrober, ajoute le sésame et sers avec le riz, l'avocat et la ciboulette."
+    ]
+  },
+  {
+    "slug": "poke-bowl-poulet-mangue",
+    "titre": "Poke bowl poulet mangue",
+    "description": "Un bol frais et léger : poulet mariné, riz, mangue, avocat et concombre, avec une petite sauce soja-citron vert.",
+    "origine": "hawaienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 10,
+    "portions": 2,
+    "cout_par_portion_euros": 3.2,
+    "regimes": [
+      "halal",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@chloefitnutrition",
+    "credit_source_url": "https://www.tiktok.com/@chloefitnutrition/video/7407523140084960545",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Avocat",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Concombre",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Mangue",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Cacahuètes",
+        "rayon": "epicerie",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Sauce soja sucrée",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Huile de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Graines de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en dés et fais-le mariner au frais avec un peu de sauce soja sucrée, du jus de citron, du sésame et du poivre.",
+      "Fais cuire le riz.",
+      "Coupe le concombre, l'oignon rouge, l'avocat et la mangue en petits dés. Concasse les cacahuètes.",
+      "Fais cuire le poulet à la poêle quelques minutes.",
+      "Mélange la sauce : une cuillère à café de chaque sauce soja, de jus de citron vert et d'huile de sésame.",
+      "Dans chaque bol, mets le riz, les crudités, la mangue, l'avocat et le poulet au centre, puis les cacahuètes et la sauce."
+    ]
+  },
+  {
+    "slug": "poulet-curry-moutarde-pour-un",
+    "titre": "Poulet curry-moutarde pour 1",
+    "description": "Un repas solo léger et rapide : poulet mijoté dans une sauce curry, moutarde et fromage frais, sur des pâtes.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 15,
+    "portions": 1,
+    "cout_par_portion_euros": 2.2,
+    "regimes": [
+      "halal",
+      "leger"
+    ],
+    "credit_source": "@sossopost",
+    "credit_source_url": "https://www.tiktok.com/@sossopost/video/7197827922915265797",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 80,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curry en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Moutarde",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café",
+        "precision": "à l'ancienne ou classique"
+      },
+      {
+        "nom": "Fromage frais",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "g",
+        "precision": "type Saint Môret"
+      },
+      {
+        "nom": "Pâtes courtes",
+        "rayon": "epicerie",
+        "quantite": 60,
+        "unite": "g",
+        "precision": "soit environ 150 g une fois cuites"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les pâtes, ou prends des pâtes cuites d'avance (elles se gardent 3 à 5 jours au frigo).",
+      "Coupe le poulet en morceaux et émince l'oignon.",
+      "Dans une poêle, mets le poulet, l'oignon, l'huile, le curry, le miel et la moutarde, et fais cuire 6 minutes à feu vif en remuant.",
+      "Ajoute 8 cl d'eau froide et le fromage frais, puis laisse mijoter 7 minutes à feu doux.",
+      "Verse sur les pâtes. Ajoute les légumes que tu veux à côté."
+    ]
+  },
+  {
+    "slug": "porridge-prise-de-masse",
+    "titre": "Porridge prise de masse",
+    "description": "Un bol de flocons d'avoine à la banane et à la whey, garni de kiwi, de muesli, de chocolat et de beurre de cacahuète.",
+    "origine": "britannique",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 5,
+    "portions": 1,
+    "cout_par_portion_euros": 2.4,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "prise_de_masse"
+    ],
+    "credit_source": "@lfitboys",
+    "credit_source_url": "https://www.tiktok.com/@lfitboys/video/7325523708976565536",
+    "ingredients": [
+      {
+        "nom": "Flocons d'avoine",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Banane",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Whey",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Kiwi",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Muesli au chocolat",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Chocolat noir",
+        "rayon": "epicerie",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre de cacahuète",
+        "rayon": "epicerie",
+        "quantite": 15,
+        "unite": "g"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Dans une casserole, mets les flocons d'avoine, la banane écrasée, la whey et de l'eau.",
+      "Fais chauffer à feu moyen en remuant, et rajoute de l'eau jusqu'à la texture que tu aimes.",
+      "Verse dans un bol et ajoute le kiwi en rondelles, le muesli et un carré de chocolat.",
+      "Fais fondre le beurre de cacahuète avec l'autre carré de chocolat 20 secondes au micro-ondes, verse sur le porridge et finis avec un filet de miel."
+    ]
+  },
+  {
+    "slug": "shaker-prise-de-masse",
+    "titre": "Shaker prise de masse",
+    "description": "Un shake complet à boire en 5 minutes : avoine, banane, fruits rouges, skyr et beurre de cacahuète.",
+    "origine": "americaine",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 0,
+    "portions": 1,
+    "cout_par_portion_euros": 2.8,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "prise_de_masse"
+    ],
+    "credit_source": "@bourr_",
+    "credit_source_url": "https://www.tiktok.com/@bourr_/video/7617178860664130838",
+    "ingredients": [
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "cl"
+      },
+      {
+        "nom": "Flocons d'avoine",
+        "rayon": "epicerie",
+        "quantite": 120,
+        "unite": "g",
+        "precision": "sans gluten si besoin"
+      },
+      {
+        "nom": "Skyr",
+        "rayon": "frais",
+        "quantite": 100,
+        "unite": "g",
+        "precision": "ou petits-suisses"
+      },
+      {
+        "nom": "Whey",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre de cacahuète",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Banane",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Fruits rouges",
+        "rayon": "surgeles",
+        "quantite": 150,
+        "unite": "g"
+      }
+    ],
+    "etapes": [
+      "Verse le lait dans le blender.",
+      "Ajoute les flocons d'avoine, le skyr, la whey et le beurre de cacahuète.",
+      "Ajoute la banane et les fruits rouges.",
+      "Mixe jusqu'à ce que ce soit bien lisse, en tenant le couvercle, et bois aussitôt."
+    ]
+  },
+  {
+    "slug": "riz-poulet-miel-soja",
+    "titre": "Riz poulet miel-soja",
+    "description": "Un plat de prise de masse simple : poulet aux oignons nouveaux laqué miel, soja et vinaigre, avec du riz.",
+    "origine": "chinoise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "portions": 1,
+    "cout_par_portion_euros": 2.0,
+    "regimes": [
+      "halal",
+      "sans_lactose",
+      "prise_de_masse"
+    ],
+    "credit_source": "@stefanechop",
+    "credit_source_url": "https://www.tiktok.com/@stefanechop/video/7295848843696983329",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon nouveau",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Vinaigre blanc",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      }
     ],
     "etapes": [
       "Lance la cuisson du riz.",
-      "Dans une poêle, mélange 150 ml d'eau, la sauce soja et le sucre, puis ajoute l'oignon émincé.",
-      "Ajoute le poulet coupé en morceaux et laisse cuire 8 minutes à feu moyen.",
-      "Verse les œufs légèrement battus, couvre 2 minutes : ils doivent rester coulants.",
-      "Fais glisser le tout sur le riz chaud."
+      "Coupe le poulet en morceaux, émince les oignons nouveaux et hache l'ail.",
+      "Fais dorer le poulet dans l'huile, puis ajoute l'ail et le blanc des oignons.",
+      "Verse le miel, la sauce soja et le vinaigre, et laisse réduire jusqu'à ce que le poulet soit bien laqué.",
+      "Sers sur le riz avec le vert des oignons. Pour plus ou moins de calories, change la quantité de riz."
     ]
   },
   {
-    "slug": "shakshuka",
-    "titre": "Shakshuka",
-    "description": "Œufs pochés dans une sauce tomate aux poivrons et au cumin, à saucer avec du pain.",
-    "origine": "maghrebine",
+    "slug": "butter-chicken-proteine",
+    "titre": "Butter chicken protéiné",
+    "description": "Un butter chicken allégé et riche en protéines, parfait pour préparer ses repas de la semaine.",
+    "origine": "indienne",
+    "difficulte": "moyen",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 35,
+    "portions": 5,
+    "cout_par_portion_euros": 2.0,
+    "regimes": [
+      "halal",
+      "sans_gluten",
+      "prise_de_masse"
+    ],
+    "credit_source": "@stealth_health_life",
+    "credit_source_url": "https://www.tiktok.com/@stealth_health_life/video/7148199831423487274",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 680,
+        "unite": "g"
+      },
+      {
+        "nom": "Yaourt grec",
+        "rayon": "frais",
+        "quantite": 180,
+        "unite": "g",
+        "precision": "0 %"
+      },
+      {
+        "nom": "Garam masala",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à café",
+        "precision": "ou piment du Cachemire"
+      },
+      {
+        "nom": "Piment de Cayenne",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 9,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 30,
+        "unite": "g",
+        "precision": "allégé"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Coriandre moulue",
+        "rayon": "epicerie",
+        "quantite": 1.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Tomates concassées",
+        "rayon": "epicerie",
+        "quantite": 800,
+        "unite": "g"
+      },
+      {
+        "nom": "Noix de cajou",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 8,
+        "unite": "cl",
+        "precision": "demi-écrémé"
+      }
+    ],
+    "etapes": [
+      "Coupe le poulet en cubes et fais-le mariner avec le yaourt, 1 cuillère à soupe de garam masala, 1 cuillère à soupe de paprika, la cayenne, du sel et 3 gousses d'ail hachées.",
+      "Fais dorer le poulet à la poêle jusqu'à ce qu'il soit cuit, puis réserve-le.",
+      "Dans la même poêle, fais revenir l'oignon haché 5 minutes dans la moitié du beurre, puis ajoute le reste de l'ail.",
+      "Ajoute les tomates et les noix de cajou et laisse mijoter 15 minutes, puis le cumin, la coriandre, le reste de paprika et de garam masala.",
+      "Mixe la sauce avec le reste du beurre et le lait jusqu'à ce qu'elle soit lisse.",
+      "Remets le poulet dans la sauce, laisse mijoter quelques minutes et sers."
+    ]
+  },
+  {
+    "slug": "bibimbap-cuiseur-riz",
+    "titre": "Bibimbap au cuiseur à riz",
+    "description": "Le bibimbap coréen sans y passer la soirée : riz, légumes et bœuf mariné cuisent ensemble, puis un œuf et une sauce gochujang.",
+    "origine": "coreenne",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 2.7,
+    "regimes": [
+      "halal",
+      "sans_lactose",
+      "prise_de_masse"
+    ],
+    "credit_source": "@mamalindacooks",
+    "credit_source_url": "https://www.tiktok.com/@mamalindacooks/video/7505554064604745003",
+    "ingredients": [
+      {
+        "nom": "Riz rond",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g"
+      },
+      {
+        "nom": "Courgette",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Patate douce",
+        "rayon": "fruits_legumes",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "rayon": "fruits_legumes",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Pousses de soja",
+        "rayon": "fruits_legumes",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Épinards",
+        "rayon": "fruits_legumes",
+        "quantite": 60,
+        "unite": "g"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Bœuf émincé",
+        "rayon": "boucherie",
+        "quantite": 225,
+        "unite": "g"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Huile de sésame",
+        "rayon": "epicerie",
+        "quantite": 1.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Gochujang",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Vinaigre de riz",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Rince le riz et mets-le dans le cuiseur avec l'eau indiquée.",
+      "Fais mariner le bœuf avec l'ail haché, la sauce soja, une demi-cuillère de sucre, un trait d'huile de sésame et du poivre.",
+      "Coupe les légumes en fines tranches et dispose-les avec le bœuf sur le riz, sans mélanger.",
+      "Lance la cuisson normale du riz.",
+      "Mélange la sauce : gochujang, une cuillère à café d'huile de sésame, de sucre et de vinaigre.",
+      "Fais cuire les œufs au plat, mélange doucement le riz et sers chaque bol avec un œuf et la sauce."
+    ]
+  },
+  {
+    "slug": "curry-brocoli-pois-chiches",
+    "titre": "Curry brocoli et pois chiches",
+    "description": "Un curry végétarien au lait de coco prêt en 30 minutes, qui se garde très bien pour le lendemain.",
+    "origine": "indienne",
     "difficulte": "facile",
     "temps_preparation_min": 10,
     "temps_cuisson_min": 20,
-    "portions": 2,
-    "cout_par_portion_euros": 1.1,
-    "regimes": ["vegetarien", "halal", "casher", "sans_gluten", "sans_lactose", "leger"],
+    "portions": 3,
+    "cout_par_portion_euros": 1.6,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@thedailysaby",
+    "credit_source_url": "https://www.tiktok.com/@thedailysaby/video/7494554933627407638",
     "ingredients": [
-      { "nom": "Œufs", "rayon": "frais", "quantite": 4, "unite": "pièce" },
-      { "nom": "Tomates concassées", "rayon": "epicerie", "quantite": 400, "unite": "g" },
-      { "nom": "Poivron rouge", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Oignon", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Cumin", "rayon": "epicerie", "quantite": 1, "unite": "c. à café" }
+      {
+        "nom": "Brocoli",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Pois chiches en conserve",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Lait de coco",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "cl"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curry en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Garam masala",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "ou curcuma"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée",
+        "precision": "facultatif"
+      }
     ],
     "etapes": [
-      "Fais revenir l'oignon et le poivron coupés en lanières 5 minutes.",
-      "Ajoute les tomates, le cumin, du sel et laisse réduire 10 minutes.",
-      "Creuse 4 petits puits et casse un œuf dans chacun.",
-      "Couvre et laisse cuire 5 minutes, jusqu'à ce que le blanc soit pris."
+      "Fais revenir l'oignon émincé et l'ail dans l'huile.",
+      "Ajoute les épices et laisse-les griller une minute. Tu peux les remplacer par une cuillère de pâte de curry.",
+      "Ajoute les fleurettes de brocoli, les pois chiches et le lait de coco.",
+      "Laisse mijoter 20 minutes à feu doux, jusqu'à ce que le brocoli soit tendre.",
+      "Rectifie l'assaisonnement et sers avec un filet de citron vert et de la coriandre, avec du riz ou un naan."
     ]
   },
   {
-    "slug": "poulet-coco-curry-express",
-    "titre": "Poulet coco curry express",
-    "description": "Un curry doux façon thaï, riche en protéines, parfait pour préparer plusieurs repas d'avance.",
+    "slug": "fatteh-libanais",
+    "titre": "Fatteh libanais",
+    "description": "Un plat libanais tout simple : pois chiches, pain pita croustillant, sauce au tahiné et huile au paprika.",
+    "origine": "libanaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 10,
+    "portions": 4,
+    "cout_par_portion_euros": 1.3,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@thecheftomy",
+    "credit_source_url": "https://www.tiktok.com/@thecheftomy/video/7243812785954589979",
+    "ingredients": [
+      {
+        "nom": "Pois chiches en conserve",
+        "rayon": "epicerie",
+        "quantite": 300,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Pain pita",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Yaourt végétal nature",
+        "rayon": "frais",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "au soja"
+      },
+      {
+        "nom": "Tahiné",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Paprika fumé",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Pignons de pin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C. Coupe les pitas en morceaux, mélange-les avec 2 cuillères d'huile et fais-les griller une dizaine de minutes.",
+      "Fais chauffer le reste d'huile et verse-la sur le paprika et les pignons. Laisse infuser au moins 10 minutes.",
+      "Mélange le yaourt avec le tahiné, l'ail râpé, le jus du demi-citron et une pincée de sel.",
+      "Dans un plat, écrase grossièrement les pois chiches à la fourchette.",
+      "Recouvre de pain grillé, puis de sauce, et termine avec l'huile au paprika."
+    ]
+  },
+  {
+    "slug": "lubya-haricots-rouges",
+    "titre": "Lubya, ragoût afghan de haricots rouges",
+    "description": "Un ragoût afghan réconfortant de haricots rouges à la tomate, au cumin et à la coriandre.",
+    "origine": "afghane",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 1.0,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@afghancooks",
+    "credit_source_url": "https://www.tiktok.com/@afghancooks/video/7156720389081632042",
+    "ingredients": [
+      {
+        "nom": "Haricots rouges en conserve",
+        "rayon": "epicerie",
+        "quantite": 800,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Coriandre moulue",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Tomates cerises",
+        "rayon": "fruits_legumes",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Tomates pelées en conserve",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "cl"
+      }
+    ],
+    "etapes": [
+      "Fais revenir l'oignon haché dans l'huile, puis l'ail finement haché.",
+      "Ajoute le cumin et la coriandre, puis le concentré de tomate, et remue une minute.",
+      "Ajoute les tomates cerises et les tomates pelées, du sel et du poivre.",
+      "Ajoute les haricots et verse le bouillon juste à hauteur.",
+      "Laisse mijoter 15 minutes. Sers avec du pain ou du riz, et un peu de yaourt (végétal pour une version vegan)."
+    ]
+  },
+  {
+    "slug": "nuggets-pois-chiches",
+    "titre": "Nuggets de pois chiches",
+    "description": "Des nuggets végétariens au four avec cinq ingrédients et du pain de la veille pour la chapelure.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "portions": 2,
+    "cout_par_portion_euros": 0.9,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@umain.fr",
+    "credit_source_url": "https://www.tiktok.com/@umain.fr/video/7197109113619238149",
+    "ingredients": [
+      {
+        "nom": "Pois chiches en conserve",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Pain rassis",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "tranche"
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 180 °C.",
+      "Mixe les pois chiches avec l'œuf, les épices, du sel et la farine.",
+      "Mixe le pain rassis pour en faire de la chapelure.",
+      "Forme des petits nuggets et roule-les dans la chapelure.",
+      "Fais-les cuire 10 à 15 minutes au four en les retournant à mi-cuisson."
+    ]
+  },
+  {
+    "slug": "effiloche-pleurotes",
+    "titre": "Effiloché de pleurotes",
+    "description": "Des pleurotes marinées et rôties qui imitent la viande effilochée, à glisser dans un wrap ou un sandwich.",
+    "origine": "fusion",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 20,
+    "portions": 3,
+    "cout_par_portion_euros": 2.6,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@vicplusgreen",
+    "credit_source_url": "https://www.tiktok.com/@vicplusgreen/video/7330637009008020769",
+    "ingredients": [
+      {
+        "nom": "Pleurotes",
+        "rayon": "fruits_legumes",
+        "quantite": 500,
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sirop d'érable",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "ou sirop d'agave"
+      },
+      {
+        "nom": "Paprika fumé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Ail en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 180 °C.",
+      "Effiloche les pleurotes à la main.",
+      "Mélange l'huile, la sauce soja, le sirop, 2 cuillères à soupe d'eau et les épices.",
+      "Enrobe bien les pleurotes de cette marinade et étale-les sur une plaque.",
+      "Fais cuire environ 20 minutes en remuant au bout de 10 minutes, jusqu'à ce qu'elles soient croustillantes dessus."
+    ]
+  },
+  {
+    "slug": "riz-cantonais",
+    "titre": "Riz cantonais",
+    "description": "Le classique du restaurant chinois, fait maison en 15 minutes : riz, œufs brouillés, petits pois et dés de jambon.",
+    "origine": "chinoise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "portions": 2,
+    "cout_par_portion_euros": 1.4,
+    "regimes": [
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@totocuistot",
+    "credit_source_url": "https://www.tiktok.com/@totocuistot/video/7435691447019392288",
+    "ingredients": [
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 150,
+        "unite": "g",
+        "precision": "cuit la veille si possible"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Dés de jambon",
+        "rayon": "boucherie",
+        "quantite": 100,
+        "unite": "g",
+        "precision": "ou du poulet"
+      },
+      {
+        "nom": "Petits pois surgelés",
+        "rayon": "surgeles",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Vinaigre de riz",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Fais cuire le riz si tu n'as pas de riz de la veille.",
+      "Dans une poêle bien chaude et huilée, fais cuire les œufs en les brouillant, sans trop les cuire, puis réserve-les.",
+      "Fais revenir les dés de jambon, puis les petits pois avec l'oignon en petits dés, jusqu'à ce que l'oignon devienne translucide.",
+      "Ajoute le riz, puis les œufs, et mélange bien pour tout lier.",
+      "Ajoute un filet d'huile et un trait de vinaigre de riz. Pas besoin de sauce soja dans la recette d'origine."
+    ]
+  },
+  {
+    "slug": "mercimek-kofte",
+    "titre": "Mercimek köfte",
+    "description": "Des bouchées turques de lentilles corail et de boulgour, relevées au cumin et aux herbes, à manger froides dans une feuille de salade.",
+    "origine": "turque",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 20,
+    "portions": 4,
+    "cout_par_portion_euros": 0.8,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@macuisineturque",
+    "credit_source_url": "https://www.tiktok.com/@macuisineturque/video/7347289664346262817",
+    "ingredients": [
+      {
+        "nom": "Lentilles corail",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Boulgour fin",
+        "rayon": "epicerie",
+        "quantite": 90,
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Oignon nouveau",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Salade",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "pour servir, facultatif"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les lentilles dans deux fois leur volume d'eau environ 15 minutes, jusqu'à ce qu'elles absorbent l'eau.",
+      "Hors du feu, ajoute le boulgour, mélange, couvre et laisse gonfler 15 minutes.",
+      "Fais revenir la partie blanche des oignons hachés dans l'huile avec le concentré de tomate.",
+      "Mélange le tout avec les lentilles, le persil et le vert des oignons hachés, le cumin et du sel.",
+      "Une fois tiède, forme des petites bouchées allongées en serrant dans ta main. Sers-les dans des feuilles de salade."
+    ]
+  },
+  {
+    "slug": "pad-thai-poulet",
+    "titre": "Pad thaï au poulet",
+    "description": "Des nouilles de riz sautées au poulet, aux carottes et aux pousses de soja, avec cacahuètes et coriandre.",
     "origine": "thailandaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 15,
+    "portions": 2,
+    "cout_par_portion_euros": 2.4,
+    "regimes": [
+      "halal",
+      "sans_lactose"
+    ],
+    "credit_source": "@akazado",
+    "credit_source_url": "https://www.tiktok.com/@akazado/video/7332187034129321249",
+    "ingredients": [
+      {
+        "nom": "Nouilles de riz",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Pousses de soja",
+        "rayon": "fruits_legumes",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon nouveau",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Cacahuètes",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Sauce piment",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Fais tremper ou cuire les nouilles de riz selon le paquet, puis égoutte-les.",
+      "Coupe le poulet en lanières, la carotte en bâtonnets, émince l'oignon et l'ail.",
+      "Fais sauter le poulet dans l'huile de sésame avec l'ail et l'oignon, puis ajoute la carotte.",
+      "Ajoute les nouilles, la sauce soja, le sucre, du sel et du poivre, et fais sauter 2 minutes.",
+      "Ajoute les pousses de soja et l'oignon nouveau en fin de cuisson.",
+      "Sers avec les cacahuètes concassées, la coriandre et un peu de sauce piment."
+    ]
+  },
+  {
+    "slug": "tajine-kefta-oeufs",
+    "titre": "Tajine de kefta aux œufs",
+    "description": "Des boulettes de viande épicées mijotées dans une sauce tomate, avec des œufs cuits directement dedans.",
+    "origine": "marocaine",
+    "difficulte": "moyen",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 2.0,
+    "regimes": [
+      "halal",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@bint.medellin",
+    "credit_source_url": "https://www.tiktok.com/@bint.medellin/video/7440559589231234336",
+    "ingredients": [
+      {
+        "nom": "Viande hachée",
+        "rayon": "boucherie",
+        "quantite": 350,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Gingembre en poudre",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Tomates",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "pièce"
+      }
+    ],
+    "etapes": [
+      "Mélange la viande avec un oignon haché, la moitié de l'ail, une cuillère à café de chaque épice, du sel, du poivre, un peu de persil et de coriandre, et un filet d'huile.",
+      "Forme des boulettes de la taille d'une balle de ping-pong.",
+      "Dans le tajine ou une sauteuse, fais revenir l'autre oignon haché dans l'huile avec la pulpe des tomates râpées.",
+      "Ajoute le reste des épices et de l'ail, et une partie des herbes.",
+      "Pose les boulettes dans la sauce, ajoute de l'eau à hauteur et laisse cuire environ 15 minutes.",
+      "Casse les œufs entre les boulettes, couvre jusqu'à ce qu'ils soient cuits et parsème de coriandre."
+    ]
+  },
+  {
+    "slug": "one-pot-pasta-courgette-citron",
+    "titre": "One pot pasta courgette, citron et yaourt",
+    "description": "Des pâtes cuites avec les courgettes dans une seule poêle, et une sauce fraîche au yaourt et au citron.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 15,
+    "portions": 2,
+    "cout_par_portion_euros": 1.4,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@the_greenquest",
+    "credit_source_url": "https://www.tiktok.com/@the_greenquest/video/7251649111068249370",
+    "ingredients": [
+      {
+        "nom": "Courgette",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Pâtes courtes",
+        "rayon": "epicerie",
+        "quantite": 230,
+        "unite": "g",
+        "precision": "à cuisson rapide"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "en poudre"
+      },
+      {
+        "nom": "Yaourt végétal nature",
+        "rayon": "frais",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "type grec"
+      },
+      {
+        "nom": "Basilic",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Dans une poêle avec l'huile, fais dorer l'ail émincé et les courgettes en dés avec le zeste du citron.",
+      "Ajoute les pâtes, le bouillon en poudre et 50 cl d'eau.",
+      "Couvre et laisse cuire en remuant de temps en temps, jusqu'à ce que les pâtes soient cuites.",
+      "Ajoute le basilic, le jus du citron et le yaourt, mélange, sale, poivre et sers."
+    ]
+  },
+  {
+    "slug": "rouleaux-printemps-crevettes-mangue",
+    "titre": "Rouleaux de printemps crevettes-mangue",
+    "description": "Des rouleaux frais aux crudités, crevettes et mangue, avec une sauce cacahuète-soja-citron vert.",
+    "origine": "vietnamienne",
+    "difficulte": "moyen",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 3,
+    "portions": 2,
+    "cout_par_portion_euros": 3.4,
+    "regimes": [
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@les_recettes_de_margaux",
+    "credit_source_url": "https://www.tiktok.com/@les_recettes_de_margaux/video/7475774277694885122",
+    "ingredients": [
+      {
+        "nom": "Galettes de riz",
+        "rayon": "epicerie",
+        "quantite": 5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Crevettes cuites",
+        "rayon": "surgeles",
+        "quantite": 15,
+        "unite": "pièce",
+        "precision": "grosses"
+      },
+      {
+        "nom": "Salade",
+        "rayon": "fruits_legumes",
+        "quantite": 5,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Chou rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Mangue",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Vermicelles de riz",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Ciboulette",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Beurre de cacahuète",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Huile de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Piment en flocons",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Coupe la carotte, le chou et la mangue en fines lanières. Décortique les crevettes et coupe-les en deux dans l'épaisseur.",
+      "Plonge les vermicelles 3 minutes dans l'eau bouillante, puis rince-les à l'eau froide.",
+      "Trempe une galette 10 secondes dans l'eau et pose-la sur un torchon humide.",
+      "Sur la moitié la plus proche de toi, pose la salade, les crudités, la mangue et les vermicelles. Sur l'autre moitié, pose la menthe et trois demi-crevettes.",
+      "Roule une fois en serrant bien, rabats les côtés et termine de rouler. Recommence pour les autres.",
+      "Mélange les ingrédients de la sauce et sers-la avec les rouleaux."
+    ]
+  },
+  {
+    "slug": "mafe-allege",
+    "titre": "Mafé allégé",
+    "description": "Le mafé sénégalais au poulet, aux patates douces et à l'arachide, en version plus légère et riche en protéines.",
+    "origine": "senegalaise",
+    "difficulte": "moyen",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 40,
+    "portions": 4,
+    "cout_par_portion_euros": 2.6,
+    "regimes": [
+      "halal",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@swiss_fit.cook",
+    "credit_source_url": "https://www.tiktok.com/@swiss_fit.cook/video/7423049150750674208",
+    "ingredients": [
+      {
+        "nom": "Hauts de cuisse de poulet",
+        "rayon": "boucherie",
+        "quantite": 1,
+        "unite": "kg"
+      },
+      {
+        "nom": "Patate douce",
+        "rayon": "fruits_legumes",
+        "quantite": 400,
+        "unite": "g"
+      },
+      {
+        "nom": "Épinards",
+        "rayon": "fruits_legumes",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre de cacahuète en poudre",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "g",
+        "precision": "ou 2 c. à soupe de beurre de cacahuète"
+      },
+      {
+        "nom": "Pulpe de tomate",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Gingembre frais",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "morceau",
+        "precision": "ou 1 c. à café en poudre"
+      },
+      {
+        "nom": "Bouillon cube",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "de volaille"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Riz noir",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Fais dorer les hauts de cuisse 3 à 4 minutes de chaque côté dans une sauteuse très chaude, puis réserve-les.",
+      "Mélange le beurre de cacahuète en poudre avec un peu d'eau pour faire une pâte.",
+      "Fais revenir l'oignon, l'ail et le gingembre hachés, puis verse la pulpe de tomate en grattant le fond.",
+      "Ajoute le concentré de tomate, la pâte d'arachide, le bouillon émietté et un peu de piment si tu aimes.",
+      "Ajoute la patate douce en cubes et les épinards, et laisse mijoter jusqu'à ce qu'elle soit à moitié cuite.",
+      "Remets le poulet, couvre et laisse mijoter jusqu'à ce que tout soit fondant. Sers avec un peu de riz."
+    ]
+  },
+  {
+    "slug": "salade-pates-grecque-proteinee",
+    "titre": "Salade de pâtes à la grecque protéinée",
+    "description": "Une salade grecque plus nourrissante avec des pâtes de lentilles corail et des pois chiches, idéale pour la semaine.",
+    "origine": "grecque",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 10,
+    "portions": 2,
+    "cout_par_portion_euros": 2.6,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "leger"
+    ],
+    "credit_source": "@saskinax",
+    "credit_source_url": "https://www.tiktok.com/@saskinax/video/7234555834569592090",
+    "ingredients": [
+      {
+        "nom": "Pâtes de lentilles corail",
+        "rayon": "epicerie",
+        "quantite": 120,
+        "unite": "g"
+      },
+      {
+        "nom": "Concombre",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "petit"
+      },
+      {
+        "nom": "Tomates cerises",
+        "rayon": "fruits_legumes",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "petit"
+      },
+      {
+        "nom": "Olives noires",
+        "rayon": "epicerie",
+        "quantite": 10,
+        "unite": "pièce",
+        "precision": "kalamata"
+      },
+      {
+        "nom": "Feta",
+        "rayon": "frais",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Pois chiches en conserve",
+        "rayon": "epicerie",
+        "quantite": 150,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Moutarde",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Vinaigre balsamique",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Origan séché",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les pâtes selon le paquet et laisse-les refroidir.",
+      "Coupe le concombre, les tomates et l'oignon, dénoyaute les olives, et mets tout dans un saladier.",
+      "Ajoute la feta en dés, les pois chiches et les pâtes.",
+      "Mélange la moutarde, le miel, l'huile, le vinaigre, le jus du demi-citron, l'origan, du sel et du poivre.",
+      "Verse sur la salade et mélange."
+    ]
+  },
+  {
+    "slug": "chili-con-carne-leger",
+    "titre": "Chili con carne léger",
+    "description": "Un chili à la viande maigre, aux haricots rouges et au poivron, environ 230 kcal la portion.",
+    "origine": "texmex",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 1.8,
+    "regimes": [
+      "halal",
+      "sans_gluten",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@adamdonnellyfitness",
+    "credit_source_url": "https://www.tiktok.com/@adamdonnellyfitness/video/7426782788386409761",
+    "ingredients": [
+      {
+        "nom": "Bœuf haché 5 %",
+        "rayon": "boucherie",
+        "quantite": 500,
+        "unite": "g"
+      },
+      {
+        "nom": "Haricots rouges en conserve",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Poivron rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Piment rouge frais",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Passata",
+        "rayon": "epicerie",
+        "quantite": 500,
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Ail en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Piment de Cayenne",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Coupe l'oignon, le poivron et le piment en dés. Mets des gants pour le piment.",
+      "Fais revenir les légumes 5 minutes dans une cuillère d'huile à feu moyen.",
+      "Assaisonne avec sel, poivre, ail, paprika et cayenne.",
+      "Pousse les légumes sur le côté, ajoute le reste d'huile et fais dorer la viande, puis mélange le tout.",
+      "Ajoute le concentré de tomate et la passata et laisse mijoter 15 minutes.",
+      "Ajoute les haricots quelques minutes avant la fin. Sers avec du riz ou des nachos."
+    ]
+  },
+  {
+    "slug": "bo-bun-maison",
+    "titre": "Bo bun maison",
+    "description": "Le bol vietnamien : vermicelles, crudités, herbes fraîches, bœuf sauté à la citronnelle et échalotes frites.",
+    "origine": "vietnamienne",
+    "difficulte": "moyen",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 10,
+    "portions": 4,
+    "cout_par_portion_euros": 3.3,
+    "regimes": [
+      "halal",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@cooking.with.morgane",
+    "credit_source_url": "https://www.tiktok.com/@cooking.with.morgane/video/7395597625979931937",
+    "ingredients": [
+      {
+        "nom": "Bœuf émincé",
+        "rayon": "boucherie",
+        "quantite": 500,
+        "unite": "g",
+        "precision": "tendre"
+      },
+      {
+        "nom": "Citronnelle",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "tige"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Sauce de poisson",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sauce huître",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 8,
+        "unite": "cl"
+      },
+      {
+        "nom": "Vermicelles de riz",
+        "rayon": "epicerie",
+        "quantite": 350,
+        "unite": "g"
+      },
+      {
+        "nom": "Échalote",
+        "rayon": "fruits_legumes",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Salade",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Concombre",
+        "rayon": "fruits_legumes",
+        "quantite": 0.25,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Basilic thaï",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "branche"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 10,
+        "unite": "g"
+      },
+      {
+        "nom": "Pousses de soja",
+        "rayon": "fruits_legumes",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Sauce nem",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "flacon"
+      },
+      {
+        "nom": "Cacahuètes",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "g"
+      }
+    ],
+    "etapes": [
+      "Coupe le bœuf en fines lamelles et fais-le mariner avec la citronnelle, l'ail et l'oignon hachés, le sel, le poivre, le curcuma, les sauces poisson et huître et 2 cuillères d'huile.",
+      "Fais cuire les vermicelles selon le paquet, rince-les et égoutte-les.",
+      "Coupe la carotte, la salade et le concombre, et cisèle les herbes.",
+      "Fais frire les échalotes émincées dans le reste d'huile jusqu'à ce qu'elles soient dorées, puis égoutte-les.",
+      "Fais sauter le bœuf 2 minutes dans l'huile des échalotes.",
+      "Dans chaque bol, mets les vermicelles, les crudités, les herbes, le bœuf, les échalotes et les cacahuètes. Chacun arrose de sauce nem."
+    ]
+  },
+  {
+    "slug": "burrito-facon-chipotle",
+    "titre": "Burrito façon Chipotle",
+    "description": "Le burrito généreux à la maison : viande effilochée, riz, haricots, guacamole, pico de gallo et fromage.",
+    "origine": "mexicaine",
+    "difficulte": "moyen",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 45,
+    "portions": 4,
+    "cout_par_portion_euros": 3.3,
+    "regimes": [
+      "halal",
+      "prise_de_masse"
+    ],
+    "credit_source": "@hungrymarine",
+    "credit_source_url": "https://www.tiktok.com/@hungrymarine/video/7298797420249484576",
+    "ingredients": [
+      {
+        "nom": "Tortillas de blé",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "pièce",
+        "precision": "grandes"
+      },
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 600,
+        "unite": "g",
+        "precision": "ou bœuf"
+      },
+      {
+        "nom": "Épices mexicaines",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sucre roux",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Laurier",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ketchup",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Coulis de tomate",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Haricots rouges en conserve",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Fromage râpé",
+        "rayon": "frais",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Salade",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Crème fraîche épaisse",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Avocat",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Tomates",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Échalote",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Jalapeño",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Fais revenir la viande dans l'huile avec l'oignon et l'ail, puis ajoute les épices, le sucre, le laurier, le ketchup, le coulis et de l'eau à hauteur.",
+      "Couvre et laisse cuire à feu doux 40 minutes pour le poulet, 1 h 30 à 2 h pour le bœuf, puis effiloche la viande.",
+      "Pendant ce temps, fais cuire le riz.",
+      "Pour le pico de gallo, mélange les tomates, une échalote et le jalapeño en petits dés, avec un filet d'huile, du sel et du jus de citron.",
+      "Pour le guacamole, écrase les avocats avec le reste du citron vert, l'autre échalote hachée, la coriandre, du sel et du poivre.",
+      "Garnis chaque tortilla de riz, viande, haricots, salade, fromage, crème et des deux sauces, puis roule-la bien serrée."
+    ]
+  },
+  {
+    "slug": "colombo-poulet",
+    "titre": "Colombo de poulet",
+    "description": "Le plat antillais au poulet mariné aux épices colombo, avec aubergines et pommes de terre dans une sauce bien épaisse.",
+    "origine": "antillaise",
+    "difficulte": "moyen",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 50,
+    "portions": 4,
+    "cout_par_portion_euros": 2.0,
+    "regimes": [
+      "halal",
+      "sans_gluten",
+      "sans_lactose",
+      "prise_de_masse"
+    ],
+    "credit_source": "@cuisineavec_parvaflos",
+    "credit_source_url": "https://www.tiktok.com/@cuisineavec_parvaflos/video/7323670109527100704",
+    "ingredients": [
+      {
+        "nom": "Cuisses de poulet",
+        "rayon": "boucherie",
+        "quantite": 1,
+        "unite": "kg"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Massalé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Poudre de colombo",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Piment végétarien",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce",
+        "precision": "doux"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Aubergine",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce",
+        "precision": "ou courgettes"
+      },
+      {
+        "nom": "Pommes de terre",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Riz basmati",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "pour servir"
+      }
+    ],
+    "etapes": [
+      "Fais mariner le poulet avec le jus d'un citron et demi, le massalé, la poudre de colombo, l'ail, les piments, une cuillère de sel et un filet d'huile, idéalement la veille ou au moins 2 heures.",
+      "Fais chauffer l'huile dans une cocotte et fais revenir le poulet. Tu peux ajouter un oignon.",
+      "Ajoute un peu d'eau et laisse cuire 20 minutes, en rajoutant de l'eau si ça sèche.",
+      "Ajoute les aubergines en morceaux quand le poulet est cuit, et laisse cuire 15 minutes.",
+      "Ajoute les pommes de terre en cubes et laisse cuire encore 15 minutes.",
+      "Arrose du jus du demi-citron restant et sers avec du riz."
+    ]
+  },
+  {
+    "slug": "gyros-poulet-four",
+    "titre": "Gyros de poulet au four",
+    "description": "Du poulet mariné au yaourt et à l'origan, cuit serré dans un moule puis tranché finement, à glisser dans une pita.",
+    "origine": "grecque",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 75,
+    "portions": 6,
+    "cout_par_portion_euros": 1.9,
+    "regimes": [
+      "halal",
+      "prise_de_masse"
+    ],
+    "credit_source": "@nosugarhealthy, inspirée de @hungry.happens",
+    "credit_source_url": "https://www.tiktok.com/@nosugarhealthy/video/7229387884472716571",
+    "ingredients": [
+      {
+        "nom": "Blanc de poulet",
+        "rayon": "boucherie",
+        "quantite": 1,
+        "unite": "kg"
+      },
+      {
+        "nom": "Yaourt grec",
+        "rayon": "frais",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Vinaigre de cidre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Origan séché",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Pain pita",
+        "rayon": "epicerie",
+        "quantite": 6,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Crudités",
+        "rayon": "fruits_legumes",
+        "quantite": 300,
+        "unite": "g",
+        "precision": "salade, tomate, oignon"
+      }
+    ],
+    "etapes": [
+      "La veille, mélange le yaourt, l'huile, le vinaigre, le jus de citron vert, l'origan, le sel, le paprika, du poivre et l'ail écrasé.",
+      "Coupe le poulet en fines tranches dans la longueur, mélange-le avec la sauce dans un sac et laisse une nuit au frigo.",
+      "Le lendemain, tasse le poulet dans un moule à cake recouvert de papier cuisson.",
+      "Fais cuire 1 h 15 à 180 °C.",
+      "Démoule, saupoudre de paprika et d'origan et tranche finement au couteau.",
+      "Réchauffe les pitas à la poêle et garnis-les de crudités, de poulet et de sauce blanche."
+    ]
+  },
+  {
+    "slug": "harira",
+    "titre": "Harira",
+    "description": "La soupe marocaine du Ramadan, à l'agneau, aux lentilles, aux pois chiches et aux herbes fraîches.",
+    "origine": "marocaine",
+    "difficulte": "moyen",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 120,
+    "portions": 6,
+    "cout_par_portion_euros": 1.9,
+    "regimes": [
+      "halal",
+      "sans_lactose",
+      "prise_de_masse"
+    ],
+    "credit_source": "@cookwithbash",
+    "credit_source_url": "https://www.tiktok.com/@cookwithbash/video/7481720602986876182",
+    "ingredients": [
+      {
+        "nom": "Agneau",
+        "rayon": "boucherie",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "gigot en cubes"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Tomates",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Céleri",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "branche"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Gingembre en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Pois chiches secs",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "trempés la veille"
+      },
+      {
+        "nom": "Lentilles vertes",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Vermicelles",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "pour servir"
+      }
+    ],
+    "etapes": [
+      "Fais dorer l'agneau en cubes dans l'huile, puis ajoute l'oignon émincé jusqu'à ce qu'il soit translucide, et le céleri haché.",
+      "Ajoute le concentré de tomate et laisse revenir quelques minutes, puis la moitié des herbes hachées et les tomates mixées.",
+      "Ajoute les lentilles rincées, les épices, du sel, du poivre et les pois chiches, puis couvre de 2 litres d'eau chaude.",
+      "Laisse mijoter à feu doux 1 h 30 à 2 h, jusqu'à ce que la viande soit tendre.",
+      "Délaye la farine dans de l'eau froide et verse-la en remuant pour épaissir. Ajoute les vermicelles et laisse cuire 10 minutes.",
+      "Ajoute le reste des herbes et sers bien chaud avec du citron."
+    ]
+  },
+  {
+    "slug": "riz-saute-kimchi",
+    "titre": "Riz sauté au kimchi",
+    "description": "Le kimchi bokkeumbap coréen : riz sauté au kimchi et à la poitrine de porc, avec un œuf au plat.",
+    "origine": "coreenne",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "portions": 2,
+    "cout_par_portion_euros": 2.4,
+    "regimes": [
+      "sans_lactose",
+      "prise_de_masse"
+    ],
+    "credit_source": "@jayskfood",
+    "credit_source_url": "https://www.tiktok.com/@jayskfood/video/7402617182254845217",
+    "ingredients": [
+      {
+        "nom": "Kimchi",
+        "rayon": "frais",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Poitrine de porc",
+        "rayon": "boucherie",
+        "quantite": 160,
+        "unite": "g",
+        "precision": "nature"
+      },
+      {
+        "nom": "Poireau",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "morceau",
+        "precision": "de 3 cm"
+      },
+      {
+        "nom": "Ail en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Piment coréen",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café",
+        "precision": "gochugaru, ou piment d'Espelette"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Sauce de poisson",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Riz rond",
+        "rayon": "epicerie",
+        "quantite": 300,
+        "unite": "g",
+        "precision": "cuit et tiède"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Graines de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Coupe le poireau en fines lamelles, le kimchi en petits morceaux et le porc en lardons.",
+      "Fais sauter le poireau dans l'huile avec l'ail et une cuillère de piment.",
+      "Quand ça sent bon, verse la sauce soja et laisse-la bouillir une seconde.",
+      "Ajoute le porc, le kimchi, le sucre, la sauce de poisson et le reste du piment, et fais sauter 10 minutes à feu moyen-vif.",
+      "Ajoute le riz et un peu de jus de kimchi, et mélange bien à feu doux.",
+      "Sers avec un œuf au plat et du sésame."
+    ]
+  },
+  {
+    "slug": "tajine-legumes-pruneaux",
+    "titre": "Tajine de légumes aux pruneaux",
+    "description": "Un tajine végétarien sucré-salé avec plein de légumes, des pruneaux et un mélange d'épices marocaines.",
+    "origine": "marocaine",
+    "difficulte": "moyen",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 60,
+    "portions": 6,
+    "cout_par_portion_euros": 1.5,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@auxdelicesdupalais",
+    "credit_source_url": "https://www.tiktok.com/@auxdelicesdupalais/video/7479807128421567766",
+    "ingredients": [
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Pommes de terre",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Tomates",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Courgette",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Petits pois surgelés",
+        "rayon": "surgeles",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Fenouil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Poivron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Pruneaux",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Gingembre en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Ras el hanout",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Safran",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Cannelle en bâton",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Coriandre fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 5,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Mélange l'ail râpé, toutes les épices, le sel, le poivre, les herbes hachées et l'huile.",
+      "Fais revenir les oignons émincés dans le tajine ou une cocotte avec le beurre et ce mélange.",
+      "Dispose les légumes coupés en gros morceaux par-dessus : pommes de terre et carottes au fond, puis fenouil, poivron, courgette et tomates.",
+      "Ajoute un verre d'eau, couvre et laisse cuire doucement environ 45 minutes.",
+      "Ajoute les petits pois et les pruneaux et poursuis la cuisson 15 minutes. Sers avec du pain, du couscous ou du riz."
+    ]
+  },
+  {
+    "slug": "mercimek-corbasi",
+    "titre": "Soupe de lentilles corail à la turque",
+    "description": "La mercimek çorbası, une soupe turque crémeuse aux lentilles corail, prête en 30 minutes.",
+    "origine": "turque",
     "difficulte": "facile",
     "temps_preparation_min": 10,
     "temps_cuisson_min": 20,
     "portions": 4,
-    "cout_par_portion_euros": 2.1,
-    "regimes": ["sans_gluten", "sans_lactose", "prise_de_masse"],
+    "cout_par_portion_euros": 0.8,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@cookingwithayeh",
+    "credit_source_url": "https://www.tiktok.com/@cookingwithayeh/video/7458681347767422215",
     "ingredients": [
-      { "nom": "Blancs de poulet", "rayon": "boucherie", "quantite": 500, "unite": "g" },
-      { "nom": "Lait de coco", "rayon": "epicerie", "quantite": 400, "unite": "ml" },
-      { "nom": "Pâte de curry rouge", "rayon": "epicerie", "quantite": 2, "unite": "c. à soupe" },
-      { "nom": "Courgette", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Riz basmati", "rayon": "epicerie", "quantite": 300, "unite": "g" }
+      {
+        "nom": "Lentilles corail",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Pommes de terre",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Bouillon cube",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "aux légumes"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "ou piment doux"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      }
     ],
     "etapes": [
-      "Lance la cuisson du riz.",
-      "Fais dorer le poulet coupé en dés avec la pâte de curry 5 minutes.",
-      "Ajoute la courgette en dés et le lait de coco.",
-      "Laisse mijoter 12 minutes et sers avec le riz."
+      "Fais revenir l'oignon haché dans 2 cuillères d'huile, puis le concentré de tomate, l'ail et le cumin.",
+      "Ajoute les lentilles rincées, la carotte et la pomme de terre en dés.",
+      "Couvre d'un litre d'eau, ajoute le bouillon cube et du sel, et laisse mijoter 15 minutes.",
+      "Mixe jusqu'à ce que ce soit bien crémeux.",
+      "Fais chauffer le reste d'huile avec le paprika et verse-la sur la soupe. Sers avec un bon filet de citron."
     ]
   },
   {
-    "slug": "soupe-de-legumes-maison",
-    "titre": "Soupe de légumes maison",
-    "description": "La soupe qui vide le bac à légumes, légère et à congeler en portions.",
+    "slug": "salade-pates-sauce-verte-yaourt",
+    "titre": "Salade de pâtes, sauce verte au yaourt",
+    "description": "Une grosse salade de pâtes aux crudités et pois chiches, avec une sauce aux herbes et au yaourt à la place de la mayonnaise.",
+    "origine": "mediterraneenne",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 10,
+    "portions": 6,
+    "cout_par_portion_euros": 1.2,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@thecheftomy",
+    "credit_source_url": "https://www.tiktok.com/@thecheftomy/video/7386677778181016864",
+    "ingredients": [
+      {
+        "nom": "Pâtes courtes",
+        "rayon": "epicerie",
+        "quantite": 500,
+        "unite": "g"
+      },
+      {
+        "nom": "Tomates cerises",
+        "rayon": "fruits_legumes",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Concombre",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Pois chiches en conserve",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Poivron rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Herbes fraîches",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "poignée",
+        "precision": "aneth, basilic, persil"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Yaourt grec",
+        "rayon": "frais",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "ou végétal"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      }
+    ],
+    "etapes": [
+      "Fais cuire les pâtes, rince-les à l'eau froide et égoutte-les.",
+      "Coupe les tomates, le concombre, le poivron et l'oignon.",
+      "Mixe les herbes, l'ail râpé, le yaourt, l'huile, le jus du citron vert, du sel et du poivre jusqu'à obtenir une crème verte.",
+      "Mélange les pâtes, les légumes, les pois chiches et la sauce. Ça se garde plusieurs jours au frigo."
+    ]
+  },
+  {
+    "slug": "gratin-romanesco-marrons",
+    "titre": "Gratin de chou romanesco aux marrons",
+    "description": "Un gratin végétarien d'hiver : chou romanesco et marrons dans une béchamel, gratinés au fromage.",
     "origine": "francaise",
     "difficulte": "facile",
     "temps_preparation_min": 15,
-    "temps_cuisson_min": 25,
+    "temps_cuisson_min": 30,
     "portions": 4,
-    "cout_par_portion_euros": 0.8,
-    "regimes": ["vegetarien", "vegan", "halal", "casher", "sans_gluten", "sans_lactose", "leger"],
+    "cout_par_portion_euros": 2.3,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@recettesvege",
+    "credit_source_url": "https://www.tiktok.com/@recettesvege/video/7176715960366206213",
     "ingredients": [
-      { "nom": "Carottes", "rayon": "fruits_legumes", "quantite": 3, "unite": "pièce" },
-      { "nom": "Pommes de terre", "rayon": "fruits_legumes", "quantite": 2, "unite": "pièce" },
-      { "nom": "Poireau", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Oignon", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Bouillon de légumes", "rayon": "epicerie", "quantite": 1, "unite": "cube" }
+      {
+        "nom": "Chou romanesco",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Marrons cuits",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "sous vide"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "cl"
+      },
+      {
+        "nom": "Muscade",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      },
+      {
+        "nom": "Fromage râpé",
+        "rayon": "frais",
+        "quantite": 80,
+        "unite": "g"
+      }
     ],
     "etapes": [
-      "Épluche et coupe tous les légumes en morceaux.",
-      "Mets-les dans une grande casserole avec le cube de bouillon et 1,2 litre d'eau.",
-      "Laisse cuire 25 minutes à frémissement.",
-      "Mixe, goûte et ajuste le sel et le poivre."
+      "Préchauffe le four à 200 °C. Détaille le romanesco en bouquets et fais-les cuire 8 minutes à l'eau bouillante salée.",
+      "Fais fondre le beurre, ajoute la farine, puis le lait petit à petit en fouettant jusqu'à ce que la béchamel épaississe. Sale, poivre et ajoute la muscade.",
+      "Mets le romanesco et les marrons émiettés dans un plat, nappe de béchamel et parsème de fromage.",
+      "Fais gratiner 20 minutes au four."
     ]
   },
   {
-    "slug": "chili-sin-carne",
-    "titre": "Chili sin carne",
-    "description": "Un chili mexicain aux haricots rouges, rassasiant et plein de protéines végétales.",
-    "origine": "mexicaine",
-    "difficulte": "facile",
-    "temps_preparation_min": 10,
-    "temps_cuisson_min": 25,
+    "slug": "bowl-falafels-houmous",
+    "titre": "Bowl falafels et houmous",
+    "description": "Un bol coloré avec des falafels maison cuits sans friture, un houmous crémeux et plein de crudités.",
+    "origine": "moyen_orientale",
+    "difficulte": "moyen",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 20,
     "portions": 4,
-    "cout_par_portion_euros": 1.1,
-    "regimes": ["vegetarien", "vegan", "halal", "casher", "sans_gluten", "sans_lactose", "prise_de_masse"],
+    "cout_par_portion_euros": 1.9,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@busra.fitness",
+    "credit_source_url": "https://www.tiktok.com/@busra.fitness/video/7469467008044698902",
     "ingredients": [
-      { "nom": "Haricots rouges en conserve", "rayon": "epicerie", "quantite": 500, "unite": "g" },
-      { "nom": "Maïs en conserve", "rayon": "epicerie", "quantite": 150, "unite": "g" },
-      { "nom": "Tomates concassées", "rayon": "epicerie", "quantite": 400, "unite": "g" },
-      { "nom": "Oignon", "rayon": "fruits_legumes", "quantite": 1, "unite": "pièce" },
-      { "nom": "Cumin", "rayon": "epicerie", "quantite": 1, "unite": "c. à café" },
-      { "nom": "Paprika fumé", "rayon": "epicerie", "quantite": 1, "unite": "c. à café" },
-      { "nom": "Riz basmati", "rayon": "epicerie", "quantite": 250, "unite": "g", "precision": "pour servir" }
+      {
+        "nom": "Pois chiches secs",
+        "rayon": "epicerie",
+        "quantite": 300,
+        "unite": "g",
+        "precision": "à faire tremper 24 h"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Maïzena",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Pois chiches en conserve",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Tahiné",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Roquette",
+        "rayon": "fruits_legumes",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Chou rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Concombre",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Tomates cerises",
+        "rayon": "fruits_legumes",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Avocat",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Mangue",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce",
+        "precision": "facultatif"
+      }
     ],
     "etapes": [
-      "Fais revenir l'oignon émincé avec le cumin et le paprika.",
-      "Ajoute les tomates, les haricots et le maïs égouttés.",
-      "Laisse mijoter 20 minutes à feu doux.",
-      "Sers avec du riz, et un peu de coriandre si tu en as."
+      "La veille, fais tremper les pois chiches secs 24 heures dans l'eau froide.",
+      "Mixe-les égouttés avec l'oignon, 2 gousses d'ail, la maïzena, le paprika, le curcuma, un peu de cumin, du sel, le persil et un fond d'eau tiède. Laisse reposer 30 minutes au frais.",
+      "Pour le houmous, mixe les pois chiches en conserve avec une gousse d'ail, le tahiné, le reste de cumin, du sel, le jus du citron et un peu d'eau.",
+      "Forme des boulettes et fais-les cuire 12 minutes à 200 °C au air fryer, retourne-les et compte 6 minutes de plus (ou 25 minutes au four).",
+      "Dresse les bols avec la roquette, les crudités, l'avocat, la mangue, les falafels et le houmous."
     ]
   }
 ]

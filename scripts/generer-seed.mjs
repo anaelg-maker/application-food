@@ -12,9 +12,17 @@ const nombre = (v) => (v == null ? "null" : String(Number(v)));
 const tableau = (valeurs) =>
   valeurs.length === 0 ? "'{}'::text[]" : `array[${valeurs.map(texte).join(", ")}]::text[]`;
 
+// Recettes retirées du JSON : on les supprime aussi de la base (leurs entrées de semaine partent avec).
+const RECETTES_RETIREES = [
+  "pates-ail-huile-piment", "tortilla-de-patatas", "dal-lentilles-corail", "riz-saute-aux-oeufs", "borani-banjan",
+  "oyakodon", "shakshuka", "poulet-coco-curry-express", "soupe-de-legumes-maison", "chili-sin-carne",
+];
+
 const lignes = [
   "-- Fichier généré par scripts/generer-seed.mjs : ne pas modifier à la main.",
-  "-- Recettes d'exemple, en attendant les vraies recettes.",
+  "-- Recettes de l'appli (data/recettes-exemple.json).",
+  "",
+  `delete from public.recettes where slug in (${RECETTES_RETIREES.map(texte).join(", ")});`,
   "",
 ];
 

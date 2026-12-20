@@ -53,6 +53,7 @@ export const ORIGINES: Record<string, string> = {
   mexicaine: "Mexicaine",
   moyen_orientale: "Moyen-Orient",
   philippine: "Philippine",
+  portugaise: "Portugaise",
   reunionnaise: "Réunionnaise",
   senegalaise: "Sénégalaise",
   texmex: "Tex-Mex",

@@ -9372,5 +9372,1394 @@
     "image_url": "/recettes/cookies-beurre-cacahuete.jpg",
     "image_credit": "Image d'illustration générée par IA",
     "image_source_url": null
+  },
+  {
+    "slug": "tiramisu-classique",
+    "titre": "Tiramisu classique",
+    "description": "Le grand classique italien : biscuits imbibés de café et crème légère au mascarpone, à préparer la veille.",
+    "origine": "italienne",
+    "difficulte": "moyen",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 0,
+    "portions": 6,
+    "cout_par_portion_euros": 1.3,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@mealou15",
+    "credit_source_url": "https://www.tiktok.com/@mealou15/video/7355208903216483617",
+    "ingredients": [
+      {
+        "nom": "Mascarpone",
+        "rayon": "frais",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 3,
+        "unite": "pièce",
+        "precision": "jaunes et blancs séparés"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre vanillé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "sachet"
+      },
+      {
+        "nom": "Biscuits à la cuillère",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Café",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "verre",
+        "precision": "fort, refroidi"
+      },
+      {
+        "nom": "Cacao en poudre",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "precision": "non sucré"
+      }
+    ],
+    "etapes": [
+      "Sépare les blancs des jaunes. Fouette les jaunes avec le sucre vanillé jusqu'à ce qu'ils deviennent mousseux.",
+      "Ajoute le mascarpone et mélange pour obtenir une crème lisse.",
+      "Monte les blancs en neige en ajoutant le sucre petit à petit, puis incorpore-les délicatement à la crème.",
+      "Verse le café dans une assiette creuse. Passe les biscuits un par un dans le café, rapidement, et tapisse le fond d'un plat.",
+      "Étale la moitié de la crème, refais une couche de biscuits, puis termine avec le reste de crème.",
+      "Couvre et laisse au frigo au moins 4 h, idéalement une nuit. Saupoudre de cacao juste avant de servir.",
+      "Les œufs restent crus : utilise des œufs très frais et évite pour les femmes enceintes."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "mousse-chocolat-2-ingredients",
+    "titre": "Mousse au chocolat 2 ingrédients",
+    "description": "Juste du chocolat noir et des blancs d'œufs : une mousse aérienne, sans sucre ajouté, prête en 30 minutes.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 5,
+    "portions": 4,
+    "cout_par_portion_euros": 0.9,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@dr.jimmy.mohamed",
+    "credit_source_url": "https://www.tiktok.com/@dr.jimmy.mohamed/video/7476923604282723606",
+    "ingredients": [
+      {
+        "nom": "Chocolat noir",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "55 à 70 %"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 5,
+        "unite": "pièce",
+        "precision": "seulement les blancs (150 à 200 g)"
+      }
+    ],
+    "etapes": [
+      "Fais fondre le chocolat dans une casserole à feu très doux, sans jamais chauffer fort.",
+      "Pendant ce temps, monte les blancs en neige bien ferme au batteur électrique : ils doivent ressembler à de la mousse à raser.",
+      "Mélange d'abord une petite partie des blancs au chocolat fondu pour le détendre.",
+      "Ajoute le reste des blancs et incorpore délicatement, en soulevant la masse, sans casser la mousse.",
+      "Verse dans des verres ou des ramequins et place au frais : c'est prêt au bout d'une trentaine de minutes."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "fondant-patate-douce-chocolat",
+    "titre": "Fondant patate douce et chocolat",
+    "description": "Un fondant sans farine ni œufs, juste de la patate douce et du chocolat noir mixés, qui prend au frais.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 20,
+    "portions": 8,
+    "cout_par_portion_euros": 0.6,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "leger"
+    ],
+    "credit_source": "@750g",
+    "credit_source_url": "https://www.tiktok.com/@750g/video/7327252921438063905",
+    "ingredients": [
+      {
+        "nom": "Patate douce",
+        "rayon": "fruits_legumes",
+        "quantite": 600,
+        "unite": "g"
+      },
+      {
+        "nom": "Chocolat noir",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Sirop d'agave",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "facultatif, ou du miel"
+      },
+      {
+        "nom": "Noix de coco râpée",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "precision": "pour le dessus"
+      }
+    ],
+    "etapes": [
+      "Épluche la patate douce, coupe-la en morceaux et fais-la cuire à l'eau ou à la vapeur jusqu'à ce qu'elle soit bien tendre.",
+      "Fais fondre le chocolat au bain-marie.",
+      "Mixe la patate douce avec le chocolat fondu, et un peu de sirop d'agave si tu veux plus sucré.",
+      "Tapisse un petit moule de film alimentaire en le laissant dépasser, puis verse la préparation.",
+      "Laisse prendre 4 h au frigo, démoule et saupoudre de noix de coco râpée."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null,
+    "kcal_par_portion": 250,
+    "proteines_g": 3.5,
+    "glucides_g": 28,
+    "lipides_g": 13,
+    "macros_estimees": true
+  },
+  {
+    "slug": "mango-sticky-rice",
+    "titre": "Mango sticky rice au cuiseur à riz",
+    "description": "Le dessert thaï au riz gluant et lait de coco, servi avec de la mangue fraîche. Le cuiseur à riz fait le gros du travail.",
+    "origine": "thailandaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 30,
+    "portions": 4,
+    "cout_par_portion_euros": 1.3,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@feedmi",
+    "credit_source_url": "https://www.tiktok.com/@feedmi/video/7369396522422734123",
+    "ingredients": [
+      {
+        "nom": "Riz gluant",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Crème de coco",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g",
+        "precision": "1 boîte"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Maïzena",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Mangue",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce",
+        "precision": "bien mûres"
+      },
+      {
+        "nom": "Graines de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Rince le riz gluant plusieurs fois, puis fais-le cuire au cuiseur à riz avec 30 cl d'eau.",
+      "Fais chauffer la crème de coco avec le sucre et une grosse pincée de sel, sans faire bouillir.",
+      "Verse la moitié de cette sauce sur le riz cuit, mélange et laisse reposer pour qu'il l'absorbe.",
+      "Ajoute la maïzena délayée dans une cuillère d'eau au reste de sauce et fais épaissir 1 à 2 minutes.",
+      "Épluche et tranche les mangues. Sers le riz avec la mangue, nappe de sauce et parsème de sésame."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "pasteis-de-nata",
+    "titre": "Pastéis de nata",
+    "description": "Les petits flans portugais à la pâte feuilletée croustillante et crème à la cannelle, à déguster tièdes.",
+    "origine": "portugaise",
+    "difficulte": "moyen",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 20,
+    "portions": 12,
+    "cout_par_portion_euros": 0.35,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@aleratable",
+    "credit_source_url": "https://www.tiktok.com/@aleratable/video/7484898139355352342",
+    "ingredients": [
+      {
+        "nom": "Pâte feuilletée",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "rouleau",
+        "precision": "rectangulaire, environ 250 g"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "cl"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 6,
+        "unite": "pièce",
+        "precision": "seulement les jaunes"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 180,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 10,
+        "unite": "g",
+        "precision": "pour les moules"
+      },
+      {
+        "nom": "Cannelle en bâton",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Roule la pâte sur elle-même pour former un boudin, puis coupe-le en 12 tronçons d'environ 1,5 cm.",
+      "Aplatis chaque tronçon avec les doigts pour en faire un disque et place-le dans un moule à muffins beurré, en remontant sur les bords.",
+      "Dans une casserole, mélange à froid le lait, le sucre et la farine, puis ajoute le bâton de cannelle.",
+      "Fais chauffer en remuant sans arrêt jusqu'à ce que la crème épaississe.",
+      "Laisse tiédir un peu, retire la cannelle et ajoute les jaunes en fouettant.",
+      "Remplis les moules et fais cuire 15 à 20 minutes à 200 °C, jusqu'à ce que le dessus soit bien doré.",
+      "Démoule et laisse refroidir 10 minutes : ils sont meilleurs tièdes."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "crumble-pommes-miel",
+    "titre": "Crumble aux pommes et au miel",
+    "description": "Des pommes poêlées au miel et à la cannelle sous un crumble à l'amande, en petites portions au four ou à l'air fryer.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 25,
+    "portions": 3,
+    "cout_par_portion_euros": 0.9,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@la.cuisine.d.aline",
+    "credit_source_url": "https://www.tiktok.com/@la.cuisine.d.aline/video/7335511867680378145",
+    "ingredients": [
+      {
+        "nom": "Pommes",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 10,
+        "unite": "g",
+        "precision": "pour les pommes"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Poudre d'amande",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre roux",
+        "rayon": "epicerie",
+        "quantite": 70,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre demi-sel",
+        "rayon": "frais",
+        "quantite": 70,
+        "unite": "g",
+        "precision": "froid, en dés"
+      }
+    ],
+    "etapes": [
+      "Coupe les pommes en petits morceaux. Fais-les revenir 10 minutes dans une poêle avec 10 g de beurre, le miel et la cannelle.",
+      "Dans un saladier, mélange la farine, la poudre d'amande et le sucre roux.",
+      "Ajoute le beurre demi-sel en dés et frotte du bout des doigts jusqu'à obtenir un sable grossier.",
+      "Répartis les pommes dans 3 ramequins et recouvre de crumble.",
+      "Fais cuire 15 minutes à 180 °C à l'air fryer, ou 20 à 25 minutes au four, jusqu'à ce que ce soit bien doré."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "pomme-facon-crumble-leger",
+    "titre": "Pomme façon crumble (250 kcal)",
+    "description": "Un crumble express pour une personne, à l'avoine et à la compote, sans beurre, prêt en 20 minutes.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 18,
+    "portions": 1,
+    "cout_par_portion_euros": 0.7,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@handy_mum",
+    "credit_source_url": "https://www.tiktok.com/@handy_mum/video/7459833868309351702",
+    "ingredients": [
+      {
+        "nom": "Pommes",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "petite"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      },
+      {
+        "nom": "Flocons d'avoine",
+        "rayon": "epicerie",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Compote de pomme",
+        "rayon": "epicerie",
+        "quantite": 20,
+        "unite": "g",
+        "precision": "sans sucre ajouté"
+      },
+      {
+        "nom": "Poudre d'amande",
+        "rayon": "epicerie",
+        "quantite": 10,
+        "unite": "g"
+      },
+      {
+        "nom": "Sirop d'érable",
+        "rayon": "epicerie",
+        "quantite": 10,
+        "unite": "g"
+      },
+      {
+        "nom": "Extrait de vanille",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Épluche la pomme, coupe-la en petits morceaux dans un petit plat allant au four et ajoute la cannelle.",
+      "Dans un bol, mélange les flocons d'avoine, la compote, la poudre d'amande et le sirop d'érable, avec un peu de vanille si tu veux.",
+      "Étale ce mélange sur les pommes.",
+      "Fais cuire 15 à 20 minutes à 180 °C, au four ou à l'air fryer. Attention, c'est très chaud à la sortie."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null,
+    "kcal_par_portion": 250,
+    "proteines_g": 5,
+    "glucides_g": 40,
+    "lipides_g": 7,
+    "macros_estimees": true
+  },
+  {
+    "slug": "riz-au-lait-amande",
+    "titre": "Riz au lait d'amande",
+    "description": "Un riz au lait crémeux à la vanille, fait avec du lait d'amande : parfait sans lactose.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 40,
+    "portions": 6,
+    "cout_par_portion_euros": 0.6,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@nicook_off",
+    "credit_source_url": "https://www.tiktok.com/@nicook_off/video/7283541803343613217",
+    "ingredients": [
+      {
+        "nom": "Riz rond",
+        "rayon": "epicerie",
+        "quantite": 125,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 75,
+        "unite": "g"
+      },
+      {
+        "nom": "Lait d'amande",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "l"
+      },
+      {
+        "nom": "Gousse de vanille",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Crème fraîche épaisse",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "facultatif, pas si sans lactose"
+      }
+    ],
+    "etapes": [
+      "Verse le lait d'amande dans une casserole avec le sucre. Fends la gousse de vanille, gratte les graines et ajoute-les avec la gousse.",
+      "Porte à frémissement, puis ajoute le riz.",
+      "Laisse cuire 30 à 40 minutes à feu très doux, en remuant souvent pour que le riz n'accroche pas.",
+      "Quand la texture est bien crémeuse, verse dans un saladier et retire la gousse.",
+      "Pour plus de gourmandise (si tu tolères le lactose), ajoute une cuillère de crème fraîche quand le riz est tiède."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "panna-cotta",
+    "titre": "Panna cotta",
+    "description": "La crème italienne prise à la gélatine, à garnir de fruits rouges, de chocolat fondu ou d'un trait de café.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 5,
+    "portions": 6,
+    "cout_par_portion_euros": 0.8,
+    "regimes": [
+      "sans_gluten"
+    ],
+    "credit_source": "@fattoincasadabenedetta",
+    "credit_source_url": "https://www.tiktok.com/@fattoincasadabenedetta/video/7367972003841576224",
+    "ingredients": [
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "cl",
+        "precision": "entière"
+      },
+      {
+        "nom": "Gélatine en feuilles",
+        "rayon": "epicerie",
+        "quantite": 6,
+        "unite": "g",
+        "precision": "3 feuilles environ"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre vanillé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "sachet"
+      },
+      {
+        "nom": "Fraises",
+        "rayon": "fruits_legumes",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "ou d'autres fruits, pour servir"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce",
+        "precision": "pour les fraises"
+      }
+    ],
+    "etapes": [
+      "Fais ramollir la gélatine dans un bol d'eau froide.",
+      "Dans une casserole, chauffe la crème avec le sucre et le sucre vanillé en remuant.",
+      "Juste avant l'ébullition, retire du feu. Essore la gélatine et ajoute-la en mélangeant bien.",
+      "Verse dans des verres et laisse prendre au frigo au moins 4 h.",
+      "Au moment de servir, garnis de fraises coupées mélangées avec un peu de sucre et de jus de citron (ou de chocolat fondu, ou de café).",
+      "La gélatine est d'origine animale (souvent porc) : il existe de l'agar-agar pour une version végétarienne."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "mochi-mangue-feuille-riz",
+    "titre": "Mochi mangue express",
+    "description": "L'astuce des mochis à la feuille de riz : une bouchée moelleuse garnie de crème et de mangue, en 5 minutes plus un passage au congélateur.",
+    "origine": "japonaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 0,
+    "portions": 4,
+    "cout_par_portion_euros": 0.7,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@subtleasian.baking",
+    "credit_source_url": "https://www.tiktok.com/@subtleasian.baking/video/7225803899381337387",
+    "ingredients": [
+      {
+        "nom": "Galettes de riz",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Crème chantilly en bombe",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "ou une crème végétale pour une version vegan"
+      },
+      {
+        "nom": "Mangue",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Maïzena",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif, pour saupoudrer"
+      }
+    ],
+    "etapes": [
+      "Coupe la mangue en petits cubes.",
+      "Trempe une galette de riz quelques secondes dans de l'eau tiède pour la ramollir et pose-la à plat.",
+      "Dépose au centre un peu de chantilly et quelques cubes de mangue.",
+      "Replie la galette par-dessus en rentrant les côtés, et coupe l'excédent de feuille.",
+      "Place 15 minutes au congélateur, jusqu'à ce que ce soit ferme. Saupoudre d'un peu de maïzena ou de sucre glace si tu veux."
+    ],
+    "type_repas": "dessert",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "lassi-mangue",
+    "titre": "Lassi à la mangue",
+    "description": "La boisson indienne fraîche et onctueuse : mangue, yaourt, lait et un peu de miel mixés avec des glaçons.",
+    "origine": "indienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 0,
+    "portions": 3,
+    "cout_par_portion_euros": 1.2,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@mealswithmax",
+    "credit_source_url": "https://www.tiktok.com/@mealswithmax/video/7525492682945203478",
+    "ingredients": [
+      {
+        "nom": "Mangue",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Yaourt nature",
+        "rayon": "frais",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 15,
+        "unite": "cl"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "precision": "moins si la mangue est très sucrée"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée",
+        "precision": "petite"
+      },
+      {
+        "nom": "Glaçons",
+        "rayon": "surgeles",
+        "quantite": 1,
+        "unite": "poignée"
+      }
+    ],
+    "etapes": [
+      "Coupe la mangue en cubes et récupère la chair.",
+      "Mets-la dans le blender avec le yaourt, le lait, le miel, le jus du demi citron vert et quelques glaçons.",
+      "Mixe 30 à 45 secondes jusqu'à ce que ce soit bien lisse.",
+      "Mets des glaçons et quelques feuilles de menthe froissées dans les verres, verse le lassi et mélange."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "the-a-la-menthe",
+    "titre": "Thé à la menthe",
+    "description": "Le thé vert à la menthe façon Maghreb, avec sa mousse quand on le sert de haut.",
+    "origine": "maghrebine",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 10,
+    "portions": 6,
+    "cout_par_portion_euros": 0.3,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@assia.cgnn",
+    "credit_source_url": "https://www.tiktok.com/@assia.cgnn/video/7355883088913665313",
+    "ingredients": [
+      {
+        "nom": "Thé vert de Chine",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "precision": "type gunpowder"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 60,
+        "unite": "g",
+        "precision": "selon tes goûts"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      }
+    ],
+    "etapes": [
+      "Fais bouillir 1 litre d'eau. Mets le thé dans une théière, verse l'équivalent d'un verre d'eau bouillante et laisse infuser 3 minutes.",
+      "Verse ce premier verre dans un verre et garde-le : c'est l'essence du thé.",
+      "Reverse un verre d'eau bouillante sur le thé, remue et jette cette eau : ça rince le thé et enlève l'amertume.",
+      "Remets le premier verre dans la théière, complète d'eau bouillante sans remplir jusqu'en haut, et pose sur le feu jusqu'à ce que ça monte.",
+      "Éteins, ajoute le sucre, puis refais monter une fois.",
+      "Ajoute la menthe froissée entre tes mains, ferme et laisse infuser quelques minutes. Sers de haut pour faire de la mousse."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "citronnade-menthe",
+    "titre": "Citronnade à la menthe",
+    "description": "Une citronnade maison très parfumée grâce aux zestes frottés avec le sucre et la menthe.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 0,
+    "portions": 6,
+    "cout_par_portion_euros": 0.4,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@danslacuisinedejeremy",
+    "credit_source_url": "https://www.tiktok.com/@danslacuisinedejeremy/video/7499513756846804246",
+    "ingredients": [
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "pièce",
+        "precision": "non traités"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 60,
+        "unite": "g"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 15,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "facultatif, en rondelles"
+      },
+      {
+        "nom": "Glaçons",
+        "rayon": "surgeles",
+        "quantite": 2,
+        "unite": "poignée"
+      }
+    ],
+    "etapes": [
+      "Zeste les citrons en prenant seulement le jaune, pas la peau blanche qui est amère.",
+      "Frotte les zestes entre tes mains avec le sucre et quelques feuilles de menthe pour libérer les parfums.",
+      "Mets ce sucre dans une carafe et presse le jus des citrons par-dessus.",
+      "Ajoute des glaçons, quelques rondelles de citron vert et le reste de la menthe, puis complète avec 1,2 litre d'eau.",
+      "Remue, goûte et ajuste le sucre."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "citronnade-algerienne",
+    "titre": "Citronnade algérienne",
+    "description": "La citronnade crémeuse au lait et à la fleur d'oranger, très rafraîchissante, qu'on boit beaucoup en Algérie.",
+    "origine": "algerienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 0,
+    "portions": 8,
+    "cout_par_portion_euros": 0.35,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@louloukitchen_",
+    "credit_source_url": "https://www.tiktok.com/@louloukitchen_/video/7379910533329325344",
+    "ingredients": [
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "pièce",
+        "precision": "bio, non traités"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre vanillé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "sachet"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 25,
+        "unite": "cl"
+      },
+      {
+        "nom": "Eau de fleur d'oranger",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Glaçons",
+        "rayon": "surgeles",
+        "quantite": 1,
+        "unite": "poignée"
+      }
+    ],
+    "etapes": [
+      "Coupe les 4 citrons en morceaux, en retirant la peau de 2 d'entre eux.",
+      "Mixe-les avec 1,5 litre d'eau et un glaçon.",
+      "Filtre pour retirer la pulpe et les pépins.",
+      "Remets dans le blender avec le lait, la fleur d'oranger, le sucre, le sucre vanillé et la menthe, et mixe encore.",
+      "Sers bien frais avec des glaçons."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "the-glace-menthe-citron",
+    "titre": "Thé glacé menthe-citron sans sucre",
+    "description": "Un thé glacé maison infusé à froid avec de la menthe et du citron, sans sucre ajouté.",
+    "origine": "fusion",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 0,
+    "portions": 4,
+    "cout_par_portion_euros": 0.3,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose",
+      "leger"
+    ],
+    "credit_source": "@thebelgianblondie",
+    "credit_source_url": "https://www.tiktok.com/@thebelgianblondie/video/7389263814564465953",
+    "ingredients": [
+      {
+        "nom": "Thé en sachet",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "le thé de ton choix"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "en rondelles"
+      },
+      {
+        "nom": "Glaçons",
+        "rayon": "surgeles",
+        "quantite": 1,
+        "unite": "poignée"
+      }
+    ],
+    "etapes": [
+      "Mets les feuilles de menthe et les rondelles de citron dans une carafe ou une bouteille.",
+      "Remplis d'1 litre d'eau froide, ajoute le sachet de thé et remue.",
+      "Laisse infuser au frigo au moins 2 h, puis retire le sachet.",
+      "Sers avec des glaçons. Si tu le veux un peu sucré, ajoute un trait de sirop d'érable ou d'agave."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null,
+    "kcal_par_portion": 5,
+    "proteines_g": 0,
+    "glucides_g": 1,
+    "lipides_g": 0,
+    "macros_estimees": true
+  },
+  {
+    "slug": "bissap",
+    "titre": "Bissap (jus d'hibiscus)",
+    "description": "La boisson rouge à la fleur d'hibiscus, parfumée à la menthe, à l'ananas et à la fleur d'oranger. À préparer la veille.",
+    "origine": "senegalaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 30,
+    "portions": 12,
+    "cout_par_portion_euros": 0.4,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@bypam__",
+    "credit_source_url": "https://www.tiktok.com/@bypam__/video/7353638325393132833",
+    "ingredients": [
+      {
+        "nom": "Fleurs d'hibiscus séchées",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Jus d'ananas",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "cl"
+      },
+      {
+        "nom": "Extrait de vanille",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Eau de fleur d'oranger",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Rince les fleurs d'hibiscus à l'eau froide.",
+      "Fais bouillir 3 litres d'eau, ajoute les fleurs et la menthe, et laisse bouillir 30 minutes.",
+      "Filtre, puis ajoute le sucre et mélange pour le faire fondre.",
+      "Ajoute la vanille, la fleur d'oranger et le jus d'ananas.",
+      "Mets en bouteilles et laisse au frais toute une nuit : il se boit bien froid."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "chai-latte-maison",
+    "titre": "Chaï latte maison",
+    "description": "Un lait d'avoine infusé à la cannelle, à la cardamome et au clou de girofle, adouci au miel.",
+    "origine": "indienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 2,
+    "temps_cuisson_min": 10,
+    "portions": 1,
+    "cout_par_portion_euros": 0.6,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@chez_sas",
+    "credit_source_url": "https://www.tiktok.com/@chez_sas/video/7459045347885632790",
+    "ingredients": [
+      {
+        "nom": "Lait végétal",
+        "rayon": "frais",
+        "quantite": 25,
+        "unite": "cl",
+        "precision": "d'avoine"
+      },
+      {
+        "nom": "Cannelle en bâton",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Cardamome",
+        "rayon": "epicerie",
+        "quantite": 6,
+        "unite": "pièce",
+        "precision": "graines ou gousses"
+      },
+      {
+        "nom": "Clous de girofle",
+        "rayon": "epicerie",
+        "quantite": 6,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée",
+        "precision": "pour le dessus"
+      }
+    ],
+    "etapes": [
+      "Mets le lait d'avoine dans une casserole avec les bâtons de cannelle, la cardamome, les clous de girofle et le miel.",
+      "Laisse infuser une dizaine de minutes à feu moyen, sans faire bouillir.",
+      "Verse dans une tasse en filtrant avec une petite passoire pour retirer les épices.",
+      "Si tu veux, ajoute un peu de lait moussé, puis saupoudre de cannelle."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "horchata",
+    "titre": "Horchata",
+    "description": "La boisson mexicaine au riz et à la cannelle, douce et crémeuse, à préparer la veille. Délicieuse aussi avec un expresso.",
+    "origine": "mexicaine",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 0,
+    "portions": 8,
+    "cout_par_portion_euros": 0.5,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@alexhomebarista",
+    "credit_source_url": "https://www.tiktok.com/@alexhomebarista/video/7333408611625930014",
+    "ingredients": [
+      {
+        "nom": "Riz long",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Cannelle en bâton",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Lait concentré sucré",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "boîte",
+        "precision": "environ 400 g"
+      },
+      {
+        "nom": "Lait concentré non sucré",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "boîte",
+        "precision": "environ 400 g"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée",
+        "precision": "pour le dessus"
+      }
+    ],
+    "etapes": [
+      "Mets le riz et les bâtons de cannelle dans un grand récipient avec 1 litre d'eau, couvre et laisse tremper au frigo toute une nuit.",
+      "Le lendemain, mixe le tout jusqu'à ce que ce soit très fin, puis filtre.",
+      "Ajoute le lait concentré sucré et le lait concentré non sucré, et mélange.",
+      "Sers sur des glaçons avec une pincée de cannelle, et un expresso par-dessus si tu aimes."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null
+  },
+  {
+    "slug": "smoothie-proteine-banane-avoine",
+    "titre": "Smoothie protéiné banane, avoine et cacahuète",
+    "description": "Un smoothie complet pour la prise de masse : banane, avoine, beurre de cacahuète et whey.",
+    "origine": "fusion",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 0,
+    "portions": 1,
+    "cout_par_portion_euros": 1.5,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "prise_de_masse"
+    ],
+    "credit_source": "@tiboinshape",
+    "credit_source_url": "https://www.tiktok.com/@tiboinshape/video/7354389388333239584",
+    "ingredients": [
+      {
+        "nom": "Lait d'amande",
+        "rayon": "epicerie",
+        "quantite": 20,
+        "unite": "cl"
+      },
+      {
+        "nom": "Banane",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Beurre de cacahuète",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Flocons d'avoine",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Whey",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      }
+    ],
+    "etapes": [
+      "Mets tous les ingrédients dans le blender.",
+      "Mixe jusqu'à ce que ce soit bien lisse, et ajoute un peu de lait si c'est trop épais.",
+      "Bois tout de suite."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null,
+    "kcal_par_portion": 460,
+    "proteines_g": 34,
+    "glucides_g": 50,
+    "lipides_g": 14,
+    "macros_estimees": true
+  },
+  {
+    "slug": "smoothie-proteine-chocolat-banane",
+    "titre": "Smoothie protéiné chocolat-banane (25 g)",
+    "description": "Un smoothie à environ 25 g de protéines au yaourt grec, à boire après le sport. Deux variantes en bonus : fraise ou mangue.",
+    "origine": "fusion",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 0,
+    "portions": 1,
+    "cout_par_portion_euros": 1.4,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "prise_de_masse"
+    ],
+    "credit_source": "@yumiaouss",
+    "credit_source_url": "https://www.tiktok.com/@yumiaouss/video/7493936542541516055",
+    "ingredients": [
+      {
+        "nom": "Lait de soja",
+        "rayon": "epicerie",
+        "quantite": 25,
+        "unite": "cl"
+      },
+      {
+        "nom": "Graines de chia",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "trempées dans un peu de lait (pudding de chia)"
+      },
+      {
+        "nom": "Yaourt grec",
+        "rayon": "frais",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Banane",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "bien mûre"
+      },
+      {
+        "nom": "Dattes",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Beurre de cacahuète",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Cacao en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "non sucré"
+      }
+    ],
+    "etapes": [
+      "La veille ou 15 minutes avant, laisse gonfler les graines de chia dans un peu de lait de soja.",
+      "Mets tous les ingrédients dans le blender et mixe jusqu'à ce que ce soit lisse.",
+      "Variante fraise : remplace la banane, le beurre de cacahuète et le cacao par une poignée de fraises, une cuillère de cottage cheese et une cuillère de purée de cajou.",
+      "Variante mangue : remplace le yaourt par 200 g de tofu soyeux, et ajoute une poignée de mangue surgelée, une poignée d'épinards et une cuillère de purée de noisette."
+    ],
+    "type_repas": "boisson",
+    "image_url": null,
+    "image_credit": null,
+    "image_source_url": null,
+    "kcal_par_portion": 470,
+    "proteines_g": 25,
+    "glucides_g": 50,
+    "lipides_g": 20,
+    "macros_estimees": true
   }
 ]

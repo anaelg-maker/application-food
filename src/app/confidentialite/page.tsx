@@ -56,6 +56,10 @@ export default function PageConfidentialite() {
             <strong>Tes favoris, les recettes que tu as faites et tes notes</strong> : pour retrouver tes recettes
             et calculer la note moyenne. Les autres voient seulement la moyenne, jamais qui a noté quoi.
           </li>
+          <li>
+            <strong>Les recettes que tu ajoutes</strong> (lien ou photo) : le contenu est envoyé à notre fournisseur
+            d&apos;IA (Anthropic) pour être mis au format, puis gardé dans ton compte, visible par toi seul.
+          </li>
         </ul>
       </section>
 

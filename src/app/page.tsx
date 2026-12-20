@@ -53,7 +53,14 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
         <h1 className="font-titre text-3xl font-semibold md:text-4xl">
           {profil?.prenom ? `Qu'est-ce qu'on mange, ${profil.prenom} ?` : "Qu'est-ce qu'on mange ?"}
         </h1>
-        <p className="text-gris">Des recettes simples, rapides et économiques.</p>
+        <p className="text-gris">
+          Des recettes simples, rapides et économiques.{" "}
+          {profil && (
+            <Link href="/mes-recettes" className="font-medium whitespace-nowrap text-sauge underline underline-offset-4">
+              + Ajouter ma recette
+            </Link>
+          )}
+        </p>
       </section>
 
       {compteSupprime && (

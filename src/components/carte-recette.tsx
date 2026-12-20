@@ -1,0 +1,47 @@
+import Link from "next/link";
+import { DIFFICULTES, formaterDuree, formaterPrix, libelleOrigine } from "@/lib/libelles";
+import type { Recette } from "@/lib/recettes";
+import { IconeHorloge, IconeToque } from "./icones";
+
+// Teinte de fond selon l'origine, en attendant les vraies photos.
+const TEINTES = ["bg-sauge-clair", "bg-terracotta-clair", "bg-creme-fonce"];
+const teinte = (texte: string) =>
+  TEINTES[[...texte].reduce((somme, c) => somme + c.charCodeAt(0), 0) % TEINTES.length];
+
+export function CarteRecette({ recette }: { recette: Recette }) {
+  return (
+    <Link
+      href={`/recettes/${recette.slug}`}
+      className="group flex w-full flex-col overflow-hidden rounded-carte border border-trait bg-carte transition hover:-translate-y-0.5 hover:shadow-md"
+    >
+      <div className={`flex aspect-[16/9] items-end p-4 ${teinte(recette.origine)}`}>
+        {recette.image_url ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={recette.image_url} alt="" className="size-full object-cover" />
+        ) : (
+          <span className="rounded-full bg-carte/80 px-3 py-1 text-xs font-medium text-encre">
+            {libelleOrigine(recette.origine)}
+          </span>
+        )}
+      </div>
+      <div className="flex flex-1 flex-col gap-2 p-4">
+        <h2 className="font-titre text-lg leading-snug font-semibold group-hover:text-sauge-fonce">
+          {recette.titre}
+        </h2>
+        <ul className="mt-auto flex flex-wrap gap-x-4 gap-y-1 text-sm text-gris">
+          <li className="inline-flex items-center gap-1">
+            <IconeHorloge />
+            {formaterDuree(recette.temps_total_min)}
+          </li>
+          <li className="inline-flex items-center gap-1">
+            <IconeToque />
+            {DIFFICULTES[recette.difficulte]}
+          </li>
+          <li className="font-medium text-terracotta">
+            {formaterPrix(recette.cout_par_portion_euros)} / pers.
+          </li>
+        </ul>
+      </div>
+    </Link>
+  );
+}

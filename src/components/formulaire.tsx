@@ -1,0 +1,67 @@
+"use client";
+
+import { useActionState } from "react";
+import type { EtatFormulaire } from "@/app/compte/actions";
+
+type Action = (etat: EtatFormulaire, form: FormData) => Promise<EtatFormulaire>;
+
+// Formulaire commun : affiche l'erreur ou le message renvoyé par le serveur.
+export function Formulaire({
+  action,
+  boutonTexte,
+  children,
+}: {
+  action: Action;
+  boutonTexte: string;
+  children: React.ReactNode;
+}) {
+  const [etat, envoyer, enCours] = useActionState(action, {});
+  return (
+    <form action={envoyer} className="flex flex-col gap-5">
+      {children}
+      {etat.erreur && (
+        <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm text-terracotta">
+          {etat.erreur}
+        </p>
+      )}
+      {etat.message && (
+        <p role="status" className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+          {etat.message}
+        </p>
+      )}
+      <button
+        type="submit"
+        disabled={enCours}
+        className="min-h-12 rounded-full bg-sauge px-6 font-semibold text-white transition hover:bg-sauge-fonce disabled:opacity-60"
+      >
+        {enCours ? "Un instant…" : boutonTexte}
+      </button>
+    </form>
+  );
+}
+
+export function Champ({
+  label,
+  aide,
+  ...props
+}: React.InputHTMLAttributes<HTMLInputElement> & { label: string; aide?: string; name: string }) {
+  const id = `champ-${props.name}`;
+  return (
+    <div className="flex flex-col gap-1.5">
+      <label htmlFor={id} className="text-sm font-medium">
+        {label}
+      </label>
+      <input
+        id={id}
+        {...props}
+        aria-describedby={aide ? `${id}-aide` : undefined}
+        className="h-12 rounded-xl border border-trait bg-carte px-4 text-base focus:border-sauge"
+      />
+      {aide && (
+        <p id={`${id}-aide`} className="text-sm text-gris">
+          {aide}
+        </p>
+      )}
+    </div>
+  );
+}

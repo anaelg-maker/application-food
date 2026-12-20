@@ -1,0 +1,75 @@
+import Link from "next/link";
+import { Suspense } from "react";
+import { CarteRecette } from "@/components/carte-recette";
+import { Filtres } from "@/components/filtres";
+import { DIFFICULTES, REGIMES, type Difficulte } from "@/lib/libelles";
+import { profilConnecte } from "@/lib/profil";
+import { chercherRecettes, origineDisponibles } from "@/lib/recettes";
+
+const nombreOuRien = (valeur?: string) => {
+  const n = Number(valeur);
+  return Number.isFinite(n) && n > 0 ? n : undefined;
+};
+
+export default async function PageRecettes({ searchParams }: PageProps<"/">) {
+  const params = await searchParams;
+  const lire = (cle: string) => (typeof params[cle] === "string" ? (params[cle] as string) : undefined);
+  const difficulte = lire("difficulte");
+
+  const [profil, origines] = await Promise.all([profilConnecte(), origineDisponibles()]);
+  // Les régimes du profil filtrent le feed automatiquement.
+  const regimes = profil?.regimes ?? [];
+
+  const recettes = await chercherRecettes({
+    recherche: lire("q"),
+    tempsMax: nombreOuRien(lire("temps")),
+    difficulte: difficulte && difficulte in DIFFICULTES ? (difficulte as Difficulte) : undefined,
+    origine: lire("origine"),
+    prixMax: nombreOuRien(lire("prix")),
+    regimes,
+  });
+
+  return (
+    <div className="flex flex-col gap-6">
+      <section className="flex flex-col gap-1">
+        <h1 className="font-titre text-3xl font-semibold md:text-4xl">
+          {profil?.prenom ? `Qu'est-ce qu'on mange, ${profil.prenom} ?` : "Qu'est-ce qu'on mange ?"}
+        </h1>
+        <p className="text-gris">Des recettes simples, rapides et pas chères.</p>
+      </section>
+
+      <Suspense>
+        <Filtres origines={origines} />
+      </Suspense>
+
+      {regimes.length > 0 && (
+        <p className="text-sm text-gris">
+          Adapté à ton profil : {regimes.map((r) => REGIMES[r]).join(", ")}.{" "}
+          <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
+            Modifier
+          </Link>
+        </p>
+      )}
+
+      {recettes.length === 0 ? (
+        <div className="rounded-carte border border-dashed border-trait p-8 text-center">
+          <p className="font-titre text-xl">Aucune recette ne correspond.</p>
+          <p className="mt-1 text-gris">Essaie d&apos;enlever un filtre ou de chercher un autre mot.</p>
+        </div>
+      ) : (
+        <>
+          <p className="text-sm text-gris" aria-live="polite">
+            {recettes.length} recette{recettes.length > 1 ? "s" : ""}
+          </p>
+          <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {recettes.map((r) => (
+              <li key={r.slug} className="flex">
+                <CarteRecette recette={r} />
+              </li>
+            ))}
+          </ul>
+        </>
+      )}
+    </div>
+  );
+}

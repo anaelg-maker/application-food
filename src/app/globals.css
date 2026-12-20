@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+/* Direction artistique « Marché du dimanche » : crème, vert sauge, terracotta. */
+@theme {
+  --color-creme: #f6efe2;
+  --color-creme-fonce: #ece2cf;
+  --color-carte: #fffbf4;
+  --color-encre: #2b2a24;
+  --color-gris: #5e5a50;
+  --color-trait: #ddd2bd;
+  --color-sauge: #4a6636;
+  --color-sauge-fonce: #3a5229;
+  --color-sauge-clair: #dfe7d4;
+  --color-terracotta: #a44a28;
+  --color-terracotta-clair: #f3dccf;
+
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+  --font-titre: var(--font-fraunces), Georgia, serif;
+
+  --radius-carte: 1.25rem;
+}
+
+html {
+  background: var(--color-creme);
+  color: var(--color-encre);
+}
+
+body {
+  font-family: var(--font-sans);
+}
+
+:focus-visible {
+  outline: 3px solid var(--color-sauge);
+  outline-offset: 2px;
+}

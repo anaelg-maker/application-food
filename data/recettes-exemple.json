@@ -8038,8 +8038,8 @@
     "difficulte": "facile",
     "temps_preparation_min": 15,
     "temps_cuisson_min": 0,
-    "portions": 20,
-    "cout_par_portion_euros": 0.4,
+    "portions": 10,
+    "cout_par_portion_euros": 0.8,
     "regimes": [
       "vegetarien",
       "halal",
@@ -8121,14 +8121,14 @@
     "etapes": [
       "Mixe tous les ingrédients ensemble, ou les solides un par un si ton mixeur est petit.",
       "Ajuste avec le lait jusqu'à ce que la pâte se tienne.",
-      "Roule en une vingtaine de boules.",
+      "Roule en une vingtaine de boules (une portion, c'est deux boules).",
       "Garde-les une semaine au frigo ou un mois au congélateur."
     ],
     "type_repas": "encas",
-    "kcal_par_portion": 110,
-    "proteines_g": 4,
-    "glucides_g": 14,
-    "lipides_g": 4,
+    "kcal_par_portion": 220,
+    "proteines_g": 8,
+    "glucides_g": 28,
+    "lipides_g": 8,
     "macros_estimees": true
   },
   {

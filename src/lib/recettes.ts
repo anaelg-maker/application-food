@@ -26,6 +26,7 @@ export type Recette = {
   proteines_g?: number | null;
   glucides_g?: number | null;
   lipides_g?: number | null;
+  macros_estimees?: boolean;
   temps_preparation_min: number;
   temps_cuisson_min: number;
   temps_total_min: number;
@@ -81,7 +82,7 @@ async function lireRecettesDansLaBase(): Promise<Recette[]> {
   const { data, error } = await supabase
     .from("recettes")
     .select(
-      "slug, titre, description, origine, difficulte, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, image_credit, image_source_url, credit_source, credit_source_url, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
+      "slug, titre, description, origine, difficulte, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, image_credit, image_source_url, credit_source, credit_source_url, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
     )
     .order("cree_le", { ascending: false });
 

@@ -140,7 +140,10 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
               </div>
             ))}
           </dl>
-          <p className="mt-2 text-center text-xs text-gris">Par portion, valeurs estimées.</p>
+          <p className="mt-2 text-center text-xs text-gris">{recette.macros_estimees === false
+              ? `Par portion, chiffres de ${recette.credit_source ?? "la créatrice ou du créateur"}.`
+              : "Par portion, valeurs estimées."}
+          </p>
         </section>
       )}
 

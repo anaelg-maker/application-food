@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ListeCourses } from "@/components/liste-courses";
 import { listeDeCourses } from "@/lib/courses";
+import { driveDuMagasin } from "@/lib/drives";
 import { monPlacard } from "@/lib/placard";
 import { profilConnecte } from "@/lib/profil";
 import { lundiDeLaSemaine, maSemaine } from "@/lib/semaine";
@@ -39,6 +40,7 @@ export default async function PageCourses() {
   const [semaine, placard] = await Promise.all([maSemaine(profil.id), monPlacard(profil.id)]);
   const liste = listeDeCourses(semaine, placard);
   const auPlacard = liste.auPlacard;
+  const drive = profil.magasin ? driveDuMagasin(profil.magasin) : null;
   // Avec une boucherie halal ou casher choisie, la viande s'achète là-bas.
   const rayons = liste.rayons.map((r) =>
     r.rayon === "boucherie" && profil.boucherie ? { ...r, libelle: `Boucherie, chez ${profil.boucherie.nom}` } : r,
@@ -63,6 +65,11 @@ export default async function PageCourses() {
           <span className="min-w-0">
             <span className="block text-sm text-gris">Tes courses chez</span>
             <span className="block truncate font-semibold">{profil.magasin.nom}</span>
+            {drive && !drive.url && (
+              <span className="block text-sm text-gris">
+                {"sansDrive" in drive && drive.sansDrive ? "Pas de drive dans cette enseigne : ta liste t'accompagne en magasin." : "Pas de drive connu pour ce magasin."}
+              </span>
+            )}
             {profil.boucherie && (
               <span className="block truncate text-sm text-gris">Viande chez {profil.boucherie.nom}</span>
             )}
@@ -99,7 +106,11 @@ export default async function PageCourses() {
           </Link>
         </div>
       ) : (
-        <ListeCourses rayons={rayons} semaine={lundiDeLaSemaine()} />
+        <ListeCourses
+          rayons={rayons}
+          semaine={lundiDeLaSemaine()}
+          drive={drive && drive.url ? { nom: drive.nom, url: drive.url } : null}
+        />
       )}
 
       {auPlacard.length > 0 && (

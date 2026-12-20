@@ -5,7 +5,15 @@ import { rangerAuPlacard } from "@/app/placard/actions";
 import { formaterQuantite, type RayonCourses } from "@/lib/courses";
 
 // Liste cochable. Les cases cochées sont gardées sur cet appareil, pour la semaine en cours.
-export function ListeCourses({ rayons, semaine }: { rayons: RayonCourses[]; semaine: string }) {
+export function ListeCourses({
+  rayons,
+  semaine,
+  drive = null,
+}: {
+  rayons: RayonCourses[];
+  semaine: string;
+  drive?: { nom: string; url: string } | null;
+}) {
   const cleStockage = `courses-cochees-${semaine}`;
   const [cochees, setCochees] = useState<Set<string>>(new Set());
   const [message, setMessage] = useState("");
@@ -80,8 +88,33 @@ export function ListeCourses({ rayons, semaine }: { rayons: RayonCourses[]; sema
     }
   };
 
+  // Ouvre le drive dans un nouvel onglet, avec la liste déjà copiée pour la coller dans sa recherche.
+  const ouvrirDrive = () => {
+    if (!drive) return;
+    const onglet = window.open(drive.url, "_blank", "noopener");
+    navigator.clipboard
+      ?.writeText(`Liste de courses\n\n${texte()}`)
+      .then(() => setMessage(`Liste copiée. Retrouve-la dans ton presse-papiers sur ${drive.nom}.`))
+      .catch(() => {});
+    if (!onglet) window.location.href = drive.url;
+  };
+
   return (
     <div className="flex flex-col gap-6">
+      {drive && (
+        <div className="flex flex-col gap-2 rounded-carte border border-sauge bg-sauge-clair/50 p-4">
+          <button
+            type="button"
+            onClick={ouvrirDrive}
+            className="min-h-12 rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce"
+          >
+            Commander sur {drive.nom} ↗
+          </button>
+          <p className="text-center text-xs text-gris">
+            Ta liste est copiée en même temps. Le panier rempli automatiquement arrivera plus tard.
+          </p>
+        </div>
+      )}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-gris" aria-live="polite">
           {restants === 0 ? "Tout est dans le panier !" : `${restants} article${restants > 1 ? "s" : ""} sur ${total} à acheter`}

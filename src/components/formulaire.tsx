@@ -9,10 +9,12 @@ type Action = (etat: EtatFormulaire, form: FormData) => Promise<EtatFormulaire>;
 export function Formulaire({
   action,
   boutonTexte,
+  danger = false,
   children,
 }: {
   action: Action;
   boutonTexte: string;
+  danger?: boolean;
   children: React.ReactNode;
 }) {
   const [etat, envoyer, enCours] = useActionState(action, {});
@@ -32,7 +34,9 @@ export function Formulaire({
       <button
         type="submit"
         disabled={enCours}
-        className="min-h-12 rounded-full bg-sauge px-6 font-semibold text-white transition hover:bg-sauge-fonce disabled:opacity-60"
+        className={`min-h-12 rounded-full px-6 font-semibold text-white transition disabled:opacity-60 ${
+          danger ? "bg-terracotta hover:brightness-90" : "bg-sauge hover:bg-sauge-fonce"
+        }`}
       >
         {enCours ? "Un instant…" : boutonTexte}
       </button>

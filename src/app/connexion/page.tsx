@@ -17,7 +17,7 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
       <AvertissementSupabase />
       {erreur === "lien" && (
         <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm text-terracotta">
-          Ce lien n&apos;est plus valable. Connecte-toi ou crée ton compte à nouveau.
+          Ce lien n&apos;a pas pu ouvrir ta session. Ton compte est sans doute déjà activé : essaie de te connecter.
         </p>
       )}
       <Formulaire action={connecter} boutonTexte="Se connecter">

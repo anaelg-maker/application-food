@@ -1,6 +1,6 @@
 import "server-only";
 import exemples from "../../data/recettes-exemple.json";
-import type { Difficulte, Regime } from "./libelles";
+import type { Difficulte, Objectif, Regime, Restriction } from "./libelles";
 import { supabaseEstConfigure } from "./supabase/config";
 import { creerClientServeur } from "./supabase/server";
 
@@ -36,7 +36,8 @@ export type Filtres = {
   difficulte?: Difficulte;
   origine?: string;
   prixMax?: number;
-  regimes?: Regime[];
+  restrictions?: Restriction[];
+  objectif?: Objectif | null;
 };
 
 const recettesExemple: Recette[] = (exemples as Omit<Recette, "temps_total_min">[]).map((r) => ({
@@ -105,7 +106,8 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
     if (filtres.difficulte && r.difficulte !== filtres.difficulte) return false;
     if (filtres.origine && r.origine !== filtres.origine) return false;
     if (filtres.prixMax && r.cout_par_portion_euros > filtres.prixMax) return false;
-    if (filtres.regimes?.some((regime) => !r.regimes.includes(regime))) return false;
+    if (filtres.restrictions?.some((regime) => !r.regimes.includes(regime))) return false;
+    if (filtres.objectif && !r.regimes.includes(filtres.objectif)) return false;
     return true;
   });
 }

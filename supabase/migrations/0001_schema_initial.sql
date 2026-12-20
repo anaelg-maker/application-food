@@ -6,8 +6,10 @@
 -- ---------------------------------------------------------------------
 -- Listes de valeurs autorisées (gardées en un seul endroit)
 -- ---------------------------------------------------------------------
--- Régimes : vegetarien, vegan, halal, casher, sans_gluten, sans_lactose,
---           prise_de_masse, leger
+-- Régimes (restrictions, cumulables) : vegetarien, vegan, halal, casher,
+--           sans_gluten, sans_lactose
+-- Objectifs (un seul à la fois) : prise_de_masse, leger
+-- Une recette porte les deux sortes d'étiquettes dans sa colonne regimes.
 -- Difficulté : facile, moyen, avance
 
 create or replace function public.regimes_valides(valeurs text[])
@@ -29,11 +31,18 @@ create table public.profils (
   prenom              text check (char_length(prenom) <= 60),
   nb_personnes        smallint not null default 1 check (nb_personnes between 1 and 12),
   budget_hebdo_euros  numeric(6, 2) check (budget_hebdo_euros is null or budget_hebdo_euros between 0 and 2000),
-  regimes             text[] not null default '{}' check (public.regimes_valides(regimes)),
+  -- Restrictions alimentaires : données sensibles, stockées seulement avec consentement.
+  regimes             text[] not null default '{}'
+                      check (public.regimes_valides(regimes) and not regimes && array['prise_de_masse', 'leger']::text[]),
+  regimes_consentement_le timestamptz,
+  objectif            text check (objectif in ('prise_de_masse', 'leger')),
   -- Commerce choisi plus tard grâce à la géolocalisation
   code_postal         text check (code_postal ~ '^[0-9]{5}$'),
   cree_le             timestamptz not null default now(),
-  modifie_le          timestamptz not null default now()
+  modifie_le          timestamptz not null default now(),
+  -- Pas de régime enregistré sans date de consentement.
+  constraint regimes_avec_consentement
+    check (cardinality(regimes) = 0 or regimes_consentement_le is not null)
 );
 
 comment on column public.profils.regimes is
@@ -44,6 +53,8 @@ alter table public.profils enable row level security;
 -- Chacun ne voit et ne modifie que son propre profil.
 create policy "lire son profil" on public.profils
   for select using (auth.uid() = id);
+create policy "créer son profil" on public.profils
+  for insert with check (auth.uid() = id);
 create policy "modifier son profil" on public.profils
   for update using (auth.uid() = id) with check (auth.uid() = id);
 
@@ -146,3 +157,24 @@ create policy "lire les ingrédients des recettes publiées" on public.recette_i
       where r.id = recette_id and r.statut = 'publiee'
     )
   );
+
+-- ---------------------------------------------------------------------
+-- Droit à l'effacement : chacun peut supprimer son propre compte.
+-- Le profil part avec (on delete cascade). Aucune clé secrète nécessaire.
+-- ---------------------------------------------------------------------
+create or replace function public.supprimer_mon_compte()
+returns void
+language plpgsql
+security definer
+set search_path = ''
+as $$
+begin
+  if auth.uid() is null then
+    raise exception 'Non connecté';
+  end if;
+  delete from auth.users where id = auth.uid();
+end;
+$$;
+
+revoke all on function public.supprimer_mon_compte() from public, anon;
+grant execute on function public.supprimer_mon_compte() to authenticated;

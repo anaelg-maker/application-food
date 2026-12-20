@@ -1,5 +1,6 @@
 // Transforme data/recettes-exemple.json en supabase/seed.sql.
 // Lance : npm run seed:generer
+// Le seed peut être relancé autant de fois qu'on veut : il met à jour les recettes existantes.
 import { readFileSync, writeFileSync } from "node:fs";
 
 const recettes = JSON.parse(
@@ -23,7 +24,7 @@ for (const r of recettes) for (const i of r.ingredients) ingredients.set(i.nom, 
 lignes.push("insert into public.ingredients (nom, rayon) values");
 lignes.push(
   [...ingredients].map(([nom, rayon]) => `  (${texte(nom)}, ${texte(rayon)})`).join(",\n") +
-    "\non conflict (nom) do nothing;",
+    "\non conflict (nom) do update set rayon = excluded.rayon;",
   "",
 );
 
@@ -31,15 +32,17 @@ for (const r of recettes) {
   lignes.push(
     `insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source)`,
     `values (${texte(r.slug)}, ${texte(r.titre)}, ${texte(r.description)}, ${texte(r.origine)}, ${texte(r.difficulte)}, ${nombre(r.temps_preparation_min)}, ${nombre(r.temps_cuisson_min)}, ${nombre(r.portions)}, ${nombre(r.cout_par_portion_euros)}, ${tableau(r.regimes)}, ${tableau(r.etapes)}, ${texte(r.credit_source ?? null)})`,
-    "on conflict (slug) do nothing;",
+    "on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source;",
     "",
+    // On repart de zéro pour les ingrédients de la recette, pour suivre le JSON.
+    `delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = ${texte(r.slug)});`,
   );
   r.ingredients.forEach((i, ordre) => {
     lignes.push(
       `insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)`,
       `select r.id, i.id, ${nombre(i.quantite)}, ${texte(i.unite)}, ${texte(i.precision ?? null)}, ${ordre}`,
       `from public.recettes r, public.ingredients i where r.slug = ${texte(r.slug)} and i.nom = ${texte(i.nom)}`,
-      "on conflict do nothing;",
+      "on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;",
     );
   });
   lignes.push("");

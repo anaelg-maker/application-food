@@ -39,9 +39,10 @@ export function Filtres({ origines }: { origines: string[] }) {
   const params = useSearchParams();
   const [enCours, demarrer] = useTransition();
 
-  const changer = (cle: string, valeur: string | null) => {
+  // bascule = true pour les puces : un 2e appui enlève le filtre.
+  const changer = (cle: string, valeur: string | null, bascule = true) => {
     const suivants = new URLSearchParams(params);
-    if (valeur === null || valeur === "" || params.get(cle) === valeur) suivants.delete(cle);
+    if (valeur === null || valeur === "" || (bascule && params.get(cle) === valeur)) suivants.delete(cle);
     else suivants.set(cle, valeur);
     const requete = suivants.toString();
     demarrer(() => router.replace(requete ? `${chemin}?${requete}` : chemin, { scroll: false }));
@@ -55,7 +56,7 @@ export function Filtres({ origines }: { origines: string[] }) {
         role="search"
         onSubmit={(e) => {
           e.preventDefault();
-          changer("q", new FormData(e.currentTarget).get("q")?.toString().trim() ?? "");
+          changer("q", new FormData(e.currentTarget).get("q")?.toString().trim() ?? "", false);
         }}
         className="relative"
       >

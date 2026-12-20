@@ -12,7 +12,14 @@ export const REGIMES = {
 } as const;
 
 export type Regime = keyof typeof REGIMES;
-export const LISTE_REGIMES = Object.keys(REGIMES) as Regime[];
+
+// Restrictions : on peut en cumuler plusieurs, la recette doit toutes les respecter.
+export const RESTRICTIONS = ["vegetarien", "vegan", "halal", "casher", "sans_gluten", "sans_lactose"] as const;
+export type Restriction = (typeof RESTRICTIONS)[number];
+
+// Objectifs : un seul à la fois (prise de masse et léger sont contradictoires).
+export const OBJECTIFS = ["prise_de_masse", "leger"] as const;
+export type Objectif = (typeof OBJECTIFS)[number];
 
 export const DIFFICULTES = {
   facile: "Facile",

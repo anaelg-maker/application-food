@@ -25,13 +25,18 @@ Puis ouvre http://localhost:3000. Sans Supabase, l'appli marche en **mode démo*
 
 Supabase est gratuit pour démarrer (offre Free), ce qui tient dans le budget de test.
 
-1. Crée un compte sur https://supabase.com puis un projet (région : Europe, par exemple Paris ou Francfort).
+1. Crée un compte sur https://supabase.com puis un projet. **Choisis une région européenne** (Paris ou Francfort) : c'est important pour le RGPD.
 2. Dans le projet, ouvre **SQL Editor**, colle le contenu de `supabase/migrations/0001_schema_initial.sql` et clique sur **Run**. Cela crée les tables.
 3. Fais pareil avec `supabase/seed.sql` pour ajouter les 10 recettes d'exemple.
 4. Dans **Project Settings > API Keys**, copie l'URL du projet et la clé « publishable ».
 5. Copie le fichier `.env.example` en `.env.local` et colle ces deux valeurs dedans.
-6. Dans **Authentication > URL Configuration**, mets `http://localhost:3000` comme « Site URL » (tu ajouteras l'adresse en ligne plus tard).
-7. Relance `npm run dev`. Les comptes fonctionnent.
+6. Dans **Authentication > URL Configuration**, mets `http://localhost:3000` comme « Site URL », et ajoute `http://localhost:3000/**` dans « Redirect URLs » (tu ajouteras l'adresse en ligne plus tard).
+7. Dans **Authentication > Sign In / Providers > Email**, mets la longueur minimum du mot de passe à **8**.
+8. Dans **Authentication > Emails > Confirm signup**, remplace le lien du message par celui-ci (il marche même si on ouvre le mail sur un autre appareil ou dans l'appli mail du téléphone) :
+   ```html
+   <a href="{{ .SiteURL }}/auth/confirm?token_hash={{ .TokenHash }}&type=email">Activer mon compte</a>
+   ```
+9. Relance `npm run dev`. Les comptes fonctionnent.
 
 > Astuce pendant les tests : dans **Authentication > Sign In / Providers > Email**, tu peux désactiver « Confirm email » pour ne pas avoir à cliquer sur un lien à chaque compte de test.
 
@@ -43,9 +48,9 @@ Les recettes d'exemple sont dans `data/recettes-exemple.json`. Après une modifi
 npm run seed:generer
 ```
 
-Cela régénère `supabase/seed.sql`, à relancer dans le SQL Editor de Supabase.
+Cela régénère `supabase/seed.sql`, à relancer dans le SQL Editor de Supabase. Tu peux le relancer autant de fois que tu veux : les recettes déjà en base sont mises à jour.
 
-Chaque recette a : un titre, une description, une **origine** (italienne, indienne…), une **difficulté** (`facile`, `moyen`, `avance`), un **temps** de préparation et de cuisson en minutes, un **coût par portion** en euros, des **régimes** compatibles (`vegetarien`, `vegan`, `halal`, `casher`, `sans_gluten`, `sans_lactose`, `prise_de_masse`, `leger`), des ingrédients et des étapes. Pense à réécrire les recettes avec tes mots et à indiquer le créateur d'origine dans `credit_source`.
+Chaque recette a : un titre, une description, une **origine** (italienne, indienne…), une **difficulté** (`facile`, `moyen`, `avance`), un **temps** de préparation et de cuisson en minutes, un **coût par portion** en euros, des **régimes** compatibles (`vegetarien`, `vegan`, `halal`, `casher`, `sans_gluten`, `sans_lactose`) et, si elle s'y prête, un **objectif** (`prise_de_masse` ou `leger`), tous dans la liste `regimes`, des ingrédients et des étapes. Pense à réécrire les recettes avec tes mots et à indiquer le créateur d'origine dans `credit_source`.
 
 ## Organisation du code
 
@@ -57,7 +62,14 @@ Chaque recette a : un titre, une description, une **origine** (italienne, indien
 | `supabase` | Le schéma de la base et les recettes d'exemple |
 | `data` | Les recettes d'exemple au format JSON |
 
-Données sensibles : les régimes halal et casher révèlent une conviction religieuse (RGPD). Ils ne sont visibles que par la personne concernée, grâce aux règles de sécurité de la base (« Row Level Security »).
+## Données personnelles (RGPD)
+
+Les régimes halal et casher révèlent une conviction religieuse, et « sans gluten » peut révéler une maladie : ce sont des données sensibles. Du coup :
+
+- le régime n'est enregistré qu'avec une **case d'accord séparée**, non cochée par défaut, et la date de l'accord est gardée. Décocher la case efface le régime ;
+- chacun peut **supprimer son compte** et toutes ses données depuis son profil ;
+- la page **/confidentialite** explique tout cela. C'est un brouillon : les passages entre crochets (contact, responsable, durée de conservation) sont à compléter avant l'ouverture au public ;
+- seule la personne concernée peut lire son profil, grâce aux règles de sécurité de la base (« Row Level Security »).
 
 ## Mettre en ligne (plus tard)
 

@@ -15,10 +15,13 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
   const params = await searchParams;
   const lire = (cle: string) => (typeof params[cle] === "string" ? (params[cle] as string) : undefined);
   const difficulte = lire("difficulte");
+  const compteSupprime = lire("compte") === "supprime";
 
   const [profil, origines] = await Promise.all([profilConnecte(), origineDisponibles()]);
-  // Les régimes du profil filtrent le feed automatiquement.
-  const regimes = profil?.regimes ?? [];
+  // Le régime et l'objectif du profil filtrent le feed automatiquement.
+  const restrictions = profil?.regimes ?? [];
+  const objectif = profil?.objectif ?? null;
+  const adaptations = [...restrictions, ...(objectif ? [objectif] : [])];
 
   const recettes = await chercherRecettes({
     recherche: lire("q"),
@@ -26,7 +29,8 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
     difficulte: difficulte && difficulte in DIFFICULTES ? (difficulte as Difficulte) : undefined,
     origine: lire("origine"),
     prixMax: nombreOuRien(lire("prix")),
-    regimes,
+    restrictions,
+    objectif,
   });
 
   return (
@@ -38,13 +42,19 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
         <p className="text-gris">Des recettes simples, rapides et pas chères.</p>
       </section>
 
+      {compteSupprime && (
+        <p role="status" className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+          Ton compte et tes données ont bien été supprimés.
+        </p>
+      )}
+
       <Suspense>
         <Filtres origines={origines} />
       </Suspense>
 
-      {regimes.length > 0 && (
+      {adaptations.length > 0 && (
         <p className="text-sm text-gris">
-          Adapté à ton profil : {regimes.map((r) => REGIMES[r]).join(", ")}.{" "}
+          Adapté à ton profil : {adaptations.map((r) => REGIMES[r]).join(", ")}.{" "}
           <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
             Modifier
           </Link>

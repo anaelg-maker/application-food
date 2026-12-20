@@ -27,6 +27,12 @@ export default function PageInscription() {
           aide="8 caractères minimum."
         />
       </Formulaire>
+      <p className="text-center text-xs text-gris">
+        Tes données restent privées.{" "}
+        <Link href="/confidentialite" className="underline underline-offset-4">
+          Notre politique de confidentialité
+        </Link>
+      </p>
       <p className="text-center text-sm text-gris">
         Déjà un compte ?{" "}
         <Link href="/connexion" className="font-medium text-sauge underline underline-offset-4">

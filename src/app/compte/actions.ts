@@ -3,7 +3,7 @@
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { LISTE_REGIMES, type Regime } from "@/lib/libelles";
+import { OBJECTIFS, RESTRICTIONS, type Objectif, type Restriction } from "@/lib/libelles";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
 import { creerClientServeur } from "@/lib/supabase/server";
 
@@ -38,10 +38,17 @@ export async function inscrire(_: EtatFormulaire, form: FormData): Promise<EtatF
     password: motDePasse,
     options: {
       data: { prenom },
+      // Utilisé par le modèle d'e-mail par défaut. Le modèle conseillé dans le README
+      // passe par /auth/confirm, qui marche aussi si on ouvre le lien dans un autre navigateur.
       emailRedirectTo: `${origine}/auth/callback?suite=${encodeURIComponent("/profil?bienvenue=1")}`,
     },
   });
   if (error) return { erreur: traduire(error.message) };
+
+  // E-mail déjà utilisé : Supabase renvoie un faux compte sans identité, et n'envoie aucun mail.
+  if (data.user && data.user.identities?.length === 0) {
+    return { erreur: "Un compte existe déjà avec cet e-mail. Connecte-toi." };
+  }
 
   // Si Supabase demande de confirmer l'e-mail, il n'y a pas encore de session.
   if (!data.session) {
@@ -87,25 +94,63 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
   }
 
   const nbPersonnes = Number(form.get("nb_personnes") ?? 1);
-  const regimes = form
+  const restrictions = form
     .getAll("regimes")
     .map(String)
-    .filter((r): r is Regime => (LISTE_REGIMES as string[]).includes(r));
+    .filter((r): r is Restriction => (RESTRICTIONS as readonly string[]).includes(r));
+  const objectifTexte = String(form.get("objectif") ?? "");
+  const objectif = (OBJECTIFS as readonly string[]).includes(objectifTexte) ? (objectifTexte as Objectif) : null;
 
-  const { error } = await supabase
+  // RGPD : le régime n'est gardé qu'avec un consentement explicite.
+  const consentement = form.get("consentement_regimes") === "oui";
+  if (restrictions.length > 0 && !consentement) {
+    return {
+      erreur: "Pour enregistrer ton régime, coche la case d'accord juste en dessous. Sinon, décoche les régimes.",
+    };
+  }
+  // On garde la date du premier accord, lue en base (jamais envoyée par le navigateur).
+  const { data: actuel } = await supabase
     .from("profils")
-    .update({
+    .select("regimes_consentement_le")
+    .eq("id", auth.user.id)
+    .maybeSingle();
+
+  const { data: lignes, error } = await supabase
+    .from("profils")
+    .upsert({
+      id: auth.user.id,
       prenom: String(form.get("prenom") ?? "").trim().slice(0, 60) || null,
       nb_personnes: Math.min(12, Math.max(1, Math.round(nbPersonnes) || 1)),
       budget_hebdo_euros: budget,
-      regimes,
+      regimes: consentement ? restrictions : [],
+      regimes_consentement_le: consentement
+        ? (actuel?.regimes_consentement_le ?? new Date().toISOString())
+        : null,
+      objectif,
     })
-    .eq("id", auth.user.id);
+    .select("id");
 
-  if (error) {
-    console.error("Profil non enregistré :", error.message);
+  if (error || !lignes?.length) {
+    console.error("Profil non enregistré :", error?.message ?? "aucune ligne");
     return { erreur: "Impossible d'enregistrer ton profil. Réessaie." };
   }
   revalidatePath("/", "layout");
   return { message: "C'est enregistré. Tes recettes sont maintenant adaptées." };
+}
+
+export async function supprimerCompte(_: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {
+  if (!supabaseEstConfigure) return NON_CONFIGURE;
+  if (String(form.get("confirmation") ?? "").trim().toUpperCase() !== "SUPPRIMER") {
+    return { erreur: "Écris SUPPRIMER dans la case pour confirmer." };
+  }
+
+  const supabase = await creerClientServeur();
+  const { error } = await supabase.rpc("supprimer_mon_compte");
+  if (error) {
+    console.error("Suppression du compte impossible :", error.message);
+    return { erreur: "La suppression n'a pas marché. Réessaie ou écris-nous." };
+  }
+  await supabase.auth.signOut();
+  revalidatePath("/", "layout");
+  redirect("/?compte=supprime");
 }

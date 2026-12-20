@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { deconnecter, enregistrerProfil } from "@/app/compte/actions";
+import { deconnecter, enregistrerProfil, supprimerCompte } from "@/app/compte/actions";
 import { Champ, Formulaire } from "@/components/formulaire";
-import { LISTE_REGIMES, REGIMES } from "@/lib/libelles";
+import { OBJECTIFS, REGIMES, RESTRICTIONS } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
 
 export const metadata: Metadata = { title: "Mon profil" };
@@ -50,7 +50,7 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
           <legend className="text-sm font-medium">Ton régime alimentaire</legend>
           <p className="-mt-1 text-sm text-gris">Coche tout ce qui te concerne, ou rien.</p>
           <div className="flex flex-wrap gap-2">
-            {LISTE_REGIMES.map((r) => (
+            {RESTRICTIONS.map((r) => (
               <label key={r} className="cursor-pointer">
                 <input
                   type="checkbox"
@@ -65,7 +65,42 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
               </label>
             ))}
           </div>
-          <p className="text-xs text-gris">Ces informations restent privées : personne d&apos;autre ne les voit.</p>
+          <label className="flex cursor-pointer items-start gap-3 rounded-xl bg-creme-fonce/60 p-3 text-sm">
+            <input
+              type="checkbox"
+              name="consentement_regimes"
+              value="oui"
+              defaultChecked={Boolean(profil.regimes_consentement_le)}
+              className="mt-0.5 size-5 shrink-0 accent-sauge"
+            />
+            <span>
+              J&apos;accepte que mes choix de régime soient enregistrés pour filtrer mes recettes. Personne
+              d&apos;autre ne les voit, et je peux les retirer à tout moment en décochant cette case.{" "}
+              <Link href="/confidentialite" className="font-medium text-sauge underline underline-offset-4">
+                En savoir plus
+              </Link>
+            </span>
+          </label>
+        </fieldset>
+
+        <fieldset className="flex flex-col gap-3">
+          <legend className="text-sm font-medium">Ton objectif</legend>
+          <div className="flex flex-wrap gap-2">
+            {[null, ...OBJECTIFS].map((o) => (
+              <label key={o ?? "aucun"} className="cursor-pointer">
+                <input
+                  type="radio"
+                  name="objectif"
+                  value={o ?? ""}
+                  defaultChecked={profil.objectif === o}
+                  className="peer sr-only"
+                />
+                <span className="inline-flex min-h-11 items-center rounded-full border border-trait bg-carte px-4 text-sm font-medium peer-checked:border-sauge peer-checked:bg-sauge peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sauge">
+                  {o ? REGIMES[o] : "Pas d'objectif"}
+                </span>
+              </label>
+            ))}
+          </div>
         </fieldset>
 
         <div className="grid grid-cols-2 gap-4">
@@ -102,6 +137,21 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
           </button>
         </form>
       </div>
+
+      <details className="rounded-carte border border-trait p-4">
+        <summary className="min-h-11 cursor-pointer content-center text-sm font-medium text-terracotta">
+          Supprimer mon compte
+        </summary>
+        <div className="mt-3 flex flex-col gap-4">
+          <p className="text-sm text-gris">
+            Ton compte et toutes tes données (profil, régime, budget) seront effacés pour de bon. On ne pourra pas
+            les récupérer.
+          </p>
+          <Formulaire action={supprimerCompte} boutonTexte="Supprimer définitivement" danger>
+            <Champ label="Écris SUPPRIMER pour confirmer" name="confirmation" autoComplete="off" required />
+          </Formulaire>
+        </div>
+      </details>
     </div>
   );
 }

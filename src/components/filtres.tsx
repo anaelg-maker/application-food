@@ -6,7 +6,6 @@ import { DIFFICULTES, TYPES_REPAS, libelleOrigine } from "@/lib/libelles";
 import { IconeLoupe } from "./icones";
 
 const TEMPS = [15, 30, 45];
-const PRIX = [1, 2];
 
 function Puce({
   actif,
@@ -48,7 +47,7 @@ export function Filtres({ origines }: { origines: string[] }) {
     demarrer(() => router.replace(requete ? `${chemin}?${requete}` : chemin, { scroll: false }));
   };
 
-  const nbFiltres = ["repas", "temps", "difficulte", "origine", "prix"].filter((c) => params.has(c)).length;
+  const nbFiltres = ["repas", "temps", "difficulte", "origine"].filter((c) => params.has(c)).length;
 
   return (
     <div className="flex flex-col gap-3" aria-busy={enCours}>
@@ -91,12 +90,9 @@ export function Filtres({ origines }: { origines: string[] }) {
             {t} min max
           </Puce>
         ))}
-        <Puce actif={params.get("difficulte") === "facile"} onClick={() => changer("difficulte", "facile")}>
-          {DIFFICULTES.facile}
-        </Puce>
-        {PRIX.map((p) => (
-          <Puce key={p} actif={params.get("prix") === String(p)} onClick={() => changer("prix", String(p))}>
-            Moins de {p} € / pers.
+        {Object.entries(DIFFICULTES).map(([cle, libelle]) => (
+          <Puce key={cle} actif={params.get("difficulte") === cle} onClick={() => changer("difficulte", cle)}>
+            {libelle}
           </Puce>
         ))}
         <label className="sr-only" htmlFor="origine">

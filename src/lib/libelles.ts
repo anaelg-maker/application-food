@@ -24,7 +24,7 @@ export type Objectif = (typeof OBJECTIFS)[number];
 export const DIFFICULTES = {
   facile: "Facile",
   moyen: "Moyen",
-  avance: "Avancé",
+  avance: "Difficile",
 } as const;
 
 export type Difficulte = keyof typeof DIFFICULTES;

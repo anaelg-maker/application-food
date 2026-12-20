@@ -17,7 +17,7 @@ export function CarteRecette({ recette }: { recette: Recette }) {
       <div className={`relative flex aspect-[16/9] items-end p-4 ${teinte(recette.origine)}`}>
         {recette.image_url ? (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={recette.image_url} alt="" className="absolute inset-0 size-full object-cover" />
+          <img src={recette.image_url} alt="" loading="lazy" decoding="async" className="absolute inset-0 size-full object-cover" />
         ) : (
           <span className="rounded-full bg-carte/80 px-3 py-1 text-xs font-medium text-encre">
             {libelleOrigine(recette.origine)}

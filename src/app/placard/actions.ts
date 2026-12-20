@@ -45,3 +45,27 @@ export async function retirerDuPlacard(nom: string) {
   if (error) console.error("Retrait du placard impossible :", error.message);
   rafraichir();
 }
+
+// « J'ai fait mes courses » : range d'un coup les articles achetés qui se conservent.
+export async function rangerAuPlacard(noms: string[]): Promise<number> {
+  const profil = await utilisateur();
+  const deja = new Set((await monPlacard(profil.id)).map(normaliserNom));
+  const nouveaux = [...new Set(noms.map((n) => n.trim().slice(0, 80)).filter(Boolean))].filter(
+    (n) => !deja.has(normaliserNom(n)),
+  );
+  if (nouveaux.length === 0) return 0;
+
+  const supabase = await creerClientServeur();
+  const { error } = await supabase
+    .from("placard")
+    .upsert(
+      nouveaux.map((nom) => ({ utilisateur_id: profil.id, nom })),
+      { ignoreDuplicates: true },
+    );
+  if (error) {
+    console.error("Rangement au placard impossible :", error.message);
+    return 0;
+  }
+  rafraichir();
+  return nouveaux.length;
+}

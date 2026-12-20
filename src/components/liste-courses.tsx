@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useState, useTransition } from "react";
+import { rangerAuPlacard } from "@/app/placard/actions";
 import { formaterQuantite, type RayonCourses } from "@/lib/courses";
 
 // Liste cochable. Les cases cochées sont gardées sur cet appareil, pour la semaine en cours.
@@ -8,6 +9,7 @@ export function ListeCourses({ rayons, semaine }: { rayons: RayonCourses[]; sema
   const cleStockage = `courses-cochees-${semaine}`;
   const [cochees, setCochees] = useState<Set<string>>(new Set());
   const [message, setMessage] = useState("");
+  const [rangementEnCours, demarrerRangement] = useTransition();
 
   useEffect(() => {
     try {
@@ -30,6 +32,22 @@ export function ListeCourses({ rayons, semaine }: { rayons: RayonCourses[]; sema
       return apres;
     });
   };
+
+  // Seule l'épicerie se garde : le frais sera mangé dans la semaine.
+  const aRanger = rayons
+    .filter((r) => r.rayon === "epicerie")
+    .flatMap((r) => r.articles)
+    .filter((a) => cochees.has(a.cle));
+
+  const ranger = () =>
+    demarrerRangement(async () => {
+      const n = await rangerAuPlacard(aRanger.map((a) => a.nom));
+      setMessage(
+        n > 0
+          ? `${n} article${n > 1 ? "s" : ""} d'épicerie rangé${n > 1 ? "s" : ""} dans ton placard.`
+          : "Ces articles étaient déjà dans ton placard.",
+      );
+    });
 
   const total = rayons.reduce((n, r) => n + r.articles.length, 0);
   const restants = rayons.reduce((n, r) => n + r.articles.filter((a) => !cochees.has(a.cle)).length, 0);
@@ -124,6 +142,22 @@ export function ListeCourses({ rayons, semaine }: { rayons: RayonCourses[]; sema
           </ul>
         </section>
       ))}
+
+      <div className="flex flex-col items-center gap-2 text-center">
+        <button
+          type="button"
+          onClick={ranger}
+          disabled={aRanger.length === 0 || rangementEnCours}
+          className="min-h-12 w-full rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce disabled:opacity-50 sm:w-auto"
+        >
+          {rangementEnCours ? "Rangement…" : "J'ai fait mes courses"}
+        </button>
+        <p className="text-sm text-gris">
+          {aRanger.length > 0
+            ? `Range au placard ${aRanger.length} article${aRanger.length > 1 ? "s" : ""} d'épicerie coché${aRanger.length > 1 ? "s" : ""}. Le frais n'y va pas : il sera mangé dans la semaine.`
+            : "Coche ce que tu as acheté : l'épicerie (riz, épices, conserves…) ira dans ton placard."}
+        </p>
+      </div>
     </div>
   );
 }

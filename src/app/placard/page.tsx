@@ -74,7 +74,10 @@ export default async function PagePlacard() {
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
       <div>
         <h1 className="font-titre text-3xl font-semibold">Mon placard</h1>
-        <p className="mt-1 text-gris">Ce que tu as déjà chez toi sort de ta liste de courses.</p>
+        <p className="mt-1 text-gris">
+          Ce que tu as déjà chez toi sort de ta liste de courses. Quand tu n&apos;en as plus, appuie sur « Je n&apos;en ai
+          plus » : il reviendra dans tes prochaines courses.
+        </p>
       </div>
 
       <form action={ajouterAuPlacard.bind(null, null)} className="flex gap-2">
@@ -142,10 +145,10 @@ export default async function PagePlacard() {
                   <form action={retirerDuPlacard.bind(null, nom)}>
                     <BoutonEnvoi
                       enCours="…"
-                      aria-label={`Retirer ${nom} du placard`}
+                      aria-label={`Je n'ai plus de ${nom}`}
                       className="min-h-11 px-2 text-sm font-medium text-gris underline-offset-4 hover:underline"
                     >
-                      Retirer
+                      Je n&apos;en ai plus
                     </BoutonEnvoi>
                   </form>
                 </li>

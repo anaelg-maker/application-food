@@ -384,7 +384,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/pates-poivron-speck-fromage-frais.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Speck",
+        "par": "Dinde fumée en tranches",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
   },
   {
     "slug": "orecchiette-cremeuses-legumes",
@@ -578,7 +587,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/pinsa-pesto-mortadelle-mozzarella.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Mortadelle",
+        "par": "Blanc de dinde fumé",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
   },
   {
     "slug": "pates-pesto-burrata",
@@ -869,7 +887,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/carbonara-traditionnelle.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Pancetta",
+        "par": "Dés de dinde fumée",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
   },
   {
     "slug": "dahl-lentilles-corail",
@@ -1354,7 +1381,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/chakchouka-une-poele.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Vin blanc",
+        "par": "Bouillon de légumes",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
   },
   {
     "slug": "taboule-libanais",
@@ -2760,7 +2796,24 @@
     "type_repas": "plat",
     "image_url": "/recettes/riz-cantonais.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Dés de jambon",
+        "par": "Blanc de poulet",
+        "regimes": [
+          "halal",
+          "casher"
+        ]
+      },
+      {
+        "remplace": "Dés de jambon",
+        "par": "Tofu ferme",
+        "regimes": [
+          "vegetarien"
+        ]
+      }
+    ]
   },
   {
     "slug": "mercimek-kofte",
@@ -4361,7 +4414,16 @@
     "macros_estimees": true,
     "image_url": "/recettes/riz-saute-kimchi.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Poitrine de porc",
+        "par": "Hauts de cuisse de poulet",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
   },
   {
     "slug": "tajine-legumes-pruneaux",
@@ -5192,7 +5254,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/croque-monsieur-maison.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Jambon",
+        "par": "Blanc de dinde en tranches",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
   },
   {
     "slug": "nasi-goreng-poulet",

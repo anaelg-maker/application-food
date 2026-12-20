@@ -98,6 +98,7 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
                 />
                 <span className="inline-flex min-h-11 items-center rounded-full border border-trait bg-carte px-4 text-sm font-medium peer-checked:border-sauge peer-checked:bg-sauge peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sauge">
                   {o ? REGIMES[o] : "Pas d'objectif"}
+                  {o === "leger" && <span className="text-sm text-gris"> (faible en calories)</span>}
                 </span>
               </label>
             ))}

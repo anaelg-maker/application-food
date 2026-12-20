@@ -8,7 +8,7 @@ export const REGIMES = {
   sans_gluten: "Sans gluten",
   sans_lactose: "Sans lactose",
   prise_de_masse: "Prise de masse",
-  leger: "Léger",
+  leger: "Sèche / healthy",
 } as const;
 
 export type Regime = keyof typeof REGIMES;
@@ -17,7 +17,7 @@ export type Regime = keyof typeof REGIMES;
 export const RESTRICTIONS = ["vegetarien", "vegan", "halal", "casher", "sans_gluten", "sans_lactose"] as const;
 export type Restriction = (typeof RESTRICTIONS)[number];
 
-// Objectifs : un seul à la fois (prise de masse et léger sont contradictoires).
+// Objectifs : un seul à la fois (prise de masse et sèche sont contradictoires).
 export const OBJECTIFS = ["prise_de_masse", "leger"] as const;
 export type Objectif = (typeof OBJECTIFS)[number];
 

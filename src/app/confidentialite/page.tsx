@@ -45,7 +45,7 @@ export default function PageConfidentialite() {
             <strong>Tes goûts</strong> (aliments évités, cuisines préférées) : pour trier tes recettes.
           </li>
           <li>
-            <strong>Ton objectif</strong> (prise de masse, léger) : pour trier les recettes.
+            <strong>Ton objectif</strong> (prise de masse, sèche / healthy) : pour trier les recettes.
           </li>
           <li>
             <strong>Ton magasin et ton code postal</strong> : pour préparer tes courses dans le magasin que tu as

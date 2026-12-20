@@ -90,21 +90,23 @@ out center tags 80;`;
 
 export type Commune = { libelle: string; code_postal: string; lat: number; lon: number };
 
-// Recherche d'une ville ou d'un code postal (Géoplateforme IGN, sinon Nominatim d'OpenStreetMap).
+// Recherche d'une adresse, d'une ville ou d'un code postal (Géoplateforme IGN, sinon Nominatim d'OpenStreetMap).
 export async function chercherCommunes(texte: string): Promise<Commune[]> {
   try {
     const url = new URL("https://data.geopf.fr/geocodage/search");
     url.searchParams.set("q", texte);
     url.searchParams.set("index", "address");
-    url.searchParams.set("type", "municipality");
     url.searchParams.set("limit", "5");
     const reponse = await fetch(url, { signal: AbortSignal.timeout(8000) });
     if (!reponse.ok) throw new Error(`Géocodage ${reponse.status}`);
     const { features } = (await reponse.json()) as {
-      features: { geometry: { coordinates: [number, number] }; properties: { city?: string; name?: string; postcode?: string } }[];
+      features: { geometry: { coordinates: [number, number] }; properties: { type?: string; label?: string; city?: string; name?: string; postcode?: string } }[];
     };
     return features.map((f) => ({
-      libelle: `${f.properties.city ?? f.properties.name ?? ""}${f.properties.postcode ? ` (${f.properties.postcode})` : ""}`,
+      libelle:
+        f.properties.type === "municipality" || !f.properties.label
+          ? `${f.properties.city ?? f.properties.name ?? ""}${f.properties.postcode ? ` (${f.properties.postcode})` : ""}`
+          : f.properties.label,
       code_postal: f.properties.postcode ?? "",
       lat: f.geometry.coordinates[1],
       lon: f.geometry.coordinates[0],
@@ -128,13 +130,14 @@ async function chercherCommunesNominatim(texte: string): Promise<Commune[]> {
     lat: string;
     lon: string;
     name?: string;
-    address?: { city?: string; town?: string; village?: string; municipality?: string; postcode?: string };
+    address?: { house_number?: string; road?: string; city?: string; town?: string; village?: string; municipality?: string; postcode?: string };
   }[];
   return lieux.map((l) => {
     const a = l.address ?? {};
     const ville = a.city ?? a.town ?? a.village ?? a.municipality ?? l.name ?? "";
+    const rue = [a.house_number, a.road].filter(Boolean).join(" ");
     return {
-      libelle: `${ville}${a.postcode ? ` (${a.postcode})` : ""}`,
+      libelle: [rue, `${ville}${a.postcode ? ` (${a.postcode})` : ""}`].filter(Boolean).join(", "),
       code_postal: a.postcode ?? "",
       lat: Number(l.lat),
       lon: Number(l.lon),

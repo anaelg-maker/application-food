@@ -28,6 +28,7 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
   const [erreur, setErreur] = useState<string | null>(null);
   const [choixEnCours, demarrerChoix] = useTransition();
   const [choisi, setChoisi] = useState<string | null>(null);
+  const [rayon, setRayon] = useState(3);
 
   // Suggestions de villes pendant la frappe.
   useEffect(() => {
@@ -36,26 +37,25 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
       chercherCommunes(texte.trim())
         .then((liste) => {
           setCommunes(liste);
-          setErreur(liste.length === 0 ? "Aucune ville trouvée. Vérifie l'orthographe ou tape le code postal." : null);
+          setErreur(liste.length === 0 ? "Adresse introuvable. Vérifie l'orthographe ou tape ta ville ou ton code postal." : null);
         })
         .catch(() => {
           setCommunes([]);
-          setErreur("La recherche de ville n'a pas marché. Vérifie ta connexion et réessaie.");
+          setErreur("La recherche d'adresse n'a pas marché. Vérifie ta connexion et réessaie.");
         });
     }, 300);
     return () => clearTimeout(minuteur);
   }, [texte, texteChoisi]);
 
-  const chercherAutour = async (p: Point) => {
+  const chercherAutour = async (p: Point, km = rayon) => {
     setPoint(p);
     setCommunes([]);
     setEnseigne(null);
     setErreur(null);
     setChargement("Recherche des magasins autour…");
     try {
-      let liste = await chercherMagasins(p.lat, p.lon, 5);
-      if (liste.length < 3) liste = await chercherMagasins(p.lat, p.lon, 15);
-      setMagasins(liste.slice(0, 40));
+      const liste = await chercherMagasins(p.lat, p.lon, km);
+      setMagasins(liste.slice(0, 60));
     } catch {
       setErreur("La recherche de magasins n'a pas marché. Réessaie dans un instant.");
     } finally {
@@ -98,17 +98,17 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
     const t = texte.trim();
     if (t.length < 2) return;
     if (communes[0]) return choisirCommune(communes[0]);
-    setChargement("Recherche de la ville…");
+    setChargement("Recherche de l'adresse…");
     try {
       const liste = await chercherCommunes(t);
       if (liste[0]) choisirCommune(liste[0]);
       else {
         setChargement(null);
-        setErreur("Aucune ville trouvée. Vérifie l'orthographe ou tape le code postal.");
+        setErreur("Adresse introuvable. Vérifie l'orthographe ou tape ta ville ou ton code postal.");
       }
     } catch {
       setChargement(null);
-      setErreur("La recherche de ville n'a pas marché. Vérifie ta connexion et réessaie.");
+      setErreur("La recherche d'adresse n'a pas marché. Vérifie ta connexion et réessaie.");
     }
   };
 
@@ -156,7 +156,7 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
           }}
         >
           <label htmlFor="ville" className="sr-only">
-            Ville ou code postal
+            Adresse, ville ou code postal
           </label>
           <input
             id="ville"
@@ -167,9 +167,9 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
               setErreur(null);
               if (e.target.value.trim().length < 2) setCommunes([]);
             }}
-            placeholder="Ville ou code postal"
+            placeholder="Ton adresse, ta ville ou ton code postal"
             enterKeyHint="search"
-            autoComplete="postal-code"
+            autoComplete="street-address"
             className="h-12 w-full rounded-full border border-trait bg-creme px-5 text-base placeholder:text-gris focus:border-sauge"
           />
           {communes.length > 0 && (
@@ -188,6 +188,24 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
             </ul>
           )}
         </form>
+        <div className="flex flex-col gap-1 pt-1">
+          <label htmlFor="rayon" className="flex justify-between text-sm font-medium">
+            <span>Distance maximale</span>
+            <span className="text-sauge-fonce">{rayon} km</span>
+          </label>
+          <input
+            id="rayon"
+            type="range"
+            min={1}
+            max={10}
+            step={1}
+            value={rayon}
+            onChange={(e) => setRayon(Number(e.target.value))}
+            onPointerUp={() => point && chercherAutour(point)}
+            onKeyUp={() => point && chercherAutour(point)}
+            className="h-11 w-full accent-[var(--color-sauge)]"
+          />
+        </div>
       </div>
 
       {chargement && (

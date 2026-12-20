@@ -31,15 +31,30 @@ export type Difficulte = keyof typeof DIFFICULTES;
 
 export const ORIGINES: Record<string, string> = {
   afghane: "Afghane",
+  americaine: "Américaine",
+  antillaise: "Antillaise",
+  britannique: "Britannique",
   chinoise: "Chinoise",
+  coreenne: "Coréenne",
   espagnole: "Espagnole",
   francaise: "Française",
+  fusion: "Fusion",
+  grecque: "Grecque",
+  hawaienne: "Hawaïenne",
   indienne: "Indienne",
   italienne: "Italienne",
   japonaise: "Japonaise",
+  libanaise: "Libanaise",
   maghrebine: "Maghrébine",
+  marocaine: "Marocaine",
+  mediterraneenne: "Méditerranéenne",
   mexicaine: "Mexicaine",
+  moyen_orientale: "Moyen-Orient",
+  senegalaise: "Sénégalaise",
+  texmex: "Tex-Mex",
   thailandaise: "Thaïlandaise",
+  turque: "Turque",
+  vietnamienne: "Vietnamienne",
 };
 
 export const libelleOrigine = (origine: string) =>

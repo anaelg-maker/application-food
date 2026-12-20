@@ -36,11 +36,51 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         Toutes les recettes
       </Link>
 
+      {recette.image_url && (
+        <figure className="-mx-4 sm:mx-0">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src={recette.image_url}
+            alt={recette.titre}
+            className="aspect-[16/10] w-full object-cover sm:rounded-carte"
+          />
+          {recette.image_credit && (
+            <figcaption className="mt-1.5 px-4 text-xs text-gris sm:px-0">
+              Photo :{" "}
+              {recette.image_source_url ? (
+                <a href={recette.image_source_url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
+                  {recette.image_credit}
+                </a>
+              ) : (
+                recette.image_credit
+              )}
+            </figcaption>
+          )}
+        </figure>
+      )}
+
       <header className="flex flex-col gap-3">
         <p className="text-sm font-medium tracking-wide text-terracotta uppercase">
           Cuisine {libelleOrigine(recette.origine).toLowerCase()}
         </p>
         <h1 className="font-titre text-3xl leading-tight font-semibold md:text-4xl">{recette.titre}</h1>
+        {recette.credit_source && (
+          <p className="-mt-1 text-sm text-gris">
+            Inspirée de{" "}
+            {recette.credit_source_url ? (
+              <a
+                href={recette.credit_source_url}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-medium text-sauge underline underline-offset-4"
+              >
+                {recette.credit_source}
+              </a>
+            ) : (
+              <span className="font-medium text-encre">{recette.credit_source}</span>
+            )}
+          </p>
+        )}
         <p className="text-lg text-gris">{recette.description}</p>
         <ul className="flex flex-wrap gap-2 text-sm">
           <li className="inline-flex items-center gap-1.5 rounded-full bg-carte px-3 py-1.5">
@@ -115,7 +155,6 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         </ol>
       </section>
 
-      {recette.credit_source && <p className="text-sm text-gris">Inspirée de {recette.credit_source}.</p>}
     </article>
   );
 }

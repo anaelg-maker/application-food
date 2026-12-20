@@ -26,3 +26,12 @@ create policy "retirer de sa semaine" on public.semaine_recettes
   for delete using (auth.uid() = utilisateur_id);
 
 grant select, insert, update, delete on public.semaine_recettes to authenticated;
+
+-- ---------------------------------------------------------------------
+-- Crédits : créateur d'origine de la recette et source de la photo
+-- (photo libre de droits : Unsplash, Pexels, Wikimedia...)
+-- ---------------------------------------------------------------------
+alter table public.recettes
+  add column credit_source_url text,      -- lien vers la vidéo ou le compte d'origine
+  add column image_credit      text,      -- auteur de la photo
+  add column image_source_url  text;      -- page d'origine de la photo (licence)

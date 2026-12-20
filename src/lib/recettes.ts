@@ -27,6 +27,9 @@ export type Recette = {
   etapes: string[];
   image_url?: string | null;
   credit_source?: string | null;
+  credit_source_url?: string | null;
+  image_credit?: string | null;
+  image_source_url?: string | null;
   ingredients: IngredientRecette[];
 };
 
@@ -54,7 +57,7 @@ async function toutesLesRecettes(): Promise<Recette[]> {
   const { data, error } = await supabase
     .from("recettes")
     .select(
-      "slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, credit_source, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
+      "slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, image_credit, image_source_url, credit_source, credit_source_url, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
     )
     .order("cree_le", { ascending: false });
 

@@ -121,7 +121,10 @@
       "Mixe la sauce avec un verre d'eau pour la rendre lisse.",
       "Remets le poulet dans la sauce, verse la crème, réchauffe quelques minutes et parsème de persil."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/poulet-tikka-masala.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "cheese-naan-poulet",
@@ -207,7 +210,10 @@
       "Referme chaque morceau en pinçant bien les bords, puis aplatis-le avec la main.",
       "Fais cuire les naans à la poêle environ 2 minutes de chaque côté, jusqu'à ce qu'ils soient dorés."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/cheese-naan-poulet.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "butter-chicken-express",
@@ -322,7 +328,10 @@
       "Verse le coulis de tomate, puis le fromage blanc, et remue jusqu'à obtenir une sauce lisse.",
       "Ajoute la coriandre ciselée, le miel et la crème, mélange une dernière fois et sers avec le riz."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/butter-chicken-express.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pates-poivron-speck-fromage-frais",
@@ -372,7 +381,10 @@
       "Termine la cuisson des pâtes dans la poêle avec le poivron et l'eau de cuisson.",
       "Coupe le feu, ajoute le fromage frais et mélange pour obtenir une sauce crémeuse. Parsème de speck et sers."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/pates-poivron-speck-fromage-frais.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "orecchiette-cremeuses-legumes",
@@ -512,7 +524,10 @@
       "Verse l'eau de cuisson, la crème et la sauce Alfredo, puis le fromage râpé, et laisse épaissir quelques minutes.",
       "Ajoute les épinards et laisse-les fondre, puis mélange avec les pâtes et sers."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/orecchiette-cremeuses-legumes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pinsa-pesto-mortadelle-mozzarella",
@@ -560,7 +575,10 @@
       "Fais-la cuire 8 à 10 minutes, jusqu'à ce que les bords soient dorés.",
       "À la sortie du four, ajoute la mozzarella déchirée et les tranches de mortadelle, puis sers aussitôt."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/pinsa-pesto-mortadelle-mozzarella.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pates-pesto-burrata",
@@ -626,7 +644,10 @@
       "Mets les pâtes égouttées dans la sauce et remue bien.",
       "Sers dans les assiettes, pose une burrata sur chacune, avec un filet d'huile d'olive et du parmesan."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/pates-pesto-burrata.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pates-cremeuses-pesto-tomates-cerises",
@@ -721,7 +742,10 @@
       "Ajoute les pâtes et un peu d'eau de cuisson pour bien les enrober.",
       "Sale si besoin et sers avec le parmesan râpé et le basilic."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/pates-cremeuses-pesto-tomates-cerises.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "carbonara-lardons-volaille",
@@ -778,7 +802,10 @@
       "Ajoute la graisse des lardons et un peu d'eau de cuisson, et fouette pour obtenir une crème.",
       "Verse les spaghetti bien chauds dans le bol, ajoute les lardons et mélange. Goûte et sale seulement si besoin."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/carbonara-lardons-volaille.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "carbonara-traditionnelle",
@@ -839,7 +866,10 @@
       "Hors du feu, verse les pâtes égouttées dans la poêle avec la pancetta, puis la crème d'œufs, et mélange vite pour que la sauce nappe sans cuire en omelette.",
       "Sers aussitôt avec un tour de poivre."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/carbonara-traditionnelle.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "dahl-lentilles-corail",
@@ -939,7 +969,10 @@
       "Laisse mijoter 20 minutes en remuant de temps en temps, jusqu'à ce que le dahl soit épais.",
       "Sers avec du riz, du pain ou un naan. C'est encore meilleur réchauffé le lendemain."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/dahl-lentilles-corail.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "nouilles-sautees-pak-choi",
@@ -1029,7 +1062,10 @@
       "Dans une poêle chaude avec l'huile, fais sauter l'ail et l'oignon 20 secondes, puis le pak choï 3 à 4 minutes.",
       "Ajoute les nouilles et la sauce, et remue sans arrêt jusqu'à ce que la sauce soit absorbée. Parsème d'oignon nouveau."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/nouilles-sautees-pak-choi.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "one-pot-pasta-tomate-mozza",
@@ -1119,7 +1155,10 @@
       "Laisse cuire une dizaine de minutes en remuant, jusqu'à ce que les pâtes soient cuites et l'eau absorbée.",
       "Ajoute une bonne partie de la mozzarella, laisse fondre 2 minutes et mélange. Sers avec le reste de mozzarella, un filet d'huile et du basilic."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/one-pot-pasta-tomate-mozza.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "tortilla-de-patata",
@@ -1175,7 +1214,10 @@
       "Verse le tout dans la poêle huilée et fais cuire quelques minutes à feu moyen.",
       "Quand les bords sont pris, retourne la tortilla à l'aide d'une assiette, laisse cuire encore quelques minutes et sers."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/tortilla-de-patata.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chakchouka-une-poele",
@@ -1309,7 +1351,10 @@
       "Laisse cuire à feu doux jusqu'à ce que le blanc soit pris et que le jaune reste coulant.",
       "Garnis de yaourt grec, de feta émiettée et de persil, et sers avec du pain grillé."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/chakchouka-une-poele.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "taboule-libanais",
@@ -1397,7 +1442,10 @@
     "proteines_g": 4,
     "glucides_g": 18,
     "lipides_g": 11,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/taboule-libanais.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "saumon-teriyaki",
@@ -1504,7 +1552,10 @@
     "proteines_g": 38,
     "glucides_g": 95,
     "lipides_g": 22,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/saumon-teriyaki.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "poke-bowl-poulet-mangue",
@@ -1610,7 +1661,10 @@
     "proteines_g": 30,
     "glucides_g": 50,
     "lipides_g": 20,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/poke-bowl-poulet-mangue.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "poulet-curry-moutarde-pour-un",
@@ -1694,7 +1748,10 @@
     "proteines_g": 30,
     "glucides_g": 52,
     "lipides_g": 16,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/poulet-curry-moutarde-pour-un.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "porridge-prise-de-masse",
@@ -1775,7 +1832,10 @@
     "proteines_g": 47,
     "glucides_g": 117,
     "lipides_g": 28,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/porridge-prise-de-masse.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "shaker-prise-de-masse",
@@ -1853,7 +1913,10 @@
     "proteines_g": 66,
     "glucides_g": 102,
     "lipides_g": 40,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/shaker-prise-de-masse.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "riz-poulet-miel-soja",
@@ -1934,7 +1997,10 @@
     "proteines_g": 49,
     "glucides_g": 91,
     "lipides_g": 13,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/riz-poulet-miel-soja.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "butter-chicken-proteine",
@@ -2050,7 +2116,10 @@
     "proteines_g": 39,
     "glucides_g": 14,
     "lipides_g": 9,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/butter-chicken-proteine.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "bibimbap-cuiseur-riz",
@@ -2174,7 +2243,10 @@
     "proteines_g": 28,
     "glucides_g": 90,
     "lipides_g": 16,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/bibimbap-cuiseur-riz.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "curry-brocoli-pois-chiches",
@@ -2281,7 +2353,10 @@
       "Laisse mijoter 20 minutes à feu doux, jusqu'à ce que le brocoli soit tendre.",
       "Rectifie l'assaisonnement et sers avec un filet de citron vert et de la coriandre, avec du riz ou un naan."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/curry-brocoli-pois-chiches.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "fatteh-libanais",
@@ -2367,7 +2442,10 @@
       "Dans un plat, écrase grossièrement les pois chiches à la fourchette.",
       "Recouvre de pain grillé, puis de sauce, et termine avec l'huile au paprika."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/fatteh-libanais.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "lubya-haricots-rouges",
@@ -2459,7 +2537,10 @@
       "Ajoute les haricots et verse le bouillon juste à hauteur.",
       "Laisse mijoter 15 minutes. Sers avec du pain ou du riz, et un peu de yaourt (végétal pour une version vegan)."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/lubya-haricots-rouges.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "nuggets-pois-chiches",
@@ -2525,7 +2606,10 @@
       "Forme des petits nuggets et roule-les dans la chapelure.",
       "Fais-les cuire 10 à 15 minutes au four en les retournant à mi-cuisson."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/nuggets-pois-chiches.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "effiloche-pleurotes",
@@ -2598,7 +2682,10 @@
       "Enrobe bien les pleurotes de cette marinade et étale-les sur une plaque.",
       "Fais cuire environ 20 minutes en remuant au bout de 10 minutes, jusqu'à ce qu'elles soient croustillantes dessus."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/effiloche-pleurotes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "riz-cantonais",
@@ -2670,7 +2757,10 @@
       "Ajoute le riz, puis les œufs, et mélange bien pour tout lier.",
       "Ajoute un filet d'huile et un trait de vinaigre de riz. Pas besoin de sauce soja dans la recette d'origine."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/riz-cantonais.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "mercimek-kofte",
@@ -2749,7 +2839,10 @@
       "Mélange le tout avec les lentilles, le persil et le vert des oignons hachés, le cumin et du sel.",
       "Une fois tiède, forme des petites bouchées allongées en serrant dans ta main. Sers-les dans des feuilles de salade."
     ],
-    "type_repas": "encas"
+    "type_repas": "encas",
+    "image_url": "/recettes/mercimek-kofte.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pad-thai-poulet",
@@ -2856,7 +2949,10 @@
       "Ajoute les pousses de soja et l'oignon nouveau en fin de cuisson.",
       "Sers avec les cacahuètes concassées, la coriandre et un peu de sauce piment."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/pad-thai-poulet.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "tajine-kefta-oeufs",
@@ -2957,7 +3053,10 @@
       "Pose les boulettes dans la sauce, ajoute de l'eau à hauteur et laisse cuire environ 15 minutes.",
       "Casse les œufs entre les boulettes, couvre jusqu'à ce qu'ils soient cuits et parsème de coriandre."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/tajine-kefta-oeufs.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "one-pot-pasta-courgette-citron",
@@ -3037,7 +3136,10 @@
       "Couvre et laisse cuire en remuant de temps en temps, jusqu'à ce que les pâtes soient cuites.",
       "Ajoute le basilic, le jus du citron et le yaourt, mélange, sale, poivre et sers."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/one-pot-pasta-courgette-citron.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "rouleaux-printemps-crevettes-mangue",
@@ -3155,7 +3257,10 @@
     "proteines_g": 20,
     "glucides_g": 45,
     "lipides_g": 8,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/rouleaux-printemps-crevettes-mangue.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "mafe-allege",
@@ -3265,7 +3370,10 @@
     "proteines_g": 46,
     "glucides_g": 42,
     "lipides_g": 23,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/mafe-allege.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "salade-pates-grecque-proteinee",
@@ -3382,7 +3490,10 @@
     "proteines_g": 30,
     "glucides_g": 62,
     "lipides_g": 24,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/salade-pates-grecque-proteinee.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chili-con-carne-leger",
@@ -3484,7 +3595,10 @@
     "proteines_g": 30,
     "glucides_g": 12,
     "lipides_g": 7,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chili-con-carne-leger.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "bo-bun-maison",
@@ -3633,7 +3747,10 @@
     "proteines_g": 34,
     "glucides_g": 85,
     "lipides_g": 18,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/bo-bun-maison.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "burrito-facon-chipotle",
@@ -3794,7 +3911,10 @@
     "proteines_g": 45,
     "glucides_g": 95,
     "lipides_g": 30,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/burrito-facon-chipotle.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "colombo-poulet",
@@ -3892,7 +4012,10 @@
     "proteines_g": 45,
     "glucides_g": 60,
     "lipides_g": 18,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/colombo-poulet.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "gyros-poulet-four",
@@ -3986,7 +4109,10 @@
     "proteines_g": 38,
     "glucides_g": 22,
     "lipides_g": 9,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/gyros-poulet-four.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "harira",
@@ -4120,7 +4246,10 @@
     "proteines_g": 28,
     "glucides_g": 38,
     "lipides_g": 12,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/harira.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "riz-saute-kimchi",
@@ -4229,7 +4358,10 @@
     "proteines_g": 22,
     "glucides_g": 75,
     "lipides_g": 27,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/riz-saute-kimchi.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "tajine-legumes-pruneaux",
@@ -4379,7 +4511,10 @@
       "Ajoute un verre d'eau, couvre et laisse cuire doucement environ 45 minutes.",
       "Ajoute les petits pois et les pruneaux et poursuis la cuisson 15 minutes. Sers avec du pain, du couscous ou du riz."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/tajine-legumes-pruneaux.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "mercimek-corbasi",
@@ -4478,7 +4613,10 @@
       "Mixe jusqu'à ce que ce soit bien crémeux.",
       "Fais chauffer le reste d'huile avec le paprika et verse-la sur la soupe. Sers avec un bon filet de citron."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/mercimek-corbasi.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "salade-pates-sauce-verte-yaourt",
@@ -4574,7 +4712,10 @@
       "Mixe les herbes, l'ail râpé, le yaourt, l'huile, le jus du citron vert, du sel et du poivre jusqu'à obtenir une crème verte.",
       "Mélange les pâtes, les légumes, les pois chiches et la sauce. Ça se garde plusieurs jours au frigo."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/salade-pates-sauce-verte-yaourt.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "gratin-romanesco-marrons",
@@ -4644,7 +4785,10 @@
       "Mets le romanesco et les marrons émiettés dans un plat, nappe de béchamel et parsème de fromage.",
       "Fais gratiner 20 minutes au four."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/gratin-romanesco-marrons.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "bowl-falafels-houmous",
@@ -4792,7 +4936,10 @@
     "proteines_g": 20,
     "glucides_g": 60,
     "lipides_g": 26,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/bowl-falafels-houmous.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "oyakodon",
@@ -4872,7 +5019,10 @@
       "Bats légèrement les œufs, verse-les sur le poulet et couvre une minute : ils doivent rester baveux.",
       "Fais glisser le tout sur le riz et parsème de ciboulette."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/oyakodon.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "gratin-pates-courgettes-feta",
@@ -4963,7 +5113,10 @@
       "Mélange, lisse le dessus et émiette la feta.",
       "Fais cuire 40 minutes, jusqu'à ce que le dessus soit bien doré. Sers avec une salade verte."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/gratin-pates-courgettes-feta.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "croque-monsieur-maison",
@@ -5036,7 +5189,10 @@
       "Nappe le dessus de béchamel, de mozzarella et de comté.",
       "Passe au four quelques minutes puis sous le gril jusqu'à ce que ce soit bien doré."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/croque-monsieur-maison.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "nasi-goreng-poulet",
@@ -5133,7 +5289,10 @@
       "Ajoute le riz et remue bien.",
       "Fais cuire un œuf au plat par personne et sers dessus, avec la tomate et le concombre."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/nasi-goreng-poulet.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "aloo-gobi",
@@ -5249,7 +5408,10 @@
       "Ajoute le chou-fleur en bouquets et les tomates en dés, et laisse cuire jusqu'à ce que les pommes de terre soient tendres, en remuant peu. Rajoute un peu d'eau si ça sèche.",
       "Parsème de coriandre, arrose de citron et sers avec du riz ou du pain."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/aloo-gobi.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "risotto-champignons-fromage",
@@ -5330,7 +5492,10 @@
       "Verse le bouillon louche par louche, en remuant et en attendant qu'il soit absorbé avant d'en remettre, environ 18 minutes. Ajoute le curcuma en cours de route.",
       "Hors du feu, ajoute l'emmental et la crème, mélange et sers."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/risotto-champignons-fromage.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "muffins-sales-carotte-courgette",
@@ -5395,7 +5560,10 @@
     "proteines_g": 3,
     "glucides_g": 1,
     "lipides_g": 2,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/muffins-sales-carotte-courgette.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chou-fleur-roti-epices",
@@ -5480,7 +5648,10 @@
     "proteines_g": 6,
     "glucides_g": 34,
     "lipides_g": 9,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chou-fleur-roti-epices.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chorba-mfawra",
@@ -5589,7 +5760,10 @@
     "proteines_g": 7,
     "glucides_g": 38,
     "lipides_g": 6,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chorba-mfawra.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "risotto-express-champignons-epinards",
@@ -5674,7 +5848,10 @@
     "proteines_g": 11,
     "glucides_g": 66,
     "lipides_g": 7,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/risotto-express-champignons-epinards.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "bolognaise-proteinee-legere",
@@ -5777,7 +5954,10 @@
     "proteines_g": 39,
     "glucides_g": 45,
     "lipides_g": 12,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/bolognaise-proteinee-legere.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "overnight-oats-proteines",
@@ -5859,7 +6039,10 @@
     "proteines_g": 33,
     "glucides_g": 50,
     "lipides_g": 10,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/overnight-oats-proteines.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "overnight-oats-prise-de-masse",
@@ -5931,7 +6114,10 @@
     "proteines_g": 47,
     "glucides_g": 54,
     "lipides_g": 23,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/overnight-oats-prise-de-masse.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pates-proteinees-cremeuses",
@@ -6006,7 +6192,10 @@
     "proteines_g": 60,
     "glucides_g": 92,
     "lipides_g": 21,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/pates-proteinees-cremeuses.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chicken-adobo",
@@ -6103,7 +6292,10 @@
     "proteines_g": 50,
     "glucides_g": 70,
     "lipides_g": 16,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chicken-adobo.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "arepas-reina-pepiada",
@@ -6175,7 +6367,10 @@
     "proteines_g": 28,
     "glucides_g": 40,
     "lipides_g": 32,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/arepas-reina-pepiada.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chorba-beida",
@@ -6296,7 +6491,10 @@
     "proteines_g": 38,
     "glucides_g": 14,
     "lipides_g": 24,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chorba-beida.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "poulet-yassa",
@@ -6406,7 +6604,10 @@
     "proteines_g": 48,
     "glucides_g": 72,
     "lipides_g": 26,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/poulet-yassa.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "palak-paneer-express",
@@ -6502,7 +6703,10 @@
       "Ajoute le coulis de tomate et les épinards, et laisse-les fondre.",
       "Ajoute les portions de fromage en morceaux et remue jusqu'à ce que ce soit crémeux. Sers avec du riz."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/palak-paneer-express.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "loubia-vege",
@@ -6602,7 +6806,10 @@
       "Fais cuire 30 minutes à l'autocuiseur, ou environ 1 h 30 à la cocotte, jusqu'à ce qu'ils soient fondants.",
       "Ajoute le cumin à la fin et parsème d'herbes."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/loubia-vege.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "lablabi",
@@ -6675,7 +6882,10 @@
       "Mets des morceaux de pain dans chaque bol.",
       "Verse les pois chiches et leur bouillon par-dessus, et finis avec un bon filet d'huile d'olive et un peu de citron."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/lablabi.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "tofu-beurre-cacahuete",
@@ -6766,7 +6976,10 @@
       "Mélange le lait de coco, le beurre de cacahuète, la sauce soja, le jus de citron, le sirop, l'ail et le gingembre.",
       "Fais chauffer la sauce à la poêle, ajoute le tofu, mélange pour l'enrober et sers avec du riz."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/tofu-beurre-cacahuete.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pasta-e-fagioli",
@@ -6870,7 +7083,10 @@
       "Couvre et laisse cuire 10 minutes, puis ajoute les pâtes et un peu d'eau si besoin.",
       "Pendant ce temps, mixe le reste des haricots et ajoute-les pour lier. Laisse cuire le temps des pâtes et sers avec un filet d'huile."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/pasta-e-fagioli.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "brochettes-tofu-courgette-tsukune",
@@ -6961,7 +7177,10 @@
       "Dans la même poêle à feu moyen, mets le sucre et couvre de sauce soja. Attends 30 secondes que le sucre fonde.",
       "Remets les brochettes, enrobe-les de sauce et sers sur du riz avec du poivre et du sésame."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/brochettes-tofu-courgette-tsukune.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "gnocchis-gratines-legumes",
@@ -7044,7 +7263,10 @@
       "Ajoute le pesto par petites touches et parsème de mozzarella.",
       "Remets au four 15 minutes jusqu'à ce que ce soit gratiné."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/gnocchis-gratines-legumes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pancakes-banane-avoine",
@@ -7102,7 +7324,10 @@
     "proteines_g": 18,
     "glucides_g": 55,
     "lipides_g": 14,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/pancakes-banane-avoine.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "avocado-toast-saumon-oeuf",
@@ -7185,7 +7410,10 @@
     "proteines_g": 20,
     "glucides_g": 30,
     "lipides_g": 30,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/avocado-toast-saumon-oeuf.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chia-pudding-mangue-banane",
@@ -7269,7 +7497,10 @@
     "proteines_g": 11,
     "glucides_g": 45,
     "lipides_g": 19,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chia-pudding-mangue-banane.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "msemen",
@@ -7335,7 +7566,10 @@
       "Sur un plan huilé, étale chaque boule très finement, badigeonne de beurre fondu, saupoudre de semoule et plie en carré.",
       "Aplatis légèrement et fais cuire à la poêle chaude quelques minutes de chaque côté jusqu'à ce que ce soit doré."
     ],
-    "type_repas": "petit_dejeuner"
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/msemen.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "baghrir",
@@ -7410,7 +7644,10 @@
       "Verse une louche dans une poêle antiadhésive chaude et fais cuire d'un seul côté, sans retourner, jusqu'à ce que le dessus soit couvert de trous et sec.",
       "Sers avec du beurre fondu et du miel."
     ],
-    "type_repas": "petit_dejeuner"
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/baghrir.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "oeufs-four-epinards-cottage",
@@ -7482,7 +7719,10 @@
     "proteines_g": 16,
     "glucides_g": 5,
     "lipides_g": 11,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/oeufs-four-epinards-cottage.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "muffin-anglais-oeuf-avocat",
@@ -7540,7 +7780,10 @@
       "Coupe le muffin en deux et fais-le griller.",
       "Étale le fromage frais sur les deux faces, puis ajoute les poivrons, l'avocat et l'œuf."
     ],
-    "type_repas": "petit_dejeuner"
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/muffin-anglais-oeuf-avocat.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "shakshuka-express-cottage",
@@ -7616,7 +7859,10 @@
     "proteines_g": 30,
     "glucides_g": 40,
     "lipides_g": 22,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/shakshuka-express-cottage.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pancakes-avoine-sans-banane",
@@ -7686,7 +7932,10 @@
     "proteines_g": 34,
     "glucides_g": 65,
     "lipides_g": 16,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/pancakes-avoine-sans-banane.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "banana-bread-proteine",
@@ -7778,7 +8027,10 @@
     "proteines_g": 11,
     "glucides_g": 34,
     "lipides_g": 7,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/banana-bread-proteine.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "gateau-yaourt-marbre",
@@ -7854,7 +8106,10 @@
       "Verse les deux pâtes en alternant dans le moule et trace des volutes avec un couteau.",
       "Fais cuire environ 35 minutes, jusqu'à ce que la lame ressorte sèche."
     ],
-    "type_repas": "gouter"
+    "type_repas": "gouter",
+    "image_url": "/recettes/gateau-yaourt-marbre.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "crepes-faciles",
@@ -7918,7 +8173,10 @@
       "Ajoute le beurre fondu. Si tu peux, laisse reposer la pâte une nuit.",
       "Fais cuire les crêpes une à une dans une poêle chaude légèrement beurrée."
     ],
-    "type_repas": "gouter"
+    "type_repas": "gouter",
+    "image_url": "/recettes/crepes-faciles.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "churros-sans-oeufs",
@@ -7968,7 +8226,10 @@
       "Fais couler des boudins dans l'huile bien chaude et fais-les dorer, puis égoutte-les.",
       "Roule-les dans le sucre."
     ],
-    "type_repas": "gouter"
+    "type_repas": "gouter",
+    "image_url": "/recettes/churros-sans-oeufs.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "onigiri-thon-mayo",
@@ -8028,7 +8289,10 @@
       "Avec les mains mouillées et salées, prends une boule de riz, creuse le centre, ajoute la farce et referme en triangle.",
       "Entoure d'une bande de nori au moment de manger."
     ],
-    "type_repas": "encas"
+    "type_repas": "encas",
+    "image_url": "/recettes/onigiri-thon-mayo.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "energy-balls-avoine-dattes",
@@ -8129,7 +8393,10 @@
     "proteines_g": 8,
     "glucides_g": 28,
     "lipides_g": 8,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/energy-balls-avoine-dattes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "barres-proteinees-sans-cuisson",
@@ -8187,7 +8454,10 @@
     "proteines_g": 20,
     "glucides_g": 32,
     "lipides_g": 11,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/barres-proteinees-sans-cuisson.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "edamame-croustillants",
@@ -8262,7 +8532,10 @@
     "proteines_g": 12,
     "glucides_g": 9,
     "lipides_g": 5,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/edamame-croustillants.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "houmous-maison",
@@ -8338,7 +8611,10 @@
       "Ajoute le yaourt grec à la fin et mixe encore jusqu'à ce que ce soit très crémeux.",
       "Sers avec du persil, un filet d'huile et des légumes ou du pain."
     ],
-    "type_repas": "encas"
+    "type_repas": "encas",
+    "image_url": "/recettes/houmous-maison.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "banana-bread-gourmand",
@@ -8436,7 +8712,10 @@
       "Verse dans un moule à cake, ajoute le beurre de cacahuète en volutes, la dernière banane coupée en deux et le sucre de coco.",
       "Fais cuire environ 45 minutes."
     ],
-    "type_repas": "gouter"
+    "type_repas": "gouter",
+    "image_url": "/recettes/banana-bread-gourmand.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "pad-thai-tofu",
@@ -8579,7 +8858,10 @@
       "Ajoute les nouilles, la sauce et le tofu, et mélange.",
       "Sers avec l'oignon nouveau, les pousses de soja, les cacahuètes et le citron vert."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/pad-thai-tofu.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "tortilla-patatas-micro-ondes",
@@ -8641,7 +8923,10 @@
     "proteines_g": 17,
     "glucides_g": 26,
     "lipides_g": 15,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/tortilla-patatas-micro-ondes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "gnocchis-courgettes-haricots",
@@ -8720,7 +9005,10 @@
     "proteines_g": 18,
     "glucides_g": 95,
     "lipides_g": 8,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/gnocchis-courgettes-haricots.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chorba-frik",
@@ -8827,7 +9115,10 @@
     "proteines_g": 30,
     "glucides_g": 18,
     "lipides_g": 20,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chorba-frik.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "tofu-caramelise-soja-erable",
@@ -8925,7 +9216,10 @@
       "Verse la sauce dans la poêle avec le tofu et laisse caraméliser 3 à 4 minutes.",
       "Sers avec du sésame, de la coriandre, du citron et du riz."
     ],
-    "type_repas": "plat"
+    "type_repas": "plat",
+    "image_url": "/recettes/tofu-caramelise-soja-erable.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "chia-parfait-framboise-proteine",
@@ -8998,7 +9292,10 @@
     "proteines_g": 25,
     "glucides_g": 33,
     "lipides_g": 10,
-    "macros_estimees": true
+    "macros_estimees": true,
+    "image_url": "/recettes/chia-parfait-framboise-proteine.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   },
   {
     "slug": "cookies-beurre-cacahuete",
@@ -9071,6 +9368,9 @@
     "proteines_g": 3.8,
     "glucides_g": 28,
     "lipides_g": 5.8,
-    "macros_estimees": false
+    "macros_estimees": false,
+    "image_url": "/recettes/cookies-beurre-cacahuete.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   }
 ]

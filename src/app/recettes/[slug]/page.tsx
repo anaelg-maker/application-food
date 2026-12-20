@@ -44,7 +44,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
           />
           {recette.image_credit && (
             <figcaption className="mt-1.5 px-4 text-xs text-gris sm:px-0">
-              Photo :{" "}
+              {recette.image_credit.startsWith("Image") ? "" : "Photo : "}
               {recette.image_source_url ? (
                 <a href={recette.image_source_url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
                   {recette.image_credit}

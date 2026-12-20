@@ -159,6 +159,15 @@ create policy "lire les ingrédients des recettes publiées" on public.recette_i
   );
 
 -- ---------------------------------------------------------------------
+-- Droits d'accès pour l'appli (les nouveaux projets Supabase ne les
+-- donnent plus automatiquement). Les règles RLS ci-dessus filtrent ensuite
+-- ce que chacun voit.
+-- ---------------------------------------------------------------------
+grant usage on schema public to anon, authenticated;
+grant select on public.recettes, public.ingredients, public.recette_ingredients to anon, authenticated;
+grant select, insert, update on public.profils to authenticated;
+
+-- ---------------------------------------------------------------------
 -- Droit à l'effacement : chacun peut supprimer son propre compte.
 -- Le profil part avec (on delete cascade). Aucune clé secrète nécessaire.
 -- ---------------------------------------------------------------------

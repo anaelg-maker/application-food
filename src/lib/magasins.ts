@@ -29,6 +29,33 @@ export function distanceKm(lat1: number, lon1: number, lat2: number, lon2: numbe
   return 6371 * 2 * Math.asin(Math.sqrt(a));
 }
 
+// Serveurs Overpass publics : le principal est souvent saturé, on essaie les suivants.
+const SERVEURS_OVERPASS = [
+  "https://overpass-api.de/api/interpreter",
+  "https://overpass.private.coffee/api/interpreter",
+  "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+];
+
+async function interrogerOverpass(requete: string): Promise<{ elements: ElementOsm[] }> {
+  let derniereErreur: unknown;
+  for (const serveur of SERVEURS_OVERPASS) {
+    try {
+      const reponse = await fetch(serveur, {
+        method: "POST",
+        body: new URLSearchParams({ data: requete }),
+        signal: AbortSignal.timeout(15000),
+      });
+      if (!reponse.ok) throw new Error(`Overpass ${reponse.status}`);
+      const donnees = (await reponse.json()) as { elements?: ElementOsm[] };
+      if (!Array.isArray(donnees.elements)) throw new Error("Overpass : réponse inattendue");
+      return { elements: donnees.elements };
+    } catch (e) {
+      derniereErreur = e;
+    }
+  }
+  throw derniereErreur;
+}
+
 export async function chercherMagasins(lat: number, lon: number, rayonKm: number): Promise<MagasinTrouve[]> {
   const requete = `[out:json][timeout:20];
 (
@@ -36,12 +63,7 @@ export async function chercherMagasins(lat: number, lon: number, rayonKm: number
   nwr["shop"="convenience"]["brand"](around:${rayonKm * 1000},${lat},${lon});
 );
 out center tags 80;`;
-  const reponse = await fetch("https://overpass-api.de/api/interpreter", {
-    method: "POST",
-    body: new URLSearchParams({ data: requete }),
-  });
-  if (!reponse.ok) throw new Error(`Overpass ${reponse.status}`);
-  const { elements } = (await reponse.json()) as { elements: ElementOsm[] };
+  const { elements } = await interrogerOverpass(requete);
 
   return elements
     .map((e): MagasinTrouve | null => {
@@ -68,23 +90,56 @@ out center tags 80;`;
 
 export type Commune = { libelle: string; code_postal: string; lat: number; lon: number };
 
-// Recherche d'une ville ou d'un code postal (Base Adresse Nationale, IGN).
+// Recherche d'une ville ou d'un code postal (Géoplateforme IGN, sinon Nominatim d'OpenStreetMap).
 export async function chercherCommunes(texte: string): Promise<Commune[]> {
-  const url = new URL("https://data.geopf.fr/geocodage/search/");
+  try {
+    const url = new URL("https://data.geopf.fr/geocodage/search");
+    url.searchParams.set("q", texte);
+    url.searchParams.set("index", "address");
+    url.searchParams.set("type", "municipality");
+    url.searchParams.set("limit", "5");
+    const reponse = await fetch(url, { signal: AbortSignal.timeout(8000) });
+    if (!reponse.ok) throw new Error(`Géocodage ${reponse.status}`);
+    const { features } = (await reponse.json()) as {
+      features: { geometry: { coordinates: [number, number] }; properties: { city?: string; name?: string; postcode?: string } }[];
+    };
+    return features.map((f) => ({
+      libelle: `${f.properties.city ?? f.properties.name ?? ""}${f.properties.postcode ? ` (${f.properties.postcode})` : ""}`,
+      code_postal: f.properties.postcode ?? "",
+      lat: f.geometry.coordinates[1],
+      lon: f.geometry.coordinates[0],
+    }));
+  } catch {
+    return chercherCommunesNominatim(texte);
+  }
+}
+
+async function chercherCommunesNominatim(texte: string): Promise<Commune[]> {
+  const url = new URL("https://nominatim.openstreetmap.org/search");
   url.searchParams.set("q", texte);
-  url.searchParams.set("type", "municipality");
+  url.searchParams.set("countrycodes", "fr");
+  url.searchParams.set("format", "jsonv2");
+  url.searchParams.set("addressdetails", "1");
   url.searchParams.set("limit", "5");
-  const reponse = await fetch(url);
-  if (!reponse.ok) throw new Error(`Géocodage ${reponse.status}`);
-  const { features } = (await reponse.json()) as {
-    features: { geometry: { coordinates: [number, number] }; properties: { city?: string; name?: string; postcode?: string; context?: string } }[];
-  };
-  return features.map((f) => ({
-    libelle: `${f.properties.city ?? f.properties.name ?? ""}${f.properties.postcode ? ` (${f.properties.postcode})` : ""}`,
-    code_postal: f.properties.postcode ?? "",
-    lat: f.geometry.coordinates[1],
-    lon: f.geometry.coordinates[0],
-  }));
+  url.searchParams.set("accept-language", "fr");
+  const reponse = await fetch(url, { signal: AbortSignal.timeout(8000) });
+  if (!reponse.ok) throw new Error(`Nominatim ${reponse.status}`);
+  const lieux = (await reponse.json()) as {
+    lat: string;
+    lon: string;
+    name?: string;
+    address?: { city?: string; town?: string; village?: string; municipality?: string; postcode?: string };
+  }[];
+  return lieux.map((l) => {
+    const a = l.address ?? {};
+    const ville = a.city ?? a.town ?? a.village ?? a.municipality ?? l.name ?? "";
+    return {
+      libelle: `${ville}${a.postcode ? ` (${a.postcode})` : ""}`,
+      code_postal: a.postcode ?? "",
+      lat: Number(l.lat),
+      lon: Number(l.lon),
+    };
+  });
 }
 
 // Code postal d'un point, pour le garder dans le profil à la place de la position exacte.
@@ -94,7 +149,7 @@ export async function codePostalDe(lat: number, lon: number): Promise<string | n
   url.searchParams.set("lon", String(lon));
   url.searchParams.set("limit", "1");
   try {
-    const reponse = await fetch(url);
+    const reponse = await fetch(url, { signal: AbortSignal.timeout(8000) });
     if (!reponse.ok) return null;
     const { features } = (await reponse.json()) as { features: { properties: { postcode?: string } }[] };
     return features[0]?.properties.postcode ?? null;

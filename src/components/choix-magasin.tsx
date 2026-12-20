@@ -34,8 +34,14 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
     if (texte.trim().length < 2 || texte === texteChoisi) return;
     const minuteur = setTimeout(() => {
       chercherCommunes(texte.trim())
-        .then(setCommunes)
-        .catch(() => setCommunes([]));
+        .then((liste) => {
+          setCommunes(liste);
+          setErreur(liste.length === 0 ? "Aucune ville trouvée. Vérifie l'orthographe ou tape le code postal." : null);
+        })
+        .catch(() => {
+          setCommunes([]);
+          setErreur("La recherche de ville n'a pas marché. Vérifie ta connexion et réessaie.");
+        });
     }, 300);
     return () => clearTimeout(minuteur);
   }, [texte, texteChoisi]);
@@ -69,12 +75,41 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
         const code = await codePostalDe(coords.latitude, coords.longitude);
         chercherAutour({ lat: coords.latitude, lon: coords.longitude, code_postal: code, libelle: "ta position" });
       },
-      () => {
+      (e) => {
         setChargement(null);
-        setErreur("Pas d'accès à ta position. Tu peux taper ta ville ou ton code postal à la place.");
+        setErreur(
+          e.code === e.PERMISSION_DENIED
+            ? "Ton navigateur bloque l'accès à ta position. Autorise-le dans les réglages du navigateur (et, sur Mac, dans Réglages Système > Confidentialité > Service de localisation), ou tape ta ville ci-dessous."
+            : "Ta position n'a pas pu être trouvée. Tape plutôt ta ville ou ton code postal ci-dessous.",
+        );
       },
       { enableHighAccuracy: false, timeout: 10000, maximumAge: 600000 },
     );
+  };
+
+  const choisirCommune = (c: Commune) => {
+    setTexte(c.libelle);
+    setTexteChoisi(c.libelle);
+    chercherAutour({ lat: c.lat, lon: c.lon, code_postal: c.code_postal, libelle: c.libelle });
+  };
+
+  // Touche Entrée : on prend la première ville proposée (ou on la cherche tout de suite).
+  const validerVille = async () => {
+    const t = texte.trim();
+    if (t.length < 2) return;
+    if (communes[0]) return choisirCommune(communes[0]);
+    setChargement("Recherche de la ville…");
+    try {
+      const liste = await chercherCommunes(t);
+      if (liste[0]) choisirCommune(liste[0]);
+      else {
+        setChargement(null);
+        setErreur("Aucune ville trouvée. Vérifie l'orthographe ou tape le code postal.");
+      }
+    } catch {
+      setChargement(null);
+      setErreur("La recherche de ville n'a pas marché. Vérifie ta connexion et réessaie.");
+    }
   };
 
   const enseignes = useMemo(() => {
@@ -113,7 +148,13 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
         <div className="flex items-center gap-3 text-sm text-gris" aria-hidden="true">
           <span className="h-px flex-1 bg-trait" /> ou <span className="h-px flex-1 bg-trait" />
         </div>
-        <div className="relative">
+        <form
+          className="relative"
+          onSubmit={(e) => {
+            e.preventDefault();
+            validerVille();
+          }}
+        >
           <label htmlFor="ville" className="sr-only">
             Ville ou code postal
           </label>
@@ -123,9 +164,11 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
             value={texte}
             onChange={(e) => {
               setTexte(e.target.value);
+              setErreur(null);
               if (e.target.value.trim().length < 2) setCommunes([]);
             }}
             placeholder="Ville ou code postal"
+            enterKeyHint="search"
             autoComplete="postal-code"
             className="h-12 w-full rounded-full border border-trait bg-creme px-5 text-base placeholder:text-gris focus:border-sauge"
           />
@@ -135,11 +178,7 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
                 <li key={`${c.libelle}-${c.lat}`}>
                   <button
                     type="button"
-                    onClick={() => {
-                      setTexte(c.libelle);
-                      setTexteChoisi(c.libelle);
-                      chercherAutour({ lat: c.lat, lon: c.lon, code_postal: c.code_postal, libelle: c.libelle });
-                    }}
+                    onClick={() => choisirCommune(c)}
                     className="min-h-12 w-full px-5 text-left hover:bg-creme-fonce"
                   >
                     {c.libelle}
@@ -148,7 +187,7 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
               ))}
             </ul>
           )}
-        </div>
+        </form>
       </div>
 
       {chargement && (

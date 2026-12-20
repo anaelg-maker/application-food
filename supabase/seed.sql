@@ -190,7 +190,74 @@ insert into public.ingredients (nom, rayon) values
   ('Chou romanesco', 'fruits_legumes'),
   ('Marrons cuits', 'epicerie'),
   ('Muscade', 'epicerie'),
-  ('Roquette', 'fruits_legumes')
+  ('Roquette', 'fruits_legumes'),
+  ('Dashi', 'epicerie'),
+  ('Pain de campagne', 'epicerie'),
+  ('Jambon', 'boucherie'),
+  ('Comté râpé', 'frais'),
+  ('Mozzarella râpée', 'frais'),
+  ('Légumes surgelés', 'surgeles'),
+  ('Graines de cumin', 'epicerie'),
+  ('Piment vert', 'fruits_legumes'),
+  ('Chou-fleur', 'fruits_legumes'),
+  ('Riz arborio', 'epicerie'),
+  ('Emmental râpé', 'frais'),
+  ('Petites pâtes', 'epicerie'),
+  ('Harissa', 'epicerie'),
+  ('Menthe séchée', 'epicerie'),
+  ('Spaghetti protéinées', 'epicerie'),
+  ('Bouillon de bœuf', 'epicerie'),
+  ('Graines de chia', 'epicerie'),
+  ('Framboises', 'surgeles'),
+  ('Myrtilles', 'surgeles'),
+  ('Ananas', 'fruits_legumes'),
+  ('Pâte à tartiner', 'epicerie'),
+  ('Farine de maïs précuite', 'epicerie'),
+  ('Mayonnaise', 'epicerie'),
+  ('Pilons de poulet', 'boucherie'),
+  ('Olives vertes', 'epicerie'),
+  ('Fromage fondu en portions', 'frais'),
+  ('Haricots blancs secs', 'epicerie'),
+  ('Tofu ferme', 'frais'),
+  ('Haricots borlotti en conserve', 'epicerie'),
+  ('Sauge', 'fruits_legumes'),
+  ('Romarin', 'fruits_legumes'),
+  ('Potiron', 'fruits_legumes'),
+  ('Gnocchis', 'frais'),
+  ('Sauce tomate au basilic', 'epicerie'),
+  ('Huile de coco', 'epicerie'),
+  ('Saumon fumé', 'frais'),
+  ('Noix de coco râpée', 'epicerie'),
+  ('Pistaches', 'epicerie'),
+  ('Semoule extra fine', 'epicerie'),
+  ('Levure chimique', 'epicerie'),
+  ('Levure boulangère', 'frais'),
+  ('Cottage cheese', 'frais'),
+  ('Muffin anglais', 'epicerie'),
+  ('Poivrons grillés', 'epicerie'),
+  ('Pain au levain', 'epicerie'),
+  ('Pépites de chocolat', 'epicerie'),
+  ('Édulcorant', 'epicerie'),
+  ('Cacao en poudre', 'epicerie'),
+  ('Sucre vanillé', 'epicerie'),
+  ('Thon au naturel', 'epicerie'),
+  ('Wasabi', 'epicerie'),
+  ('Feuilles de nori', 'epicerie'),
+  ('Graines de tournesol', 'epicerie'),
+  ('Poudre d''amande', 'epicerie'),
+  ('Dattes', 'epicerie'),
+  ('Lait végétal', 'frais'),
+  ('Edamame écossés', 'surgeles'),
+  ('Sel à l''ail', 'epicerie'),
+  ('Levure maltée', 'epicerie'),
+  ('Petit-suisse', 'frais'),
+  ('Compote de pomme', 'epicerie'),
+  ('Noix de pécan', 'epicerie'),
+  ('Sucre de coco', 'epicerie'),
+  ('Cassonade', 'epicerie'),
+  ('Haricots blancs en conserve', 'epicerie'),
+  ('Orge concassée', 'epicerie'),
+  ('Extrait de vanille', 'epicerie')
 on conflict (nom) do update set rayon = excluded.rayon;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
@@ -868,7 +935,7 @@ from public.recettes r, public.ingredients i where r.slug = 'chakchouka-une-poel
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('taboule-libanais', 'Taboulé libanais', 'Le vrai taboulé : beaucoup de persil et de menthe, un peu de boulgour, des tomates et du citron.', 'libanaise', 'facile', 25, 0, 4, 1.3, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Rince le boulgour et laisse-le gonfler 15 minutes dans un peu d''eau froide ou de jus de citron.', 'Lave le persil, retire les tiges et hache les feuilles le plus finement possible. Fais pareil avec la menthe.', 'Cisèle l''oignon et coupe les tomates en tout petits dés.', 'Mets tout dans un saladier avec le boulgour égoutté et le jus du citron.', 'Ajoute l''huile, du sel, du poivre et le sumac, mélange et goûte pour ajuster. Un peu de zeste de citron à la fin, c''est parfait.']::text[], '@cookwithbash', 'https://www.tiktok.com/@cookwithbash/video/7485018723095481622', null, null, null, 'plat', null, null, null, null, true)
+values ('taboule-libanais', 'Taboulé libanais', 'Le vrai taboulé : beaucoup de persil et de menthe, un peu de boulgour, des tomates et du citron.', 'libanaise', 'facile', 25, 0, 4, 1.3, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Rince le boulgour et laisse-le gonfler 15 minutes dans un peu d''eau froide ou de jus de citron.', 'Lave le persil, retire les tiges et hache les feuilles le plus finement possible. Fais pareil avec la menthe.', 'Cisèle l''oignon et coupe les tomates en tout petits dés.', 'Mets tout dans un saladier avec le boulgour égoutté et le jus du citron.', 'Ajoute l''huile, du sel, du poivre et le sumac, mélange et goûte pour ajuster. Un peu de zeste de citron à la fin, c''est parfait.']::text[], '@cookwithbash', 'https://www.tiktok.com/@cookwithbash/video/7485018723095481622', null, null, null, 'plat', 180, 4, 18, 11, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'taboule-libanais');
@@ -906,7 +973,7 @@ from public.recettes r, public.ingredients i where r.slug = 'taboule-libanais' a
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('saumon-teriyaki', 'Saumon teriyaki', 'Des dés de saumon laqués dans une sauce sucrée-salée, servis avec du riz et de l''avocat.', 'japonaise', 'facile', 10, 15, 2, 3.9, array['halal', 'casher', 'sans_lactose', 'leger']::text[], array['Lance la cuisson du riz. Coupe le saumon en cubes.', 'Fais-les revenir 4 à 5 minutes dans une poêle chaude avec l''huile, puis réserve-les.', 'Dans la même poêle, verse la sauce soja, le sucre, le miel, 15 cl d''eau, l''ail et le gingembre râpés, puis la maïzena délayée dans un peu d''eau.', 'Laisse mijoter jusqu''à ce que la sauce devienne sirupeuse.', 'Remets le saumon 2 à 3 minutes pour l''enrober, ajoute le sésame et sers avec le riz, l''avocat et la ciboulette.']::text[], '@unzestepourdeux', 'https://www.tiktok.com/@unzestepourdeux/video/7299136115733204256', null, null, null, 'plat', null, null, null, null, true)
+values ('saumon-teriyaki', 'Saumon teriyaki', 'Des dés de saumon laqués dans une sauce sucrée-salée, servis avec du riz et de l''avocat.', 'japonaise', 'facile', 10, 15, 2, 3.9, array['halal', 'casher', 'sans_lactose', 'leger']::text[], array['Lance la cuisson du riz. Coupe le saumon en cubes.', 'Fais-les revenir 4 à 5 minutes dans une poêle chaude avec l''huile, puis réserve-les.', 'Dans la même poêle, verse la sauce soja, le sucre, le miel, 15 cl d''eau, l''ail et le gingembre râpés, puis la maïzena délayée dans un peu d''eau.', 'Laisse mijoter jusqu''à ce que la sauce devienne sirupeuse.', 'Remets le saumon 2 à 3 minutes pour l''enrober, ajoute le sésame et sers avec le riz, l''avocat et la ciboulette.']::text[], '@unzestepourdeux', 'https://www.tiktok.com/@unzestepourdeux/video/7299136115733204256', null, null, null, 'plat', 720, 38, 95, 22, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'saumon-teriyaki');
@@ -960,7 +1027,7 @@ from public.recettes r, public.ingredients i where r.slug = 'saumon-teriyaki' an
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('poke-bowl-poulet-mangue', 'Poke bowl poulet mangue', 'Un bol frais et léger : poulet mariné, riz, mangue, avocat et concombre, avec une petite sauce soja-citron vert.', 'hawaienne', 'facile', 20, 10, 2, 3.2, array['halal', 'sans_lactose', 'leger']::text[], array['Coupe le poulet en dés et fais-le mariner au frais avec un peu de sauce soja sucrée, du jus de citron, du sésame et du poivre.', 'Fais cuire le riz.', 'Coupe le concombre, l''oignon rouge, l''avocat et la mangue en petits dés. Concasse les cacahuètes.', 'Fais cuire le poulet à la poêle quelques minutes.', 'Mélange la sauce : une cuillère à café de chaque sauce soja, de jus de citron vert et d''huile de sésame.', 'Dans chaque bol, mets le riz, les crudités, la mangue, l''avocat et le poulet au centre, puis les cacahuètes et la sauce.']::text[], '@chloefitnutrition', 'https://www.tiktok.com/@chloefitnutrition/video/7407523140084960545', null, null, null, 'plat', null, null, null, null, true)
+values ('poke-bowl-poulet-mangue', 'Poke bowl poulet mangue', 'Un bol frais et léger : poulet mariné, riz, mangue, avocat et concombre, avec une petite sauce soja-citron vert.', 'hawaienne', 'facile', 20, 10, 2, 3.2, array['halal', 'sans_lactose', 'leger']::text[], array['Coupe le poulet en dés et fais-le mariner au frais avec un peu de sauce soja sucrée, du jus de citron, du sésame et du poivre.', 'Fais cuire le riz.', 'Coupe le concombre, l''oignon rouge, l''avocat et la mangue en petits dés. Concasse les cacahuètes.', 'Fais cuire le poulet à la poêle quelques minutes.', 'Mélange la sauce : une cuillère à café de chaque sauce soja, de jus de citron vert et d''huile de sésame.', 'Dans chaque bol, mets le riz, les crudités, la mangue, l''avocat et le poulet au centre, puis les cacahuètes et la sauce.']::text[], '@chloefitnutrition', 'https://www.tiktok.com/@chloefitnutrition/video/7407523140084960545', null, null, null, 'plat', 520, 30, 50, 20, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'poke-bowl-poulet-mangue');
@@ -1014,7 +1081,7 @@ from public.recettes r, public.ingredients i where r.slug = 'poke-bowl-poulet-ma
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('poulet-curry-moutarde-pour-un', 'Poulet curry-moutarde pour 1', 'Un repas solo léger et rapide : poulet mijoté dans une sauce curry, moutarde et fromage frais, sur des pâtes.', 'francaise', 'facile', 5, 15, 1, 2.2, array['halal', 'leger']::text[], array['Fais cuire les pâtes, ou prends des pâtes cuites d''avance (elles se gardent 3 à 5 jours au frigo).', 'Coupe le poulet en morceaux et émince l''oignon.', 'Dans une poêle, mets le poulet, l''oignon, l''huile, le curry, le miel et la moutarde, et fais cuire 6 minutes à feu vif en remuant.', 'Ajoute 8 cl d''eau froide et le fromage frais, puis laisse mijoter 7 minutes à feu doux.', 'Verse sur les pâtes. Ajoute les légumes que tu veux à côté.']::text[], '@sossopost', 'https://www.tiktok.com/@sossopost/video/7197827922915265797', null, null, null, 'plat', null, null, null, null, true)
+values ('poulet-curry-moutarde-pour-un', 'Poulet curry-moutarde pour 1', 'Un repas solo léger et rapide : poulet mijoté dans une sauce curry, moutarde et fromage frais, sur des pâtes.', 'francaise', 'facile', 5, 15, 1, 2.2, array['halal', 'leger']::text[], array['Fais cuire les pâtes, ou prends des pâtes cuites d''avance (elles se gardent 3 à 5 jours au frigo).', 'Coupe le poulet en morceaux et émince l''oignon.', 'Dans une poêle, mets le poulet, l''oignon, l''huile, le curry, le miel et la moutarde, et fais cuire 6 minutes à feu vif en remuant.', 'Ajoute 8 cl d''eau froide et le fromage frais, puis laisse mijoter 7 minutes à feu doux.', 'Verse sur les pâtes. Ajoute les légumes que tu veux à côté.']::text[], '@sossopost', 'https://www.tiktok.com/@sossopost/video/7197827922915265797', null, null, null, 'plat', 480, 30, 52, 16, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'poulet-curry-moutarde-pour-un');
@@ -1052,7 +1119,7 @@ from public.recettes r, public.ingredients i where r.slug = 'poulet-curry-moutar
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('porridge-prise-de-masse', 'Porridge prise de masse', 'Un bol de flocons d''avoine à la banane et à la whey, garni de kiwi, de muesli, de chocolat et de beurre de cacahuète.', 'britannique', 'facile', 5, 5, 1, 2.4, array['vegetarien', 'halal', 'casher', 'prise_de_masse']::text[], array['Dans une casserole, mets les flocons d''avoine, la banane écrasée, la whey et de l''eau.', 'Fais chauffer à feu moyen en remuant, et rajoute de l''eau jusqu''à la texture que tu aimes.', 'Verse dans un bol et ajoute le kiwi en rondelles, le muesli et un carré de chocolat.', 'Fais fondre le beurre de cacahuète avec l''autre carré de chocolat 20 secondes au micro-ondes, verse sur le porridge et finis avec un filet de miel.']::text[], '@lfitboys', 'https://www.tiktok.com/@lfitboys/video/7325523708976565536', null, null, null, 'plat', null, null, null, null, true)
+values ('porridge-prise-de-masse', 'Porridge prise de masse', 'Un bol de flocons d''avoine à la banane et à la whey, garni de kiwi, de muesli, de chocolat et de beurre de cacahuète.', 'britannique', 'facile', 5, 5, 1, 2.4, array['vegetarien', 'halal', 'casher', 'prise_de_masse']::text[], array['Dans une casserole, mets les flocons d''avoine, la banane écrasée, la whey et de l''eau.', 'Fais chauffer à feu moyen en remuant, et rajoute de l''eau jusqu''à la texture que tu aimes.', 'Verse dans un bol et ajoute le kiwi en rondelles, le muesli et un carré de chocolat.', 'Fais fondre le beurre de cacahuète avec l''autre carré de chocolat 20 secondes au micro-ondes, verse sur le porridge et finis avec un filet de miel.']::text[], '@lfitboys', 'https://www.tiktok.com/@lfitboys/video/7325523708976565536', null, null, null, 'petit_dejeuner', 925, 47, 117, 28, false)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'porridge-prise-de-masse');
@@ -1090,7 +1157,7 @@ from public.recettes r, public.ingredients i where r.slug = 'porridge-prise-de-m
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('shaker-prise-de-masse', 'Shaker prise de masse', 'Un shake complet à boire en 5 minutes : avoine, banane, fruits rouges, skyr et beurre de cacahuète.', 'americaine', 'facile', 5, 0, 1, 2.8, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'prise_de_masse']::text[], array['Verse le lait dans le blender.', 'Ajoute les flocons d''avoine, le skyr, la whey et le beurre de cacahuète.', 'Ajoute la banane et les fruits rouges.', 'Mixe jusqu''à ce que ce soit bien lisse, en tenant le couvercle, et bois aussitôt.']::text[], '@bourr_', 'https://www.tiktok.com/@bourr_/video/7617178860664130838', null, null, null, 'plat', null, null, null, null, true)
+values ('shaker-prise-de-masse', 'Shaker prise de masse', 'Un shake complet à boire en 5 minutes : avoine, banane, fruits rouges, skyr et beurre de cacahuète.', 'americaine', 'facile', 5, 0, 1, 2.8, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'prise_de_masse']::text[], array['Verse le lait dans le blender.', 'Ajoute les flocons d''avoine, le skyr, la whey et le beurre de cacahuète.', 'Ajoute la banane et les fruits rouges.', 'Mixe jusqu''à ce que ce soit bien lisse, en tenant le couvercle, et bois aussitôt.']::text[], '@bourr_', 'https://www.tiktok.com/@bourr_/video/7617178860664130838', null, null, null, 'boisson', 1100, 66, 102, 40, false)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'shaker-prise-de-masse');
@@ -1124,7 +1191,7 @@ from public.recettes r, public.ingredients i where r.slug = 'shaker-prise-de-mas
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('riz-poulet-miel-soja', 'Riz poulet miel-soja', 'Un plat de prise de masse simple : poulet aux oignons nouveaux laqué miel, soja et vinaigre, avec du riz.', 'chinoise', 'facile', 10, 15, 1, 2, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Lance la cuisson du riz.', 'Coupe le poulet en morceaux, émince les oignons nouveaux et hache l''ail.', 'Fais dorer le poulet dans l''huile, puis ajoute l''ail et le blanc des oignons.', 'Verse le miel, la sauce soja et le vinaigre, et laisse réduire jusqu''à ce que le poulet soit bien laqué.', 'Sers sur le riz avec le vert des oignons. Pour plus ou moins de calories, change la quantité de riz.']::text[], '@stefanechop', 'https://www.tiktok.com/@stefanechop/video/7295848843696983329', null, null, null, 'plat', null, null, null, null, true)
+values ('riz-poulet-miel-soja', 'Riz poulet miel-soja', 'Un plat de prise de masse simple : poulet aux oignons nouveaux laqué miel, soja et vinaigre, avec du riz.', 'chinoise', 'facile', 10, 15, 1, 2, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Lance la cuisson du riz.', 'Coupe le poulet en morceaux, émince les oignons nouveaux et hache l''ail.', 'Fais dorer le poulet dans l''huile, puis ajoute l''ail et le blanc des oignons.', 'Verse le miel, la sauce soja et le vinaigre, et laisse réduire jusqu''à ce que le poulet soit bien laqué.', 'Sers sur le riz avec le vert des oignons. Pour plus ou moins de calories, change la quantité de riz.']::text[], '@stefanechop', 'https://www.tiktok.com/@stefanechop/video/7295848843696983329', null, null, null, 'plat', 677, 49, 91, 13, false)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'riz-poulet-miel-soja');
@@ -1162,7 +1229,7 @@ from public.recettes r, public.ingredients i where r.slug = 'riz-poulet-miel-soj
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('butter-chicken-proteine', 'Butter chicken protéiné', 'Un butter chicken allégé et riche en protéines, parfait pour préparer ses repas de la semaine.', 'indienne', 'moyen', 20, 35, 5, 2, array['halal', 'sans_gluten', 'prise_de_masse']::text[], array['Coupe le poulet en cubes et fais-le mariner avec le yaourt, 1 cuillère à soupe de garam masala, 1 cuillère à soupe de paprika, la cayenne, du sel et 3 gousses d''ail hachées.', 'Fais dorer le poulet à la poêle jusqu''à ce qu''il soit cuit, puis réserve-le.', 'Dans la même poêle, fais revenir l''oignon haché 5 minutes dans la moitié du beurre, puis ajoute le reste de l''ail.', 'Ajoute les tomates et les noix de cajou et laisse mijoter 15 minutes, puis le cumin, la coriandre, le reste de paprika et de garam masala.', 'Mixe la sauce avec le reste du beurre et le lait jusqu''à ce qu''elle soit lisse.', 'Remets le poulet dans la sauce, laisse mijoter quelques minutes et sers.']::text[], '@stealth_health_life', 'https://www.tiktok.com/@stealth_health_life/video/7148199831423487274', null, null, null, 'plat', null, null, null, null, true)
+values ('butter-chicken-proteine', 'Butter chicken protéiné', 'Un butter chicken allégé et riche en protéines, parfait pour préparer ses repas de la semaine.', 'indienne', 'moyen', 20, 35, 5, 2, array['halal', 'sans_gluten', 'prise_de_masse']::text[], array['Coupe le poulet en cubes et fais-le mariner avec le yaourt, 1 cuillère à soupe de garam masala, 1 cuillère à soupe de paprika, la cayenne, du sel et 3 gousses d''ail hachées.', 'Fais dorer le poulet à la poêle jusqu''à ce qu''il soit cuit, puis réserve-le.', 'Dans la même poêle, fais revenir l''oignon haché 5 minutes dans la moitié du beurre, puis ajoute le reste de l''ail.', 'Ajoute les tomates et les noix de cajou et laisse mijoter 15 minutes, puis le cumin, la coriandre, le reste de paprika et de garam masala.', 'Mixe la sauce avec le reste du beurre et le lait jusqu''à ce qu''elle soit lisse.', 'Remets le poulet dans la sauce, laisse mijoter quelques minutes et sers.']::text[], '@stealth_health_life', 'https://www.tiktok.com/@stealth_health_life/video/7148199831423487274', null, null, null, 'plat', 305, 39, 14, 9, false)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'butter-chicken-proteine');
@@ -1220,7 +1287,7 @@ from public.recettes r, public.ingredients i where r.slug = 'butter-chicken-prot
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('bibimbap-cuiseur-riz', 'Bibimbap au cuiseur à riz', 'Le bibimbap coréen sans y passer la soirée : riz, légumes et bœuf mariné cuisent ensemble, puis un œuf et une sauce gochujang.', 'coreenne', 'facile', 20, 25, 4, 2.7, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Rince le riz et mets-le dans le cuiseur avec l''eau indiquée.', 'Fais mariner le bœuf avec l''ail haché, la sauce soja, une demi-cuillère de sucre, un trait d''huile de sésame et du poivre.', 'Coupe les légumes en fines tranches et dispose-les avec le bœuf sur le riz, sans mélanger.', 'Lance la cuisson normale du riz.', 'Mélange la sauce : gochujang, une cuillère à café d''huile de sésame, de sucre et de vinaigre.', 'Fais cuire les œufs au plat, mélange doucement le riz et sers chaque bol avec un œuf et la sauce.']::text[], '@mamalindacooks', 'https://www.tiktok.com/@mamalindacooks/video/7505554064604745003', null, null, null, 'plat', null, null, null, null, true)
+values ('bibimbap-cuiseur-riz', 'Bibimbap au cuiseur à riz', 'Le bibimbap coréen sans y passer la soirée : riz, légumes et bœuf mariné cuisent ensemble, puis un œuf et une sauce gochujang.', 'coreenne', 'facile', 20, 25, 4, 2.7, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Rince le riz et mets-le dans le cuiseur avec l''eau indiquée.', 'Fais mariner le bœuf avec l''ail haché, la sauce soja, une demi-cuillère de sucre, un trait d''huile de sésame et du poivre.', 'Coupe les légumes en fines tranches et dispose-les avec le bœuf sur le riz, sans mélanger.', 'Lance la cuisson normale du riz.', 'Mélange la sauce : gochujang, une cuillère à café d''huile de sésame, de sucre et de vinaigre.', 'Fais cuire les œufs au plat, mélange doucement le riz et sers chaque bol avec un œuf et la sauce.']::text[], '@mamalindacooks', 'https://www.tiktok.com/@mamalindacooks/video/7505554064604745003', null, null, null, 'plat', 620, 28, 90, 16, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'bibimbap-cuiseur-riz');
@@ -1526,7 +1593,7 @@ from public.recettes r, public.ingredients i where r.slug = 'riz-cantonais' and 
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('mercimek-kofte', 'Mercimek köfte', 'Des bouchées turques de lentilles corail et de boulgour, relevées au cumin et aux herbes, à manger froides dans une feuille de salade.', 'turque', 'facile', 20, 20, 4, 0.8, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Fais cuire les lentilles dans deux fois leur volume d''eau environ 15 minutes, jusqu''à ce qu''elles absorbent l''eau.', 'Hors du feu, ajoute le boulgour, mélange, couvre et laisse gonfler 15 minutes.', 'Fais revenir la partie blanche des oignons hachés dans l''huile avec le concentré de tomate.', 'Mélange le tout avec les lentilles, le persil et le vert des oignons hachés, le cumin et du sel.', 'Une fois tiède, forme des petites bouchées allongées en serrant dans ta main. Sers-les dans des feuilles de salade.']::text[], '@macuisineturque', 'https://www.tiktok.com/@macuisineturque/video/7347289664346262817', null, null, null, 'plat', null, null, null, null, true)
+values ('mercimek-kofte', 'Mercimek köfte', 'Des bouchées turques de lentilles corail et de boulgour, relevées au cumin et aux herbes, à manger froides dans une feuille de salade.', 'turque', 'facile', 20, 20, 4, 0.8, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Fais cuire les lentilles dans deux fois leur volume d''eau environ 15 minutes, jusqu''à ce qu''elles absorbent l''eau.', 'Hors du feu, ajoute le boulgour, mélange, couvre et laisse gonfler 15 minutes.', 'Fais revenir la partie blanche des oignons hachés dans l''huile avec le concentré de tomate.', 'Mélange le tout avec les lentilles, le persil et le vert des oignons hachés, le cumin et du sel.', 'Une fois tiède, forme des petites bouchées allongées en serrant dans ta main. Sers-les dans des feuilles de salade.']::text[], '@macuisineturque', 'https://www.tiktok.com/@macuisineturque/video/7347289664346262817', null, null, null, 'encas', null, null, null, null, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'mercimek-kofte');
@@ -1714,7 +1781,7 @@ from public.recettes r, public.ingredients i where r.slug = 'one-pot-pasta-courg
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('rouleaux-printemps-crevettes-mangue', 'Rouleaux de printemps crevettes-mangue', 'Des rouleaux frais aux crudités, crevettes et mangue, avec une sauce cacahuète-soja-citron vert.', 'vietnamienne', 'moyen', 30, 3, 2, 3.4, array['sans_lactose', 'leger']::text[], array['Coupe la carotte, le chou et la mangue en fines lanières. Décortique les crevettes et coupe-les en deux dans l''épaisseur.', 'Plonge les vermicelles 3 minutes dans l''eau bouillante, puis rince-les à l''eau froide.', 'Trempe une galette 10 secondes dans l''eau et pose-la sur un torchon humide.', 'Sur la moitié la plus proche de toi, pose la salade, les crudités, la mangue et les vermicelles. Sur l''autre moitié, pose la menthe et trois demi-crevettes.', 'Roule une fois en serrant bien, rabats les côtés et termine de rouler. Recommence pour les autres.', 'Mélange les ingrédients de la sauce et sers-la avec les rouleaux.']::text[], '@les_recettes_de_margaux', 'https://www.tiktok.com/@les_recettes_de_margaux/video/7475774277694885122', null, null, null, 'plat', null, null, null, null, true)
+values ('rouleaux-printemps-crevettes-mangue', 'Rouleaux de printemps crevettes-mangue', 'Des rouleaux frais aux crudités, crevettes et mangue, avec une sauce cacahuète-soja-citron vert.', 'vietnamienne', 'moyen', 30, 3, 2, 3.4, array['sans_lactose', 'leger']::text[], array['Coupe la carotte, le chou et la mangue en fines lanières. Décortique les crevettes et coupe-les en deux dans l''épaisseur.', 'Plonge les vermicelles 3 minutes dans l''eau bouillante, puis rince-les à l''eau froide.', 'Trempe une galette 10 secondes dans l''eau et pose-la sur un torchon humide.', 'Sur la moitié la plus proche de toi, pose la salade, les crudités, la mangue et les vermicelles. Sur l''autre moitié, pose la menthe et trois demi-crevettes.', 'Roule une fois en serrant bien, rabats les côtés et termine de rouler. Recommence pour les autres.', 'Mélange les ingrédients de la sauce et sers-la avec les rouleaux.']::text[], '@les_recettes_de_margaux', 'https://www.tiktok.com/@les_recettes_de_margaux/video/7475774277694885122', null, null, null, 'plat', 330, 20, 45, 8, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'rouleaux-printemps-crevettes-mangue');
@@ -1776,7 +1843,7 @@ from public.recettes r, public.ingredients i where r.slug = 'rouleaux-printemps-
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('mafe-allege', 'Mafé allégé', 'Le mafé sénégalais au poulet, aux patates douces et à l''arachide, en version plus légère et riche en protéines.', 'senegalaise', 'moyen', 15, 40, 4, 2.6, array['halal', 'sans_lactose', 'leger']::text[], array['Fais dorer les hauts de cuisse 3 à 4 minutes de chaque côté dans une sauteuse très chaude, puis réserve-les.', 'Mélange le beurre de cacahuète en poudre avec un peu d''eau pour faire une pâte.', 'Fais revenir l''oignon, l''ail et le gingembre hachés, puis verse la pulpe de tomate en grattant le fond.', 'Ajoute le concentré de tomate, la pâte d''arachide, le bouillon émietté et un peu de piment si tu aimes.', 'Ajoute la patate douce en cubes et les épinards, et laisse mijoter jusqu''à ce qu''elle soit à moitié cuite.', 'Remets le poulet, couvre et laisse mijoter jusqu''à ce que tout soit fondant. Sers avec un peu de riz.']::text[], '@swiss_fit.cook', 'https://www.tiktok.com/@swiss_fit.cook/video/7423049150750674208', null, null, null, 'plat', null, null, null, null, true)
+values ('mafe-allege', 'Mafé allégé', 'Le mafé sénégalais au poulet, aux patates douces et à l''arachide, en version plus légère et riche en protéines.', 'senegalaise', 'moyen', 15, 40, 4, 2.6, array['halal', 'sans_lactose', 'leger']::text[], array['Fais dorer les hauts de cuisse 3 à 4 minutes de chaque côté dans une sauteuse très chaude, puis réserve-les.', 'Mélange le beurre de cacahuète en poudre avec un peu d''eau pour faire une pâte.', 'Fais revenir l''oignon, l''ail et le gingembre hachés, puis verse la pulpe de tomate en grattant le fond.', 'Ajoute le concentré de tomate, la pâte d''arachide, le bouillon émietté et un peu de piment si tu aimes.', 'Ajoute la patate douce en cubes et les épinards, et laisse mijoter jusqu''à ce qu''elle soit à moitié cuite.', 'Remets le poulet, couvre et laisse mijoter jusqu''à ce que tout soit fondant. Sers avec un peu de riz.']::text[], '@swiss_fit.cook', 'https://www.tiktok.com/@swiss_fit.cook/video/7423049150750674208', null, null, null, 'plat', 565, 46, 42, 23, false)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'mafe-allege');
@@ -1830,7 +1897,7 @@ from public.recettes r, public.ingredients i where r.slug = 'mafe-allege' and i.
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('salade-pates-grecque-proteinee', 'Salade de pâtes à la grecque protéinée', 'Une salade grecque plus nourrissante avec des pâtes de lentilles corail et des pois chiches, idéale pour la semaine.', 'grecque', 'facile', 15, 10, 2, 2.6, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'leger']::text[], array['Fais cuire les pâtes selon le paquet et laisse-les refroidir.', 'Coupe le concombre, les tomates et l''oignon, dénoyaute les olives, et mets tout dans un saladier.', 'Ajoute la feta en dés, les pois chiches et les pâtes.', 'Mélange la moutarde, le miel, l''huile, le vinaigre, le jus du demi-citron, l''origan, du sel et du poivre.', 'Verse sur la salade et mélange.']::text[], '@saskinax', 'https://www.tiktok.com/@saskinax/video/7234555834569592090', null, null, null, 'plat', null, null, null, null, true)
+values ('salade-pates-grecque-proteinee', 'Salade de pâtes à la grecque protéinée', 'Une salade grecque plus nourrissante avec des pâtes de lentilles corail et des pois chiches, idéale pour la semaine.', 'grecque', 'facile', 15, 10, 2, 2.6, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'leger']::text[], array['Fais cuire les pâtes selon le paquet et laisse-les refroidir.', 'Coupe le concombre, les tomates et l''oignon, dénoyaute les olives, et mets tout dans un saladier.', 'Ajoute la feta en dés, les pois chiches et les pâtes.', 'Mélange la moutarde, le miel, l''huile, le vinaigre, le jus du demi-citron, l''origan, du sel et du poivre.', 'Verse sur la salade et mélange.']::text[], '@saskinax', 'https://www.tiktok.com/@saskinax/video/7234555834569592090', null, null, null, 'plat', 590, 30, 62, 24, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'salade-pates-grecque-proteinee');
@@ -1888,7 +1955,7 @@ from public.recettes r, public.ingredients i where r.slug = 'salade-pates-grecqu
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('chili-con-carne-leger', 'Chili con carne léger', 'Un chili à la viande maigre, aux haricots rouges et au poivron, environ 230 kcal la portion.', 'texmex', 'facile', 10, 25, 4, 1.8, array['halal', 'sans_gluten', 'sans_lactose', 'leger']::text[], array['Coupe l''oignon, le poivron et le piment en dés. Mets des gants pour le piment.', 'Fais revenir les légumes 5 minutes dans une cuillère d''huile à feu moyen.', 'Assaisonne avec sel, poivre, ail, paprika et cayenne.', 'Pousse les légumes sur le côté, ajoute le reste d''huile et fais dorer la viande, puis mélange le tout.', 'Ajoute le concentré de tomate et la passata et laisse mijoter 15 minutes.', 'Ajoute les haricots quelques minutes avant la fin. Sers avec du riz ou des nachos.']::text[], '@adamdonnellyfitness', 'https://www.tiktok.com/@adamdonnellyfitness/video/7426782788386409761', null, null, null, 'plat', null, null, null, null, true)
+values ('chili-con-carne-leger', 'Chili con carne léger', 'Un chili à la viande maigre, aux haricots rouges et au poivron, environ 230 kcal la portion.', 'texmex', 'facile', 10, 25, 4, 1.8, array['halal', 'sans_gluten', 'sans_lactose', 'leger']::text[], array['Coupe l''oignon, le poivron et le piment en dés. Mets des gants pour le piment.', 'Fais revenir les légumes 5 minutes dans une cuillère d''huile à feu moyen.', 'Assaisonne avec sel, poivre, ail, paprika et cayenne.', 'Pousse les légumes sur le côté, ajoute le reste d''huile et fais dorer la viande, puis mélange le tout.', 'Ajoute le concentré de tomate et la passata et laisse mijoter 15 minutes.', 'Ajoute les haricots quelques minutes avant la fin. Sers avec du riz ou des nachos.']::text[], '@adamdonnellyfitness', 'https://www.tiktok.com/@adamdonnellyfitness/video/7426782788386409761', null, null, null, 'plat', 230, 30, 12, 7, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chili-con-carne-leger');
@@ -1938,7 +2005,7 @@ from public.recettes r, public.ingredients i where r.slug = 'chili-con-carne-leg
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('bo-bun-maison', 'Bo bun maison', 'Le bol vietnamien : vermicelles, crudités, herbes fraîches, bœuf sauté à la citronnelle et échalotes frites.', 'vietnamienne', 'moyen', 30, 10, 4, 3.3, array['halal', 'sans_lactose', 'leger']::text[], array['Coupe le bœuf en fines lamelles et fais-le mariner avec la citronnelle, l''ail et l''oignon hachés, le sel, le poivre, le curcuma, les sauces poisson et huître et 2 cuillères d''huile.', 'Fais cuire les vermicelles selon le paquet, rince-les et égoutte-les.', 'Coupe la carotte, la salade et le concombre, et cisèle les herbes.', 'Fais frire les échalotes émincées dans le reste d''huile jusqu''à ce qu''elles soient dorées, puis égoutte-les.', 'Fais sauter le bœuf 2 minutes dans l''huile des échalotes.', 'Dans chaque bol, mets les vermicelles, les crudités, les herbes, le bœuf, les échalotes et les cacahuètes. Chacun arrose de sauce nem.']::text[], '@cooking.with.morgane', 'https://www.tiktok.com/@cooking.with.morgane/video/7395597625979931937', null, null, null, 'plat', null, null, null, null, true)
+values ('bo-bun-maison', 'Bo bun maison', 'Le bol vietnamien : vermicelles, crudités, herbes fraîches, bœuf sauté à la citronnelle et échalotes frites.', 'vietnamienne', 'moyen', 30, 10, 4, 3.3, array['halal', 'sans_lactose', 'leger']::text[], array['Coupe le bœuf en fines lamelles et fais-le mariner avec la citronnelle, l''ail et l''oignon hachés, le sel, le poivre, le curcuma, les sauces poisson et huître et 2 cuillères d''huile.', 'Fais cuire les vermicelles selon le paquet, rince-les et égoutte-les.', 'Coupe la carotte, la salade et le concombre, et cisèle les herbes.', 'Fais frire les échalotes émincées dans le reste d''huile jusqu''à ce qu''elles soient dorées, puis égoutte-les.', 'Fais sauter le bœuf 2 minutes dans l''huile des échalotes.', 'Dans chaque bol, mets les vermicelles, les crudités, les herbes, le bœuf, les échalotes et les cacahuètes. Chacun arrose de sauce nem.']::text[], '@cooking.with.morgane', 'https://www.tiktok.com/@cooking.with.morgane/video/7395597625979931937', null, null, null, 'plat', 650, 34, 85, 18, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'bo-bun-maison');
@@ -2020,7 +2087,7 @@ from public.recettes r, public.ingredients i where r.slug = 'bo-bun-maison' and 
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('burrito-facon-chipotle', 'Burrito façon Chipotle', 'Le burrito généreux à la maison : viande effilochée, riz, haricots, guacamole, pico de gallo et fromage.', 'mexicaine', 'moyen', 30, 45, 4, 3.3, array['halal', 'prise_de_masse']::text[], array['Fais revenir la viande dans l''huile avec l''oignon et l''ail, puis ajoute les épices, le sucre, le laurier, le ketchup, le coulis et de l''eau à hauteur.', 'Couvre et laisse cuire à feu doux 40 minutes pour le poulet, 1 h 30 à 2 h pour le bœuf, puis effiloche la viande.', 'Pendant ce temps, fais cuire le riz.', 'Pour le pico de gallo, mélange les tomates, une échalote et le jalapeño en petits dés, avec un filet d''huile, du sel et du jus de citron.', 'Pour le guacamole, écrase les avocats avec le reste du citron vert, l''autre échalote hachée, la coriandre, du sel et du poivre.', 'Garnis chaque tortilla de riz, viande, haricots, salade, fromage, crème et des deux sauces, puis roule-la bien serrée.']::text[], '@hungrymarine', 'https://www.tiktok.com/@hungrymarine/video/7298797420249484576', null, null, null, 'plat', null, null, null, null, true)
+values ('burrito-facon-chipotle', 'Burrito façon Chipotle', 'Le burrito généreux à la maison : viande effilochée, riz, haricots, guacamole, pico de gallo et fromage.', 'mexicaine', 'moyen', 30, 45, 4, 3.3, array['halal', 'prise_de_masse']::text[], array['Fais revenir la viande dans l''huile avec l''oignon et l''ail, puis ajoute les épices, le sucre, le laurier, le ketchup, le coulis et de l''eau à hauteur.', 'Couvre et laisse cuire à feu doux 40 minutes pour le poulet, 1 h 30 à 2 h pour le bœuf, puis effiloche la viande.', 'Pendant ce temps, fais cuire le riz.', 'Pour le pico de gallo, mélange les tomates, une échalote et le jalapeño en petits dés, avec un filet d''huile, du sel et du jus de citron.', 'Pour le guacamole, écrase les avocats avec le reste du citron vert, l''autre échalote hachée, la coriandre, du sel et du poivre.', 'Garnis chaque tortilla de riz, viande, haricots, salade, fromage, crème et des deux sauces, puis roule-la bien serrée.']::text[], '@hungrymarine', 'https://www.tiktok.com/@hungrymarine/video/7298797420249484576', null, null, null, 'plat', 850, 45, 95, 30, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'burrito-facon-chipotle');
@@ -2110,7 +2177,7 @@ from public.recettes r, public.ingredients i where r.slug = 'burrito-facon-chipo
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('colombo-poulet', 'Colombo de poulet', 'Le plat antillais au poulet mariné aux épices colombo, avec aubergines et pommes de terre dans une sauce bien épaisse.', 'antillaise', 'moyen', 20, 50, 4, 2, array['halal', 'sans_gluten', 'sans_lactose', 'prise_de_masse']::text[], array['Fais mariner le poulet avec le jus d''un citron et demi, le massalé, la poudre de colombo, l''ail, les piments, une cuillère de sel et un filet d''huile, idéalement la veille ou au moins 2 heures.', 'Fais chauffer l''huile dans une cocotte et fais revenir le poulet. Tu peux ajouter un oignon.', 'Ajoute un peu d''eau et laisse cuire 20 minutes, en rajoutant de l''eau si ça sèche.', 'Ajoute les aubergines en morceaux quand le poulet est cuit, et laisse cuire 15 minutes.', 'Ajoute les pommes de terre en cubes et laisse cuire encore 15 minutes.', 'Arrose du jus du demi-citron restant et sers avec du riz.']::text[], '@cuisineavec_parvaflos', 'https://www.tiktok.com/@cuisineavec_parvaflos/video/7323670109527100704', null, null, null, 'plat', null, null, null, null, true)
+values ('colombo-poulet', 'Colombo de poulet', 'Le plat antillais au poulet mariné aux épices colombo, avec aubergines et pommes de terre dans une sauce bien épaisse.', 'antillaise', 'moyen', 20, 50, 4, 2, array['halal', 'sans_gluten', 'sans_lactose', 'prise_de_masse']::text[], array['Fais mariner le poulet avec le jus d''un citron et demi, le massalé, la poudre de colombo, l''ail, les piments, une cuillère de sel et un filet d''huile, idéalement la veille ou au moins 2 heures.', 'Fais chauffer l''huile dans une cocotte et fais revenir le poulet. Tu peux ajouter un oignon.', 'Ajoute un peu d''eau et laisse cuire 20 minutes, en rajoutant de l''eau si ça sèche.', 'Ajoute les aubergines en morceaux quand le poulet est cuit, et laisse cuire 15 minutes.', 'Ajoute les pommes de terre en cubes et laisse cuire encore 15 minutes.', 'Arrose du jus du demi-citron restant et sers avec du riz.']::text[], '@cuisineavec_parvaflos', 'https://www.tiktok.com/@cuisineavec_parvaflos/video/7323670109527100704', null, null, null, 'plat', 600, 45, 60, 18, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'colombo-poulet');
@@ -2156,7 +2223,7 @@ from public.recettes r, public.ingredients i where r.slug = 'colombo-poulet' and
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('gyros-poulet-four', 'Gyros de poulet au four', 'Du poulet mariné au yaourt et à l''origan, cuit serré dans un moule puis tranché finement, à glisser dans une pita.', 'grecque', 'facile', 20, 75, 6, 1.9, array['halal', 'prise_de_masse']::text[], array['La veille, mélange le yaourt, l''huile, le vinaigre, le jus de citron vert, l''origan, le sel, le paprika, du poivre et l''ail écrasé.', 'Coupe le poulet en fines tranches dans la longueur, mélange-le avec la sauce dans un sac et laisse une nuit au frigo.', 'Le lendemain, tasse le poulet dans un moule à cake recouvert de papier cuisson.', 'Fais cuire 1 h 15 à 180 °C.', 'Démoule, saupoudre de paprika et d''origan et tranche finement au couteau.', 'Réchauffe les pitas à la poêle et garnis-les de crudités, de poulet et de sauce blanche.']::text[], '@nosugarhealthy, inspirée de @hungry.happens', 'https://www.tiktok.com/@nosugarhealthy/video/7229387884472716571', null, null, null, 'plat', null, null, null, null, true)
+values ('gyros-poulet-four', 'Gyros de poulet au four', 'Du poulet mariné au yaourt et à l''origan, cuit serré dans un moule puis tranché finement, à glisser dans une pita.', 'grecque', 'facile', 20, 75, 6, 1.9, array['halal', 'prise_de_masse']::text[], array['La veille, mélange le yaourt, l''huile, le vinaigre, le jus de citron vert, l''origan, le sel, le paprika, du poivre et l''ail écrasé.', 'Coupe le poulet en fines tranches dans la longueur, mélange-le avec la sauce dans un sac et laisse une nuit au frigo.', 'Le lendemain, tasse le poulet dans un moule à cake recouvert de papier cuisson.', 'Fais cuire 1 h 15 à 180 °C.', 'Démoule, saupoudre de paprika et d''origan et tranche finement au couteau.', 'Réchauffe les pitas à la poêle et garnis-les de crudités, de poulet et de sauce blanche.']::text[], '@nosugarhealthy, inspirée de @hungry.happens', 'https://www.tiktok.com/@nosugarhealthy/video/7229387884472716571', null, null, null, 'plat', 330, 38, 22, 9, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'gyros-poulet-four');
@@ -2202,7 +2269,7 @@ from public.recettes r, public.ingredients i where r.slug = 'gyros-poulet-four' 
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('harira', 'Harira', 'La soupe marocaine du Ramadan, à l''agneau, aux lentilles, aux pois chiches et aux herbes fraîches.', 'marocaine', 'moyen', 25, 120, 6, 1.9, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Fais dorer l''agneau en cubes dans l''huile, puis ajoute l''oignon émincé jusqu''à ce qu''il soit translucide, et le céleri haché.', 'Ajoute le concentré de tomate et laisse revenir quelques minutes, puis la moitié des herbes hachées et les tomates mixées.', 'Ajoute les lentilles rincées, les épices, du sel, du poivre et les pois chiches, puis couvre de 2 litres d''eau chaude.', 'Laisse mijoter à feu doux 1 h 30 à 2 h, jusqu''à ce que la viande soit tendre.', 'Délaye la farine dans de l''eau froide et verse-la en remuant pour épaissir. Ajoute les vermicelles et laisse cuire 10 minutes.', 'Ajoute le reste des herbes et sers bien chaud avec du citron.']::text[], '@cookwithbash', 'https://www.tiktok.com/@cookwithbash/video/7481720602986876182', null, null, null, 'plat', null, null, null, null, true)
+values ('harira', 'Harira', 'La soupe marocaine du Ramadan, à l''agneau, aux lentilles, aux pois chiches et aux herbes fraîches.', 'marocaine', 'moyen', 25, 120, 6, 1.9, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Fais dorer l''agneau en cubes dans l''huile, puis ajoute l''oignon émincé jusqu''à ce qu''il soit translucide, et le céleri haché.', 'Ajoute le concentré de tomate et laisse revenir quelques minutes, puis la moitié des herbes hachées et les tomates mixées.', 'Ajoute les lentilles rincées, les épices, du sel, du poivre et les pois chiches, puis couvre de 2 litres d''eau chaude.', 'Laisse mijoter à feu doux 1 h 30 à 2 h, jusqu''à ce que la viande soit tendre.', 'Délaye la farine dans de l''eau froide et verse-la en remuant pour épaissir. Ajoute les vermicelles et laisse cuire 10 minutes.', 'Ajoute le reste des herbes et sers bien chaud avec du citron.']::text[], '@cookwithbash', 'https://www.tiktok.com/@cookwithbash/video/7481720602986876182', null, null, null, 'plat', 380, 28, 38, 12, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'harira');
@@ -2272,7 +2339,7 @@ from public.recettes r, public.ingredients i where r.slug = 'harira' and i.nom =
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('riz-saute-kimchi', 'Riz sauté au kimchi', 'Le kimchi bokkeumbap coréen : riz sauté au kimchi et à la poitrine de porc, avec un œuf au plat.', 'coreenne', 'facile', 10, 15, 2, 2.4, array['sans_lactose', 'prise_de_masse']::text[], array['Coupe le poireau en fines lamelles, le kimchi en petits morceaux et le porc en lardons.', 'Fais sauter le poireau dans l''huile avec l''ail et une cuillère de piment.', 'Quand ça sent bon, verse la sauce soja et laisse-la bouillir une seconde.', 'Ajoute le porc, le kimchi, le sucre, la sauce de poisson et le reste du piment, et fais sauter 10 minutes à feu moyen-vif.', 'Ajoute le riz et un peu de jus de kimchi, et mélange bien à feu doux.', 'Sers avec un œuf au plat et du sésame.']::text[], '@jayskfood', 'https://www.tiktok.com/@jayskfood/video/7402617182254845217', null, null, null, 'plat', null, null, null, null, true)
+values ('riz-saute-kimchi', 'Riz sauté au kimchi', 'Le kimchi bokkeumbap coréen : riz sauté au kimchi et à la poitrine de porc, avec un œuf au plat.', 'coreenne', 'facile', 10, 15, 2, 2.4, array['sans_lactose', 'prise_de_masse']::text[], array['Coupe le poireau en fines lamelles, le kimchi en petits morceaux et le porc en lardons.', 'Fais sauter le poireau dans l''huile avec l''ail et une cuillère de piment.', 'Quand ça sent bon, verse la sauce soja et laisse-la bouillir une seconde.', 'Ajoute le porc, le kimchi, le sucre, la sauce de poisson et le reste du piment, et fais sauter 10 minutes à feu moyen-vif.', 'Ajoute le riz et un peu de jus de kimchi, et mélange bien à feu doux.', 'Sers avec un œuf au plat et du sésame.']::text[], '@jayskfood', 'https://www.tiktok.com/@jayskfood/video/7402617182254845217', null, null, null, 'plat', 640, 22, 75, 27, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'riz-saute-kimchi');
@@ -2546,7 +2613,7 @@ from public.recettes r, public.ingredients i where r.slug = 'gratin-romanesco-ma
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
-values ('bowl-falafels-houmous', 'Bowl falafels et houmous', 'Un bol coloré avec des falafels maison cuits sans friture, un houmous crémeux et plein de crudités.', 'moyen_orientale', 'moyen', 30, 20, 4, 1.9, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_gluten', 'sans_lactose', 'leger']::text[], array['La veille, fais tremper les pois chiches secs 24 heures dans l''eau froide.', 'Mixe-les égouttés avec l''oignon, 2 gousses d''ail, la maïzena, le paprika, le curcuma, un peu de cumin, du sel, le persil et un fond d''eau tiède. Laisse reposer 30 minutes au frais.', 'Pour le houmous, mixe les pois chiches en conserve avec une gousse d''ail, le tahiné, le reste de cumin, du sel, le jus du citron et un peu d''eau.', 'Forme des boulettes et fais-les cuire 12 minutes à 200 °C au air fryer, retourne-les et compte 6 minutes de plus (ou 25 minutes au four).', 'Dresse les bols avec la roquette, les crudités, l''avocat, la mangue, les falafels et le houmous.']::text[], '@busra.fitness', 'https://www.tiktok.com/@busra.fitness/video/7469467008044698902', null, null, null, 'plat', null, null, null, null, true)
+values ('bowl-falafels-houmous', 'Bowl falafels et houmous', 'Un bol coloré avec des falafels maison cuits sans friture, un houmous crémeux et plein de crudités.', 'moyen_orientale', 'moyen', 30, 20, 4, 1.9, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_gluten', 'sans_lactose', 'leger']::text[], array['La veille, fais tremper les pois chiches secs 24 heures dans l''eau froide.', 'Mixe-les égouttés avec l''oignon, 2 gousses d''ail, la maïzena, le paprika, le curcuma, un peu de cumin, du sel, le persil et un fond d''eau tiède. Laisse reposer 30 minutes au frais.', 'Pour le houmous, mixe les pois chiches en conserve avec une gousse d''ail, le tahiné, le reste de cumin, du sel, le jus du citron et un peu d''eau.', 'Forme des boulettes et fais-les cuire 12 minutes à 200 °C au air fryer, retourne-les et compte 6 minutes de plus (ou 25 minutes au four).', 'Dresse les bols avec la roquette, les crudités, l''avocat, la mangue, les falafels et le houmous.']::text[], '@busra.fitness', 'https://www.tiktok.com/@busra.fitness/video/7469467008044698902', null, null, null, 'plat', 560, 20, 60, 26, true)
 on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
 
 delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'bowl-falafels-houmous');
@@ -2621,4 +2688,2030 @@ on conflict (recette_id, ingredient_id) do update set quantite = excluded.quanti
 insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
 select r.id, i.id, 0.5, 'pièce', 'facultatif', 17
 from public.recettes r, public.ingredients i where r.slug = 'bowl-falafels-houmous' and i.nom = 'Mangue'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('oyakodon', 'Oyakodon', 'Le bol japonais réconfortant : poulet et oignon mijotés dans un bouillon soja, avec une omelette baveuse sur du riz.', 'japonaise', 'facile', 10, 15, 2, 2.2, array['halal', 'sans_lactose']::text[], array['Lance la cuisson du riz.', 'Coupe le poulet en morceaux et l''oignon en grosses lamelles.', 'Dans une petite poêle, verse 30 cl d''eau, la sauce soja, 10 cl de bouillon et le dashi, puis ajoute le poulet et l''oignon.', 'Laisse mijoter une dizaine de minutes, jusqu''à ce que le poulet soit cuit.', 'Bats légèrement les œufs, verse-les sur le poulet et couvre une minute : ils doivent rester baveux.', 'Fais glisser le tout sur le riz et parsème de ciboulette.']::text[], '@happycook.fr', 'https://www.tiktok.com/@happycook.fr/video/7240399658269363483', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'oyakodon');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'désossée, ou un blanc', 0
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Cuisses de poulet'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', 'claire', 2
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', 'de volaille', 3
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Bouillon cube'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 5, 'cl', 'facultatif', 4
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Dashi'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Ciboulette'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'oyakodon' and i.nom = 'Riz rond'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('gratin-pates-courgettes-feta', 'Gratin de pâtes courgettes-feta express', 'Tout cru dans un seul plat, direction le four : les pâtes cuisent dans la crème et deviennent croustillantes sur le dessus.', 'francaise', 'facile', 10, 40, 2, 2, array['vegetarien', 'halal', 'casher']::text[], array['Préchauffe le four à 180 °C chaleur tournante et huile un grand plat.', 'Coupe les courgettes en dés, émince l''oignon, coupe les olives et les tomates séchées, cisèle la menthe.', 'Mets tout dans le plat avec les pâtes crues, le paprika, le sel, le poivre, la crème et le bouillon.', 'Mélange, lisse le dessus et émiette la feta.', 'Fais cuire 40 minutes, jusqu''à ce que le dessus soit bien doré. Sers avec une salade verte.']::text[], '@mesbrouillonsdecuisine', 'https://www.tiktok.com/@mesbrouillonsdecuisine/video/7239594270825467163', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'gratin-pates-courgettes-feta');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 180, 'g', 'au blé classique', 0
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Pâtes courtes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Courgette'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Oignon rouge'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 8, 'pièce', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Olives noires'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Tomates séchées'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'feuille', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Menthe fraîche'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Paprika fumé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 20, 'cl', 'ou crème de soja', 7
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Crème liquide'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 37.5, 'cl', 'ou de l''eau', 8
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Bouillon de légumes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 75, 'g', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'gratin-pates-courgettes-feta' and i.nom = 'Feta'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('croque-monsieur-maison', 'Croque-monsieur maison', 'Le croque gourmand au four : pain de campagne, jambon, béchamel au comté et mozzarella gratinée.', 'francaise', 'facile', 15, 10, 2, 2.3, '{}'::text[], array['Fais fondre le beurre, ajoute la farine puis le lait en fouettant, jusqu''à ce que la béchamel épaississe. Sale, ajoute la muscade et une poignée de comté.', 'Fais griller rapidement les tranches de pain.', 'Sur une tranche, étale de la béchamel, du comté, 2 tranches de jambon, encore du comté, puis referme.', 'Nappe le dessus de béchamel, de mozzarella et de comté.', 'Passe au four quelques minutes puis sous le gril jusqu''à ce que ce soit bien doré.']::text[], '@krakfood', 'https://www.tiktok.com/@krakfood/video/7338851849845476640', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'croque-monsieur-maison');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Beurre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'cl', 'entier', 2
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Muscade'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'tranche', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Pain de campagne'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'tranche', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Jambon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 80, 'g', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Comté râpé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'croque-monsieur-maison' and i.nom = 'Mozzarella râpée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('nasi-goreng-poulet', 'Nasi goreng au poulet', 'Le riz sauté indonésien au poulet et à la sauce soja sucrée, servi avec un œuf au plat.', 'indonesienne', 'facile', 10, 15, 2, 2, array['halal', 'sans_lactose']::text[], array['Dans un wok très chaud avec l''huile, fais revenir l''oignon 1 à 2 minutes, puis le poulet en petits morceaux.', 'Ajoute les deux sauces soja et fais cuire jusqu''à ce que le poulet soit presque cuit.', 'Ajoute les légumes surgelés et l''ail haché, et laisse une minute.', 'Pousse tout sur le côté, brouille un œuf dans le wok, puis mélange.', 'Ajoute le riz et remue bien.', 'Fais cuire un œuf au plat par personne et sers dessus, avec la tomate et le concombre.']::text[], '@jasminseats', 'https://www.tiktok.com/@jasminseats/video/7339820441046961426', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'nasi-goreng-poulet');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 300, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Blanc de poulet'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Sauce soja noire'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', 'kecap manis', 4
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Sauce soja sucrée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'gousse', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', 'mélange', 6
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Légumes surgelés'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'pièce', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'cuit la veille si possible', 8
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Riz basmati'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Tomates'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'nasi-goreng-poulet' and i.nom = 'Concombre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('aloo-gobi', 'Aloo gobi', 'Un curry indien sec et économique de pommes de terre et de chou-fleur aux épices.', 'indienne', 'facile', 10, 25, 3, 1.2, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_gluten', 'sans_lactose']::text[], array['Fais chauffer l''huile avec les graines de cumin une minute.', 'Ajoute l''oignon en dés, l''ail et le piment hachés, et fais revenir 2 minutes.', 'Ajoute le sel et toutes les épices, et remue une minute.', 'Ajoute les pommes de terre en cubes et un verre d''eau, et laisse cuire 5 minutes.', 'Ajoute le chou-fleur en bouquets et les tomates en dés, et laisse cuire jusqu''à ce que les pommes de terre soient tendres, en remuant peu. Rajoute un peu d''eau si ça sèche.', 'Parsème de coriandre, arrose de citron et sers avec du riz ou du pain.']::text[], '@dr.vegan', 'https://www.tiktok.com/@dr.vegan/video/7193423235126529286', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'aloo-gobi');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Graines de cumin'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'gousse', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Piment vert'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Curcuma'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Coriandre moulue'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Cumin'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Garam masala'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Pommes de terre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Chou-fleur'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 11
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Tomates'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 12
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Coriandre fraîche'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 13
+from public.recettes r, public.ingredients i where r.slug = 'aloo-gobi' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('risotto-champignons-fromage', 'Risotto champignons et fromage', 'Un risotto simple et pas cher aux champignons, à l''emmental et à la crème.', 'italienne', 'moyen', 10, 25, 4, 1.4, array['vegetarien', 'halal', 'casher', 'sans_gluten']::text[], array['Fais chauffer le bouillon dans une casserole.', 'Émince les champignons et l''ail, et fais-les revenir dans l''huile.', 'Ajoute le riz et remue jusqu''à ce qu''il devienne translucide.', 'Verse le bouillon louche par louche, en remuant et en attendant qu''il soit absorbé avant d''en remettre, environ 18 minutes. Ajoute le curcuma en cours de route.', 'Hors du feu, ajoute l''emmental et la crème, mélange et sers.']::text[], '@gastronogeekofficiel', 'https://www.tiktok.com/@gastronogeekofficiel/video/7389295848716291361', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'risotto-champignons-fromage');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 300, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Riz arborio'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', 'bruns', 1
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Champignons de Paris'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', 'grosse', 2
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'l', 'ou de l''eau', 3
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Bouillon de légumes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', 'ou du safran', 4
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Curcuma'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 80, 'g', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Emmental râpé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Crème fraîche épaisse'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'risotto-champignons-fromage' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('muffins-sales-carotte-courgette', 'Muffins salés carotte-courgette', 'Six petits muffins légers avec seulement quatre ingrédients, parfaits pour finir des légumes.', 'francaise', 'facile', 10, 40, 6, 0.4, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'leger']::text[], array['Préchauffe le four à 180 °C.', 'Râpe la carotte et la courgette.', 'Mélange-les avec le parmesan, les œufs, le persil, du sel et du poivre.', 'Répartis dans 6 moules à muffins.', 'Fais cuire 40 minutes, laisse tiédir et démoule.']::text[], '@vilmawellness', 'https://www.tiktok.com/@vilmawellness/video/7371116586805038369', null, null, null, 'encas', 35, 3, 1, 2, false)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'muffins-sales-carotte-courgette');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'muffins-sales-carotte-courgette' and i.nom = 'Carotte'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'muffins-sales-carotte-courgette' and i.nom = 'Courgette'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'muffins-sales-carotte-courgette' and i.nom = 'Parmesan'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'muffins-sales-carotte-courgette' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'muffins-sales-carotte-courgette' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('chou-fleur-roti-epices', 'Chou-fleur rôti aux épices', 'Du chou-fleur rôti au four avec sauce soja, curcuma et curry, qui donne envie d''en manger plus souvent.', 'indienne', 'facile', 10, 20, 2, 1, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Préchauffe le four à 200 °C.', 'Détaille le chou-fleur en petits bouquets.', 'Mélange-les avec l''huile, la sauce soja, les épices, du sel et du poivre.', 'Étale sur une plaque recouverte de papier cuisson, sans entasser.', 'Fais rôtir 20 minutes et sers avec du riz basmati.']::text[], '@juliethoumire', 'https://www.tiktok.com/@juliethoumire/video/7185258813522464005', null, null, null, 'plat', 240, 6, 34, 9, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chou-fleur-roti-epices');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Chou-fleur'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Curcuma'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Curry en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Piment en flocons'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Gingembre en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 120, 'g', 'pour servir, facultatif', 7
+from public.recettes r, public.ingredients i where r.slug = 'chou-fleur-roti-epices' and i.nom = 'Riz basmati'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('chorba-mfawra', 'Chorba mfawra', 'Une chorba tunisienne légère cuite à la vapeur, avec légumes, petites pâtes, harissa et menthe.', 'tunisienne', 'facile', 15, 30, 4, 0.9, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Hache l''oignon et le persil, coupe les carottes en petits dés et les épinards en lanières.', 'Dans un saladier, mélange les légumes, les petits pois et les pâtes crues avec le concentré, la harissa, les épices, du sel et l''huile.', 'Mets le tout dans le panier d''un couscoussier ou d''un cuit-vapeur et fais cuire à la vapeur 30 minutes, en remuant à mi-cuisson.', 'Sers chaud, avec un filet d''huile et un peu de citron si tu aimes.']::text[], '@nada_s_diary', 'https://www.tiktok.com/@nada_s_diary/video/7441598175271537953', null, null, null, 'plat', 230, 7, 38, 6, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chorba-mfawra');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Carotte'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', 'ou blettes, facultatif', 3
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Épinards'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Petits pois surgelés'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 120, 'g', 'plombs ou langues d''oiseau', 5
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Petites pâtes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Concentré de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Harissa'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Curcuma'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Menthe séchée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Paprika fumé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 11
+from public.recettes r, public.ingredients i where r.slug = 'chorba-mfawra' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('risotto-express-champignons-epinards', 'Risotto express champignons-épinards', 'Un faux risotto rapide au riz basmati, aux champignons et aux épinards, rendu crémeux avec un peu de fromage frais.', 'italienne', 'facile', 10, 20, 2, 1.5, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'leger']::text[], array['Prépare le bouillon avec le cube et un litre d''eau chaude.', 'Fais revenir l''oignon et l''ail hachés dans l''huile, puis les champignons émincés.', 'Quand ils ont réduit, ajoute les épinards petit à petit en remuant.', 'Ajoute le riz, sale, poivre, puis verse le bouillon louche par louche en couvrant entre chaque ajout, jusqu''à ce que le riz soit fondant.', 'Ajoute le fromage frais pour la crème et sers.']::text[], '@vivredeaufraiche', 'https://www.tiktok.com/@vivredeaufraiche/video/7271932102445141280', null, null, null, 'plat', 380, 11, 66, 7, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'risotto-express-champignons-epinards');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 140, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Riz basmati'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 250, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Champignons de Paris'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Épinards'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'gousse', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'de légumes ou de volaille', 5
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Bouillon cube'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à café', 'type Saint Môret', 6
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Fromage frais'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'risotto-express-champignons-epinards' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('bolognaise-proteinee-legere', 'Bolognaise protéinée légère', 'Une bolognaise au bœuf maigre et au yaourt grec, sur des spaghetti protéinées : 455 kcal la portion.', 'italienne', 'facile', 10, 30, 4, 2.4, array['halal', 'leger']::text[], array['Fais dorer l''oignon finement haché dans une poêle chaude.', 'Ajoute la viande, assaisonne et fais-la dorer, puis réserve-la.', 'Dans la même poêle, mets l''ail, le concentré, les tomates, le bouillon et les herbes, et laisse mijoter 10 minutes.', 'Remets la viande et laisse épaissir pendant que les pâtes cuisent.', 'Hors du feu, ajoute le yaourt grec pour rendre la sauce crémeuse.', 'Mélange avec les pâtes et sers avec le parmesan et le persil.']::text[], '@hunt4shredz', 'https://www.tiktok.com/@hunt4shredz/video/7623469835804003597', null, null, null, 'plat', 455, 39, 45, 12, false)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'bolognaise-proteinee-legere');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 225, 'g', 'ou classiques', 0
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Spaghetti protéinées'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 450, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Bœuf haché 5 %'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'gousse', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Concentré de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 400, 'g', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Tomates concassées'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 12, 'cl', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Bouillon de bœuf'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Herbes italiennes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 225, 'g', '0 %', 8
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Yaourt grec'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', 'facultatif', 9
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Parmesan'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', 'facultatif', 10
+from public.recettes r, public.ingredients i where r.slug = 'bolognaise-proteinee-legere' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('overnight-oats-proteines', 'Overnight oats protéinés', 'Des flocons d''avoine qui gonflent toute la nuit avec chia, yaourt grec et lait, garnis de fruits rouges et d''ananas.', 'americaine', 'facile', 5, 0, 1, 1.6, array['vegetarien', 'halal', 'casher', 'leger']::text[], array['Dans un bocal, mélange les flocons d''avoine, les graines de chia, la whey, le yaourt et le lait.', 'Ferme et laisse une nuit au frigo.', 'Le matin, garnis de framboises, de myrtilles (tu peux les faire compoter un peu) et d''ananas.']::text[], '@momnutritionist', 'https://www.tiktok.com/@momnutritionist/video/7373000162060340522', null, null, null, 'petit_dejeuner', 420, 33, 50, 10, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'overnight-oats-proteines');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 45, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Graines de chia'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', 'facultatif', 2
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Whey'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 60, 'g', 'ou 160 g sans whey', 3
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Yaourt grec'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 18, 'cl', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Framboises'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Myrtilles'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-proteines' and i.nom = 'Ananas'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('overnight-oats-prise-de-masse', 'Overnight oats prise de masse', 'Un petit-déjeuner gourmand à préparer la veille : avoine, skyr à la whey vanille, chocolat noir et pâte à tartiner, 620 kcal.', 'francaise', 'facile', 5, 1, 1, 2.3, array['vegetarien', 'halal', 'casher', 'prise_de_masse']::text[], array['Mets les flocons d''avoine dans un petit plat et verse le lait pour les imbiber.', 'Mélange le skyr avec la whey et étale-le sur l''avoine.', 'Fais fondre le chocolat 30 secondes au micro-ondes avec une goutte de lait et verse-le dessus.', 'Ajoute la pâte à tartiner et laisse une nuit au frigo.']::text[], '@matthieu_fitjf', 'https://www.tiktok.com/@matthieu_fitjf/video/7469442274888289559', null, null, null, 'petit_dejeuner', 620, 47, 54, 23, false)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'overnight-oats-prise-de-masse');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-prise-de-masse' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'cl', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-prise-de-masse' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 160, 'g', 'ou fromage blanc', 2
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-prise-de-masse' and i.nom = 'Skyr'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', 'vanille', 3
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-prise-de-masse' and i.nom = 'Whey'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 20, 'g', '85 %', 4
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-prise-de-masse' and i.nom = 'Chocolat noir'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 15, 'g', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'overnight-oats-prise-de-masse' and i.nom = 'Pâte à tartiner'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('pates-proteinees-cremeuses', 'Pâtes protéinées crémeuses', 'Un meal prep de prise de masse : pâtes, bœuf haché maigre, sauce tomate et skyr pour une sauce crémeuse, 800 kcal.', 'italienne', 'facile', 5, 15, 1, 2.5, array['halal', 'prise_de_masse']::text[], array['Fais cuire les pâtes.', 'Dans une poêle avec l''huile, fais cuire la viande en l''émiettant, avec du sel et du poivre.', 'Ajoute le coulis, la crème et le parmesan.', 'Ajoute les pâtes et mélange.', 'Coupe le feu, puis ajoute le skyr et remue jusqu''à obtenir une sauce crémeuse.']::text[], '@matthieu_fitjf', 'https://www.tiktok.com/@matthieu_fitjf/video/7427433485691800864', null, null, null, 'plat', 800, 60, 92, 21, false)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'pates-proteinees-cremeuses');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'pates-proteinees-cremeuses' and i.nom = 'Pâtes courtes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 130, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'pates-proteinees-cremeuses' and i.nom = 'Bœuf haché 5 %'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'pates-proteinees-cremeuses' and i.nom = 'Coulis de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'cl', 'légère', 3
+from public.recettes r, public.ingredients i where r.slug = 'pates-proteinees-cremeuses' and i.nom = 'Crème liquide'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'pates-proteinees-cremeuses' and i.nom = 'Skyr'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'pates-proteinees-cremeuses' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 20, 'g', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'pates-proteinees-cremeuses' and i.nom = 'Parmesan'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('chicken-adobo', 'Chicken adobo', 'Le plat philippin : cuisses de poulet mijotées dans la sauce soja, le vinaigre, l''ail et le laurier.', 'philippine', 'facile', 10, 30, 2, 2.3, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Retire le gras du poulet et fais-le saisir sur toutes les faces.', 'Ajoute l''oignon haché, l''ail et le poivre, et laisse fondre.', 'Verse la sauce soja, le vinaigre, le sucre, le laurier et juste assez d''eau pour couvrir.', 'Couvre et laisse mijoter 15 minutes, puis découvre et laisse réduire environ 10 minutes.', 'Goûte, ajuste et sers avec du riz et de l''oignon nouveau.']::text[], '@feedmi', 'https://www.tiktok.com/@feedmi/video/7250651053752962350', null, null, null, 'plat', 640, 50, 70, 16, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chicken-adobo');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 450, 'g', 'désossés, sans peau', 0
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Hauts de cuisse de poulet'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.25, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 8, 'gousse', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', 'concassé', 3
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Poivre noir'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 12, 'cl', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 12, 'cl', 'ou de canne', 5
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Vinaigre de cidre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Sucre roux'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'feuille', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Laurier'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Riz basmati'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'facultatif', 9
+from public.recettes r, public.ingredients i where r.slug = 'chicken-adobo' and i.nom = 'Oignon nouveau'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('arepas-reina-pepiada', 'Arepas reina pepiada', 'Des galettes vénézuéliennes de maïs garnies de poulet effiloché, d''avocat et de citron vert.', 'venezuelienne', 'moyen', 25, 15, 4, 2.4, array['halal', 'sans_gluten', 'sans_lactose', 'prise_de_masse']::text[], array['Pour la garniture, mélange le poulet effiloché, les avocats écrasés, la mayonnaise, le jus des citrons, la coriandre, du sel et du poivre. Réserve au frais.', 'Mélange la farine de maïs avec du sel, puis ajoute petit à petit 30 cl d''eau tiède en pétrissant.', 'Laisse reposer 10 minutes. La pâte doit être humide mais ferme, sans craquer quand tu l''aplatis.', 'Forme 4 galettes épaisses et fais-les cuire à la poêle 5 à 7 minutes de chaque côté.', 'Ouvre-les en deux et garnis-les généreusement.']::text[], '@xavskitchen', 'https://www.tiktok.com/@xavskitchen/video/7647097303844637974', null, null, null, 'petit_dejeuner', 560, 28, 40, 32, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'arepas-reina-pepiada');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'type PAN', 0
+from public.recettes r, public.ingredients i where r.slug = 'arepas-reina-pepiada' and i.nom = 'Farine de maïs précuite'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'gros, cuit', 1
+from public.recettes r, public.ingredients i where r.slug = 'arepas-reina-pepiada' and i.nom = 'Blanc de poulet'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'arepas-reina-pepiada' and i.nom = 'Avocat'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 6, 'c. à soupe', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'arepas-reina-pepiada' and i.nom = 'Mayonnaise'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'arepas-reina-pepiada' and i.nom = 'Citron vert'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'arepas-reina-pepiada' and i.nom = 'Coriandre fraîche'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('chorba-beida', 'Chorba beida', 'La soupe blanche algérienne du Ramadan, à l''agneau, au poulet et aux boulettes, liée au jaune d''œuf et au citron.', 'algerienne', 'moyen', 20, 50, 6, 2.6, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Forme de petites boulettes avec la viande hachée assaisonnée.', 'Fais dorer l''agneau, les boulettes et le poulet en morceaux dans l''huile, avec sel et poivre.', 'Ajoute l''oignon et l''ail mixés, puis le persil haché et le ras el hanout.', 'Verse un demi-verre d''eau bouillante, ajoute le céleri, couvre quelques minutes, puis couvre d''eau et laisse mijoter 30 minutes.', 'Ajoute les vermicelles (pas trop, ils gonflent) et le piment, et laisse cuire 10 à 15 minutes.', 'Hors du feu, mélange le jaune d''œuf avec le jus de citron et un peu de bouillon, verse dans la soupe et ajoute la coriandre.']::text[], '@dar.amrani', 'https://www.tiktok.com/@dar.amrani/video/7487250456100490518', null, null, null, 'plat', 430, 38, 14, 24, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chorba-beida');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 300, 'g', 'en morceaux', 0
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Agneau'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Viande hachée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Blanc de poulet'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à café', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Ras el hanout'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 60, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Vermicelles'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Coriandre fraîche'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'facultatif', 7
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Piment vert'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'branche', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Céleri'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'gousse', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'le jaune', 11
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 12
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 13
+from public.recettes r, public.ingredients i where r.slug = 'chorba-beida' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('poulet-yassa', 'Poulet yassa', 'Le plat sénégalais : poulet mariné au citron et à la moutarde, mijoté avec une montagne d''oignons fondants et des olives.', 'senegalaise', 'moyen', 20, 60, 4, 2.2, array['halal', 'sans_gluten', 'sans_lactose', 'prise_de_masse']::text[], array['Mixe le persil, l''ail, le gingembre, le basilic et l''oignon nouveau pour faire une marinade verte.', 'Assaisonne le poulet avec de l''huile, du sel, du poivre, du jus de citron et 2 cuillères de marinade verte. Laisse au frais au moins 4 heures.', 'Émince les oignons et mélange-les avec la moutarde, le reste de marinade et 4 cuillères de jus de citron.', 'Fais dorer le poulet dans l''huile chaude, puis réserve-le.', 'Fais fondre les oignons dans la même cocotte, remets le poulet et les olives, et laisse mijoter à couvert environ 40 minutes en arrosant le poulet.', 'Sers avec du riz blanc.']::text[], '@cookby.rubi', 'https://www.tiktok.com/@cookby.rubi/video/7275415892282985761', null, null, null, 'plat', 720, 48, 72, 26, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'poulet-yassa');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'kg', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Pilons de poulet'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'pièce', 'gros', 1
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'gousse', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'morceau', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Gingembre frais'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Basilic'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Oignon nouveau'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Moutarde'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'pièce', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', 'dénoyautées', 10
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Olives vertes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 300, 'g', 'pour servir', 11
+from public.recettes r, public.ingredients i where r.slug = 'poulet-yassa' and i.nom = 'Riz basmati'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('palak-paneer-express', 'Palak paneer express', 'Une version rapide du plat indien aux épinards, avec de la Vache qui rit à la place du paneer.', 'indienne', 'facile', 5, 15, 2, 1.4, array['vegetarien', 'halal', 'casher', 'sans_gluten']::text[], array['Émince l''oignon et fais-le revenir avec l''ail dans l''huile et le beurre.', 'Ajoute les épices et laisse-les griller quelques minutes.', 'Ajoute le coulis de tomate et les épinards, et laisse-les fondre.', 'Ajoute les portions de fromage en morceaux et remue jusqu''à ce que ce soit crémeux. Sers avec du riz.']::text[], '@lapetitechefmumu', 'https://www.tiktok.com/@lapetitechefmumu/video/7335902703933000992', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'palak-paneer-express');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'g', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Beurre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Cumin'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Gingembre en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Paprika'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Coulis de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Épinards'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 5, 'portion', 'type Vache qui rit', 9
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Fromage fondu en portions'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'pour servir', 10
+from public.recettes r, public.ingredients i where r.slug = 'palak-paneer-express' and i.nom = 'Riz basmati'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('loubia-vege', 'Loubia végé', 'Le ragoût de haricots blancs du Maghreb, à la tomate, au paprika et au cumin, riche en protéines et très économique.', 'maghrebine', 'facile', 15, 40, 4, 0.9, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_gluten', 'sans_lactose']::text[], array['Fais tremper les haricots toute la nuit, puis égoutte-les.', 'Fais revenir l''oignon haché et l''ail dans un bon filet d''huile.', 'Ajoute la pulpe de tomate, le concentré, le paprika, le curcuma, du sel et du poivre.', 'Ajoute les haricots et couvre d''eau.', 'Fais cuire 30 minutes à l''autocuiseur, ou environ 1 h 30 à la cocotte, jusqu''à ce qu''ils soient fondants.', 'Ajoute le cumin à la fin et parsème d''herbes.']::text[], '@lesgourmandisesdeloubna', 'https://www.tiktok.com/@lesgourmandisesdeloubna/video/7574120343019769110', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'loubia-vege');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 400, 'g', 'trempés la veille', 0
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Haricots blancs secs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 250, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Pulpe de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'gousse', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', 'facultatif', 4
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Concentré de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Paprika'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Curcuma'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Cumin'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Coriandre fraîche'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'loubia-vege' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('lablabi', 'Lablabi', 'La soupe tunisienne de pois chiches au cumin, à l''harissa et à l''ail, qu''on verse sur du pain.', 'tunisienne', 'facile', 10, 15, 4, 0.8, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Fais cuire les pois chiches dans beaucoup d''eau (15 minutes s''ils sont en conserve, 1 h 30 s''ils sont secs).', 'Assaisonne le bouillon avec du sel, le cumin, l''harissa et l''ail râpé.', 'Mets des morceaux de pain dans chaque bol.', 'Verse les pois chiches et leur bouillon par-dessus, et finis avec un bon filet d''huile d''olive et un peu de citron.']::text[], '@doujamouna', 'https://www.tiktok.com/@doujamouna/video/7282702908452261152', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'lablabi');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 800, 'g', 'ou 300 g secs trempés', 0
+from public.recettes r, public.ingredients i where r.slug = 'lablabi' and i.nom = 'Pois chiches en conserve'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à café', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'lablabi' and i.nom = 'Cumin'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'lablabi' and i.nom = 'Harissa'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'tête', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'lablabi' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'lablabi' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'tranche', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'lablabi' and i.nom = 'Pain rassis'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'facultatif', 6
+from public.recettes r, public.ingredients i where r.slug = 'lablabi' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('tofu-beurre-cacahuete', 'Tofu au beurre de cacahuète', 'Des cubes de tofu croustillants au four, enrobés d''une sauce coco-cacahuète bien gourmande.', 'fusion', 'facile', 15, 35, 3, 2.2, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Préchauffe le four à 200 °C. Presse le tofu dans un torchon et coupe-le en cubes.', 'Secoue les cubes dans une boîte avec la maïzena pour bien les enrober.', 'Pose-les sur du papier cuisson, badigeonne-les d''huile et fais cuire 30 minutes.', 'Mélange le lait de coco, le beurre de cacahuète, la sauce soja, le jus de citron, le sirop, l''ail et le gingembre.', 'Fais chauffer la sauce à la poêle, ajoute le tofu, mélange pour l''enrober et sers avec du riz.']::text[], '@vegranola', 'https://www.tiktok.com/@vegranola/video/7431231520557370656', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'tofu-beurre-cacahuete');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 500, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Tofu ferme'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Maïzena'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'cl', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Lait de coco'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Beurre de cacahuète'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', 'ou sirop d''agave', 6
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Sirop d''érable'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Ail en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'tofu-beurre-cacahuete' and i.nom = 'Gingembre en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('pasta-e-fagioli', 'Pasta e fagioli', 'Le plat italien réconfortant de pâtes et haricots cuits ensemble avec légumes, sauge et romarin.', 'italienne', 'facile', 15, 25, 2, 1.3, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Fais chauffer l''huile avec l''ail entier, la sauge et le romarin 30 secondes.', 'Ajoute la carotte, l''oignon et le céleri en petits dés et fais revenir 5 à 8 minutes.', 'Ajoute le concentré, puis les trois quarts des haricots, la pomme de terre en dés et le bouillon à hauteur.', 'Couvre et laisse cuire 10 minutes, puis ajoute les pâtes et un peu d''eau si besoin.', 'Pendant ce temps, mixe le reste des haricots et ajoute-les pour lier. Laisse cuire le temps des pâtes et sers avec un filet d''huile.']::text[], '@recipesandplaces', 'https://www.tiktok.com/@recipesandplaces/video/7305455293738110240', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'pasta-e-fagioli');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'type ditalini', 0
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Petites pâtes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'petite', 1
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Pommes de terre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 400, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Haricots borlotti en conserve'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'cl', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Bouillon de légumes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Concentré de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Carotte'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'branche', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Céleri'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'gousse', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'feuille', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Sauge'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'branche', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Romarin'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 11
+from public.recettes r, public.ingredients i where r.slug = 'pasta-e-fagioli' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('brochettes-tofu-courgette-tsukune', 'Brochettes tofu-courgette façon tsukune', 'Des brochettes végétales inspirées des tsukune japonais, dorées puis laquées dans une sauce soja sucrée.', 'japonaise', 'moyen', 20, 15, 2, 1.6, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Émiette le tofu avec les doigts, puis râpe par-dessus la courgette, le gingembre et l''ail.', 'Ajoute la maïzena et mélange bien. Avec les mains mouillées, forme 6 boudins autour de piques.', 'Fais-les dorer à feu vif dans l''huile sur toutes les faces, puis réserve-les.', 'Dans la même poêle à feu moyen, mets le sucre et couvre de sauce soja. Attends 30 secondes que le sucre fonde.', 'Remets les brochettes, enrobe-les de sauce et sers sur du riz avec du poivre et du sésame.']::text[], '@healthy.lalou', 'https://www.tiktok.com/@healthy.lalou/video/7404034632301301024', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'brochettes-tofu-courgette-tsukune');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Tofu ferme'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Courgette'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'morceau', 'de 1 cm', 2
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Gingembre frais'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 60, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Maïzena'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Sucre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Riz rond'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'brochettes-tofu-courgette-tsukune' and i.nom = 'Graines de sésame'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('gnocchis-gratines-legumes', 'Gnocchis gratinés aux légumes', 'Un plat au four plein de légumes rôtis, de gnocchis, de sauce tomate et de pesto, gratiné à la mozzarella.', 'italienne', 'facile', 15, 45, 4, 2.3, array['vegetarien', 'halal', 'casher']::text[], array['Préchauffe le four à 200 °C. Coupe le potiron et la courgette en petits cubes d''un centimètre et hache l''oignon.', 'Mets-les dans un grand plat avec l''huile, du sel et du poivre, et fais rôtir 30 minutes en remuant de temps en temps.', 'Sors le plat et ajoute les gnocchis, la sauce tomate et du basilic déchiré.', 'Ajoute le pesto par petites touches et parsème de mozzarella.', 'Remets au four 15 minutes jusqu''à ce que ce soit gratiné.']::text[], '@lizthedietitian', 'https://www.tiktok.com/@lizthedietitian/video/7333330675203919106', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'gnocchis-gratines-legumes');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 500, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Potiron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'grosse', 1
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Courgette'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Oignon rouge'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 500, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Gnocchis'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 500, 'g', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Sauce tomate au basilic'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Mozzarella râpée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Pesto'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-gratines-legumes' and i.nom = 'Basilic'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('pancakes-banane-avoine', 'Pancakes banane-avoine', 'Des pancakes avec seulement trois ingrédients, sans farine ni sucre ajouté.', 'americaine', 'facile', 5, 10, 1, 0.8, array['vegetarien', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Écrase la banane dans un bol.', 'Ajoute les œufs et les flocons d''avoine, et mélange.', 'Fais cuire de petits pancakes à la poêle avec un peu d''huile, une à deux minutes de chaque côté.', 'Garnis de fruits, de chocolat ou de beurre de cacahuète.']::text[], '@clement_food', 'https://www.tiktok.com/@clement_food/video/7184845443631680774', null, null, null, 'petit_dejeuner', 420, 18, 55, 14, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'pancakes-banane-avoine');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-banane-avoine' and i.nom = 'Banane'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-banane-avoine' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-banane-avoine' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-banane-avoine' and i.nom = 'Huile de coco'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('avocado-toast-saumon-oeuf', 'Avocado toast saumon et œuf mollet', 'Des tartines d''avocat écrasé au citron et au paprika, avec saumon fumé, œuf mollet et parmesan.', 'fusion', 'facile', 10, 6, 2, 3, array['halal', 'casher', 'sans_lactose', 'leger']::text[], array['Fais cuire les œufs 6 minutes dans l''eau bouillante, puis passe-les sous l''eau froide et écale-les.', 'Écrase les avocats avec sel, poivre, paprika et jus de citron.', 'Fais griller le pain et étale l''avocat dessus.', 'Ajoute un filet d''huile, une tranche de saumon, l''œuf coupé en deux et quelques copeaux de parmesan.']::text[], '@lea.cooking', 'https://www.tiktok.com/@lea.cooking/video/7353184944904097057', null, null, null, 'petit_dejeuner', 470, 20, 30, 30, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'avocado-toast-saumon-oeuf');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', 'mûrs', 0
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Avocat'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Paprika'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'tranche', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Pain de campagne'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'tranche', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Saumon fumé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'g', 'en copeaux, facultatif', 7
+from public.recettes r, public.ingredients i where r.slug = 'avocado-toast-saumon-oeuf' and i.nom = 'Parmesan'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('chia-pudding-mangue-banane', 'Chia pudding mangue-banane', 'Un pudding de graines de chia au lait et au beurre de cacahuète, avec mangue, banane, coco et pistaches.', 'fusion', 'facile', 10, 0, 1, 1.8, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'leger']::text[], array['Mélange le lait, les graines de chia, le miel et le beurre de cacahuète.', 'Laisse prendre au frigo au moins 2 heures, ou toute la nuit.', 'Garnis de mangue et de banane en morceaux, de coco râpée et de pistaches concassées.']::text[], '@hervecuisine', 'https://www.tiktok.com/@hervecuisine/video/7076725170034986246', null, null, null, 'petit_dejeuner', 390, 11, 45, 19, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chia-pudding-mangue-banane');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 15, 'cl', 'ou lait végétal', 0
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Graines de chia'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', 'ou sirop d''agave', 2
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Miel'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', 'ou purée d''amande', 3
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Beurre de cacahuète'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Mangue'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Banane'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Noix de coco râpée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'g', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'chia-pudding-mangue-banane' and i.nom = 'Pistaches'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('msemen', 'Msemen', 'Les crêpes feuilletées marocaines à la semoule, pliées en carré et dorées à la poêle.', 'marocaine', 'avance', 40, 20, 7, 0.4, array['vegetarien', 'halal', 'casher']::text[], array['Mélange la farine, 250 g de semoule, le sucre et le sel, puis ajoute environ 35 cl d''eau petit à petit en pétrissant jusqu''à une pâte souple et pas collante.', 'Laisse reposer la pâte 15 minutes dans un sac, puis forme des boules d''environ 130 g sur un plateau huilé et laisse-les reposer 20 à 30 minutes sous film.', 'Mélange le reste de semoule avec la levure chimique.', 'Sur un plan huilé, étale chaque boule très finement, badigeonne de beurre fondu, saupoudre de semoule et plie en carré.', 'Aplatis légèrement et fais cuire à la poêle chaude quelques minutes de chaque côté jusqu''à ce que ce soit doré.']::text[], '@gourmandises_by_nora', 'https://www.tiktok.com/@gourmandises_by_nora/video/7380415976426179872', null, null, null, 'petit_dejeuner', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'msemen');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 250, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'msemen' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 300, 'g', 'dont un peu pour le pliage', 1
+from public.recettes r, public.ingredients i where r.slug = 'msemen' and i.nom = 'Semoule extra fine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 20, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'msemen' and i.nom = 'Sucre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'msemen' and i.nom = 'Levure chimique'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'cl', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'msemen' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 80, 'g', 'fondu', 5
+from public.recettes r, public.ingredients i where r.slug = 'msemen' and i.nom = 'Beurre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('baghrir', 'Baghrir', 'Les crêpes marocaines mille trous, légères et moelleuses, faites au blender et cuites d''un seul côté.', 'marocaine', 'facile', 10, 25, 6, 0.4, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Dans le blender, mets la semoule, la farine, le sucre, une pincée de sel, la levure chimique et la levure boulangère.', 'Ajoute 4 verres d''eau tiède (le même verre) et mixe 5 minutes à pleine vitesse.', 'Laisse reposer jusqu''à ce que la pâte fasse des bulles.', 'Verse une louche dans une poêle antiadhésive chaude et fais cuire d''un seul côté, sans retourner, jusqu''à ce que le dessus soit couvert de trous et sec.', 'Sers avec du beurre fondu et du miel.']::text[], '@habiba_cooks', 'https://www.tiktok.com/@habiba_cooks/video/7478324489063845142', null, null, null, 'petit_dejeuner', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'baghrir');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'verre', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'baghrir' and i.nom = 'Semoule extra fine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'verre', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'baghrir' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'baghrir' and i.nom = 'Sucre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'sachet', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'baghrir' and i.nom = 'Levure chimique'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 15, 'g', 'fraîche, ou 1 c. à soupe de sèche', 4
+from public.recettes r, public.ingredients i where r.slug = 'baghrir' and i.nom = 'Levure boulangère'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', 'pour servir', 5
+from public.recettes r, public.ingredients i where r.slug = 'baghrir' and i.nom = 'Miel'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', 'pour servir', 6
+from public.recettes r, public.ingredients i where r.slug = 'baghrir' and i.nom = 'Beurre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('oeufs-four-epinards-cottage', 'Œufs au four épinards et cottage cheese', 'Un petit-déjeuner à préparer pour la semaine : œufs, cottage cheese, épinards et poivron cuits au four.', 'fusion', 'facile', 10, 25, 4, 1.4, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'leger']::text[], array['Préchauffe le four à 180 °C et huile un plat.', 'Hache les épinards, les oignons nouveaux et le poivron.', 'Mélange-les dans le plat avec le cottage cheese, les œufs, du sel et du poivre.', 'Parsème de feta et fais cuire 20 à 25 minutes.', 'Coupe en 4 parts : ça se garde quelques jours au frigo.']::text[], '@doctorbowl', 'https://www.tiktok.com/@doctorbowl/video/7462842134178172192', null, null, null, 'petit_dejeuner', 190, 16, 5, 11, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'oeufs-four-epinards-cottage');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'oeufs-four-epinards-cottage' and i.nom = 'Épinards'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'oeufs-four-epinards-cottage' and i.nom = 'Oignon nouveau'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'oeufs-four-epinards-cottage' and i.nom = 'Poivron rouge'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'oeufs-four-epinards-cottage' and i.nom = 'Cottage cheese'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 6, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'oeufs-four-epinards-cottage' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 40, 'g', 'facultatif', 5
+from public.recettes r, public.ingredients i where r.slug = 'oeufs-four-epinards-cottage' and i.nom = 'Feta'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('muffin-anglais-oeuf-avocat', 'Muffin anglais œuf-avocat', 'Un muffin anglais grillé garni de fromage frais, poivrons grillés, avocat et œuf au plat, pour un brunch.', 'americaine', 'facile', 5, 5, 1, 2.2, array['vegetarien', 'halal', 'casher']::text[], array['Coupe l''avocat en fines tranches.', 'Fais cuire l''œuf au plat avec un peu d''huile, du sel et du poivre.', 'Coupe le muffin en deux et fais-le griller.', 'Étale le fromage frais sur les deux faces, puis ajoute les poivrons, l''avocat et l''œuf.']::text[], '@clement_food', 'https://www.tiktok.com/@clement_food/video/7203029950272703749', null, null, null, 'petit_dejeuner', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'muffin-anglais-oeuf-avocat');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'muffin-anglais-oeuf-avocat' and i.nom = 'Muffin anglais'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'muffin-anglais-oeuf-avocat' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'muffin-anglais-oeuf-avocat' and i.nom = 'Avocat'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', 'en bocal', 3
+from public.recettes r, public.ingredients i where r.slug = 'muffin-anglais-oeuf-avocat' and i.nom = 'Poivrons grillés'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 20, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'muffin-anglais-oeuf-avocat' and i.nom = 'Fromage frais'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('shakshuka-express-cottage', 'Shakshuka express au cottage cheese', 'Une version rapide de la shakshuka avec des tomates fondues, du cottage cheese pour les protéines et des œufs coulants.', 'moyen_orientale', 'facile', 5, 15, 1, 1.8, array['vegetarien', 'halal', 'casher', 'leger']::text[], array['Fais cuire les tomates dans l''huile avec sel, poivre et piment, jusqu''à ce qu''elles soient fondantes.', 'Dépose des cuillerées de cottage cheese dans la poêle.', 'Casse les œufs par-dessus et couvre jusqu''à la cuisson que tu aimes.', 'Fais griller le pain, frotte-le avec l''ail et sers la shakshuka dessus.']::text[], '@momnutritionist', 'https://www.tiktok.com/@momnutritionist/video/7457357120132959534', null, null, null, 'petit_dejeuner', 480, 30, 40, 22, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'shakshuka-express-cottage');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'shakshuka-express-cottage' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 250, 'g', 'ou tomates en dés', 1
+from public.recettes r, public.ingredients i where r.slug = 'shakshuka-express-cottage' and i.nom = 'Tomates cerises'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'shakshuka-express-cottage' and i.nom = 'Piment en flocons'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 110, 'g', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'shakshuka-express-cottage' and i.nom = 'Cottage cheese'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'shakshuka-express-cottage' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'tranche', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'shakshuka-express-cottage' and i.nom = 'Pain au levain'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'shakshuka-express-cottage' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('pancakes-avoine-sans-banane', 'Pancakes avoine sans banane', 'Des pancakes moelleux mixés avec skyr, avoine et œuf, avec des pépites de chocolat.', 'americaine', 'facile', 5, 10, 1, 1.4, array['vegetarien', 'halal', 'casher', 'prise_de_masse']::text[], array['Mixe le skyr, les flocons d''avoine, l''œuf, la levure, le sirop d''érable et un peu de vanille si tu veux.', 'Ajoute les pépites de chocolat.', 'Fais cuire de petits pancakes dans une poêle légèrement huilée, en les retournant quand des bulles apparaissent.', 'Divise les quantités par deux si tu veux un petit-déjeuner plus léger.']::text[], '@elisxxdrs', 'https://www.tiktok.com/@elisxxdrs/video/7359263453443394848', null, null, null, 'petit_dejeuner', 560, 34, 65, 16, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'pancakes-avoine-sans-banane');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'ou fromage blanc', 0
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-avoine-sans-banane' and i.nom = 'Skyr'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 60, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-avoine-sans-banane' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-avoine-sans-banane' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-avoine-sans-banane' and i.nom = 'Levure chimique'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à café', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-avoine-sans-banane' and i.nom = 'Sirop d''érable'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 15, 'g', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'pancakes-avoine-sans-banane' and i.nom = 'Pépites de chocolat'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('banana-bread-proteine', 'Banana bread protéiné', 'Un banana bread riche en protéines avec skyr, œufs et chocolat noir, pour le goûter ou le petit-déjeuner.', 'americaine', 'facile', 15, 40, 10, 0.8, array['vegetarien', 'halal', 'casher', 'prise_de_masse']::text[], array['Préchauffe le four à 200 °C.', 'Écrase les bananes, puis ajoute les œufs et le skyr.', 'Ajoute la farine, les flocons, la levure, l''édulcorant et le lait, et mélange.', 'Ajoute le chocolat en morceaux.', 'Verse dans un moule à cake et fais cuire 35 à 40 minutes.']::text[], '@chloefitnutrition', 'https://www.tiktok.com/@chloefitnutrition/video/7231985286073290010', null, null, null, 'gouter', 250, 11, 34, 7, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'banana-bread-proteine');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'pièce', 'bien mûres, 400 g', 0
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Banane'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 5, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'ou fromage blanc', 2
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Skyr'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', 'pour la version prise de masse', 4
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'sachet', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Levure chimique'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'g', 'ou 30 g de sucre', 6
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Édulcorant'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Chocolat noir'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 10, 'cl', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-proteine' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('gateau-yaourt-marbre', 'Gâteau au yaourt marbré', 'Le gâteau au yaourt de notre enfance, en version marbrée vanille-chocolat, avec le pot pour mesurer.', 'francaise', 'facile', 15, 35, 8, 0.5, array['vegetarien', 'halal', 'casher']::text[], array['Préchauffe le four à 180 °C et beurre un moule.', 'Mélange le yaourt, le sucre, le sucre vanillé et les œufs, puis la farine, la levure et l''huile, en mesurant avec le pot de yaourt.', 'Partage la pâte en deux et ajoute le cacao dans une moitié.', 'Verse les deux pâtes en alternant dans le moule et trace des volutes avec un couteau.', 'Fais cuire environ 35 minutes, jusqu''à ce que la lame ressorte sèche.']::text[], '@macuisine976', 'https://www.tiktok.com/@macuisine976/video/7239394745217207579', null, null, null, 'gouter', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'gateau-yaourt-marbre');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pot', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Yaourt nature'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pot', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Sucre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'pot', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pot', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'pièce', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'sachet', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Levure chimique'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Cacao en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'sachet', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'gateau-yaourt-marbre' and i.nom = 'Sucre vanillé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('crepes-faciles', 'Crêpes faciles', 'La pâte à crêpes simple pour une quinzaine de crêpes, parfaite pour le goûter.', 'francaise', 'facile', 10, 30, 5, 0.4, array['vegetarien', 'halal', 'casher']::text[], array['Mélange la farine tamisée, une pincée de sel, le sucre et le sucre vanillé.', 'Verse la moitié du lait en fouettant, puis les œufs, puis le reste du lait.', 'Ajoute le beurre fondu. Si tu peux, laisse reposer la pâte une nuit.', 'Fais cuire les crêpes une à une dans une poêle chaude légèrement beurrée.']::text[], '@cook.withus__', 'https://www.tiktok.com/@cook.withus__/video/7440154225243360544', null, null, null, 'gouter', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'crepes-faciles');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 250, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'crepes-faciles' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 60, 'cl', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'crepes-faciles' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'crepes-faciles' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', 'fondu', 3
+from public.recettes r, public.ingredients i where r.slug = 'crepes-faciles' and i.nom = 'Beurre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 60, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'crepes-faciles' and i.nom = 'Sucre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'sachet', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'crepes-faciles' and i.nom = 'Sucre vanillé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('churros-sans-oeufs', 'Churros sans œufs', 'Des churros maison avec seulement de la farine, de l''eau, du sucre et du sel, frits et roulés dans le sucre.', 'espagnole', 'moyen', 15, 20, 4, 0.5, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Porte à ébullition 40 cl d''eau avec une pincée de sel et une cuillère de sucre.', 'Verse la farine d''un coup et mélange sans arrêt, puis termine hors du feu. Il faut de la force : un robot aide.', 'Mets la pâte dans une poche à douille cannelée solide.', 'Fais couler des boudins dans l''huile bien chaude et fais-les dorer, puis égoutte-les.', 'Roule-les dans le sucre.']::text[], '@quelle.recette', 'https://www.tiktok.com/@quelle.recette/video/7179663932804615429', null, null, null, 'gouter', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'churros-sans-oeufs');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 250, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'churros-sans-oeufs' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', 'dont pour l''enrobage', 1
+from public.recettes r, public.ingredients i where r.slug = 'churros-sans-oeufs' and i.nom = 'Sucre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'cl', 'pour la friture', 2
+from public.recettes r, public.ingredients i where r.slug = 'churros-sans-oeufs' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('onigiri-thon-mayo', 'Onigiri thon-mayo', 'Les boulettes de riz japonaises farcies au thon et à la mayonnaise au wasabi, à emporter partout.', 'japonaise', 'moyen', 20, 15, 3, 1.2, array['halal', 'casher', 'sans_lactose']::text[], array['Rince le riz 3 ou 4 fois.', 'Mets-le dans une casserole, couvre d''eau en dépassant d''une phalange, et fais cuire 15 minutes à petite ébullition sans ouvrir. Laisse tiédir.', 'Mélange le thon émietté avec la mayonnaise et le wasabi.', 'Avec les mains mouillées et salées, prends une boule de riz, creuse le centre, ajoute la farce et referme en triangle.', 'Entoure d''une bande de nori au moment de manger.']::text[], '@gastronogeekofficiel', 'https://www.tiktok.com/@gastronogeekofficiel/video/7277606680865623328', null, null, null, 'encas', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'onigiri-thon-mayo');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'à sushi', 0
+from public.recettes r, public.ingredients i where r.slug = 'onigiri-thon-mayo' and i.nom = 'Riz rond'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'boîte', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'onigiri-thon-mayo' and i.nom = 'Thon au naturel'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'onigiri-thon-mayo' and i.nom = 'Wasabi'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'onigiri-thon-mayo' and i.nom = 'Mayonnaise'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'pièce', 'facultatif', 4
+from public.recettes r, public.ingredients i where r.slug = 'onigiri-thon-mayo' and i.nom = 'Feuilles de nori'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('energy-balls-avoine-dattes', 'Energy balls avoine-dattes', 'Des bouchées énergétiques sans cuisson à l''avoine, aux dattes et au cacao, idéales pour le sport ou la rando.', 'reunionnaise', 'facile', 15, 0, 20, 0.4, array['vegetarien', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Mixe tous les ingrédients ensemble, ou les solides un par un si ton mixeur est petit.', 'Ajuste avec le lait jusqu''à ce que la pâte se tienne.', 'Roule en une vingtaine de boules.', 'Garde-les une semaine au frigo ou un mois au congélateur.']::text[], '@carybefit', 'https://www.tiktok.com/@carybefit/video/7392137670719245601', null, null, null, 'encas', 110, 4, 14, 4, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'energy-balls-avoine-dattes');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 35, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Graines de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Graines de chia'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 70, 'g', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Poudre d''amande'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 25, 'g', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Noix de coco râpée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Cacao en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Whey'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'dénoyautées', 7
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Dattes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Miel'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 8, 'cl', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'energy-balls-avoine-dattes' and i.nom = 'Lait végétal'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('barres-proteinees-sans-cuisson', 'Barres protéinées sans cuisson', 'Quatre ingrédients, aucune cuisson : des barres à l''avoine, au beurre de cacahuète, au miel et à la whey.', 'americaine', 'facile', 10, 0, 10, 0.9, array['vegetarien', 'halal', 'casher', 'prise_de_masse']::text[], array['Mélange les flocons et la whey dans un grand saladier.', 'Fais tiédir le beurre de cacahuète avec le miel 15 à 20 secondes au micro-ondes.', 'Verse sur le mélange sec et mélange bien.', 'Tasse la pâte dans un plat recouvert de papier cuisson.', 'Laisse 1 à 2 heures au frigo, puis coupe en 10 barres.']::text[], '@jakedornn', 'https://www.tiktok.com/@jakedornn/video/7545618250244050207', null, null, null, 'encas', 300, 20, 32, 11, false)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'barres-proteinees-sans-cuisson');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 270, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'barres-proteinees-sans-cuisson' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 250, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'barres-proteinees-sans-cuisson' and i.nom = 'Beurre de cacahuète'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 170, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'barres-proteinees-sans-cuisson' and i.nom = 'Miel'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'barres-proteinees-sans-cuisson' and i.nom = 'Whey'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('edamame-croustillants', 'Edamame croustillants', 'Des edamame assaisonnés et rôtis au air fryer, un encas salé croquant et riche en protéines.', 'japonaise', 'facile', 5, 15, 2, 1.2, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Mélange les edamame avec tous les assaisonnements dans un bol.', 'Fais cuire 10 à 15 minutes à 180 °C au air fryer, jusqu''à ce qu''ils soient croustillants (ou environ 20 minutes au four).']::text[], '@broccoli_mum', 'https://www.tiktok.com/@broccoli_mum/video/7235381281842941211', null, null, null, 'encas', 140, 12, 9, 5, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'edamame-croustillants');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'edamame-croustillants' and i.nom = 'Edamame écossés'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.25, 'c. à café', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'edamame-croustillants' and i.nom = 'Oignon en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'edamame-croustillants' and i.nom = 'Sel à l''ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pincée', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'edamame-croustillants' and i.nom = 'Paprika fumé'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'edamame-croustillants' and i.nom = 'Levure maltée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'edamame-croustillants' and i.nom = 'Maïzena'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'edamame-croustillants' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('houmous-maison', 'Houmous maison', 'Un houmous très crémeux façon restaurant libanais, avec tahiné, citron et une touche de yaourt grec.', 'moyen_orientale', 'facile', 15, 0, 6, 0.7, array['vegetarien', 'halal', 'casher', 'sans_gluten']::text[], array['Égoutte et rince bien les pois chiches. Retire leur peau si tu as le temps, c''est plus lisse.', 'Mixe-les avec le tahiné, le jus du citron, l''ail, l''huile, le sel, le poivre et le cumin.', 'Ajoute le yaourt grec à la fin et mixe encore jusqu''à ce que ce soit très crémeux.', 'Sers avec du persil, un filet d''huile et des légumes ou du pain.']::text[], '@by_nads_ben', 'https://www.tiktok.com/@by_nads_ben/video/7193053873886579973', null, null, null, 'encas', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'houmous-maison');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 400, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Pois chiches en conserve'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 75, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Tahiné'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Cumin'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pot', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'houmous-maison' and i.nom = 'Yaourt grec'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('banana-bread-gourmand', 'Banana bread gourmand', 'Le banana bread ultime sans balance : bananes, compote, chocolat, noix de pécan et beurre de cacahuète.', 'americaine', 'facile', 15, 45, 10, 0.9, array['vegetarien', 'halal', 'casher']::text[], array['Préchauffe le four à 210 °C chaleur tournante.', 'Écrase 3 bananes, puis ajoute les œufs, le petit-suisse, la compote et le lait. Garde le pot de compote pour mesurer.', 'Ajoute 3 pots de farine, la levure, le chocolat et les noix, et mélange.', 'Verse dans un moule à cake, ajoute le beurre de cacahuète en volutes, la dernière banane coupée en deux et le sucre de coco.', 'Fais cuire environ 45 minutes.']::text[], '@laurenbouffe', 'https://www.tiktok.com/@laurenbouffe/video/7461555768043523350', null, null, null, 'gouter', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'banana-bread-gourmand');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'pièce', 'bien mûres, dont une pour le dessus', 0
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Banane'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'ou 2 c. à soupe de skyr', 2
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Petit-suisse'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pot', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Compote de pomme'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 180, 'g', '3 pots de compote', 5
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'sachet', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Levure chimique'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Pépites de chocolat'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 50, 'g', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Noix de pécan'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Beurre de cacahuète'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', 'ou cassonade', 10
+from public.recettes r, public.ingredients i where r.slug = 'banana-bread-gourmand' and i.nom = 'Sucre de coco'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('pad-thai-tofu', 'Pad thaï au tofu', 'Un pad thaï accessible aux légumes et au tofu, avec œufs, cacahuètes et citron vert.', 'thailandaise', 'facile', 15, 15, 2, 2, array['vegetarien', 'sans_lactose']::text[], array['Fais tremper ou cuire les nouilles selon le paquet.', 'Mélange la sauce : sauce de poisson, cassonade, sauce soja, vinaigre, concentré, ail en poudre et piment.', 'Fais dorer le tofu en cubes dans l''huile, puis réserve-le.', 'Fais sauter l''ail, l''échalote, la carotte et la courgette en bâtonnets, puis brouille les œufs dans le wok.', 'Ajoute les nouilles, la sauce et le tofu, et mélange.', 'Sers avec l''oignon nouveau, les pousses de soja, les cacahuètes et le citron vert.']::text[], '@dash.of.honey', 'https://www.tiktok.com/@dash.of.honey/video/7402349104937979141', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'pad-thai-tofu');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Nouilles de riz'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Tofu ferme'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', 'ou sauce soja pour rester végétarien', 2
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Sauce de poisson'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Cassonade'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Vinaigre de riz'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Concentré de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Ail en poudre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pincée', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Piment en flocons'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'gousse', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 11
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Échalote'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 12
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Carotte'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 13
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Courgette'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 14
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', null, 15
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Oignon nouveau'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 16
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Citron vert'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 17
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Pousses de soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 30, 'g', null, 18
+from public.recettes r, public.ingredients i where r.slug = 'pad-thai-tofu' and i.nom = 'Cacahuètes'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('tortilla-patatas-micro-ondes', 'Tortilla de patatas légère', 'Une tortilla espagnole avec seulement 3 cuillères d''huile d''olive, les pommes de terre cuites au micro-ondes.', 'espagnole', 'facile', 10, 25, 4, 0.9, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'sans_lactose', 'leger']::text[], array['Épluche les pommes de terre et coupe-les en fines lamelles régulières, émince l''échalote.', 'Mélange-les dans un plat avec du sel et 2 cuillères d''huile, et passe 8 minutes au micro-ondes à pleine puissance.', 'Remue et remets 8 minutes, jusqu''à ce qu''elles soient tendres.', 'Bats les œufs avec du sel, ajoute les pommes de terre et mélange.', 'Fais chauffer la dernière cuillère d''huile dans une poêle de 20 cm, verse et fais cuire à feu moyen, puis retourne avec une assiette et termine la cuisson.']::text[], '@paufeel', 'https://www.tiktok.com/@paufeel/video/7494216870204116246', null, null, null, 'plat', 310, 17, 26, 15, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'tortilla-patatas-micro-ondes');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'pièce', 'grosses', 0
+from public.recettes r, public.ingredients i where r.slug = 'tortilla-patatas-micro-ondes' and i.nom = 'Pommes de terre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 8, 'pièce', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'tortilla-patatas-micro-ondes' and i.nom = 'Œufs'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'pièce', 'ou un demi-oignon', 2
+from public.recettes r, public.ingredients i where r.slug = 'tortilla-patatas-micro-ondes' and i.nom = 'Échalote'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'tortilla-patatas-micro-ondes' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('gnocchis-courgettes-haricots', 'Gnocchis courgettes et haricots', 'Des gnocchis rendus plus rassasiants avec des haricots et une crème de courgette au basilic et au citron.', 'italienne', 'facile', 10, 15, 1, 2, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Fais chauffer l''huile avec l''ail et fais cuire la courgette en dés, avec un peu d''eau si besoin.', 'Prends les deux tiers de la courgette et mixe-les avec 50 g de haricots, le basilic, l''ail et un peu d''eau froide pour faire une crème lisse.', 'Fais cuire les gnocchis.', 'Mélange-les avec le reste de courgette et de haricots, la crème et le zeste de citron.']::text[], '@elisamangiarsano', 'https://www.tiktok.com/@elisamangiarsano/video/7381146312508443937', null, null, null, 'plat', 520, 18, 95, 8, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'gnocchis-courgettes-haricots');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-courgettes-haricots' and i.nom = 'Gnocchis'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 140, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-courgettes-haricots' and i.nom = 'Haricots blancs en conserve'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', 'grosse', 2
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-courgettes-haricots' and i.nom = 'Courgette'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-courgettes-haricots' and i.nom = 'Basilic'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-courgettes-haricots' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'pièce', 'le zeste', 5
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-courgettes-haricots' and i.nom = 'Citron'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'gnocchis-courgettes-haricots' and i.nom = 'Huile d''olive'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('chorba-frik', 'Chorba frik', 'La soupe tunisienne du Ramadan à l''orge concassée et à la viande, relevée à la harissa et au ras el hanout.', 'tunisienne', 'facile', 15, 60, 4, 1.8, array['halal', 'sans_lactose', 'prise_de_masse']::text[], array['Fais dorer l''oignon finement haché et la viande en morceaux dans l''huile.', 'Ajoute le sel, le poivre et les épices, puis le concentré et la harissa.', 'Verse 75 cl d''eau chaude, ajoute le laurier et laisse cuire environ 45 minutes, jusqu''à ce que la viande soit tendre.', 'Ajoute l''orge en pluie en remuant et laisse cuire 15 minutes.', 'À la fin, ajoute le persil et l''ail hachés.']::text[], '@ikrcook', 'https://www.tiktok.com/@ikrcook/video/7348403717676289312', null, null, null, 'plat', 380, 30, 18, 20, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chorba-frik');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'pièce', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Oignon'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 300, 'g', 'ou veau, bœuf', 2
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Agneau'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 0.5, 'c. à café', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Curcuma'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Paprika'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Ras el hanout'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Concentré de tomate'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 7
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Harissa'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'feuille', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Laurier'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', 'frik ou semoule d''orge', 9
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Orge concassée'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', null, 10
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Persil'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', null, 11
+from public.recettes r, public.ingredients i where r.slug = 'chorba-frik' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('tofu-caramelise-soja-erable', 'Tofu caramélisé soja-érable', 'Des cubes de tofu croustillants, caramélisés dans une sauce soja, sirop d''érable, ail et gingembre.', 'fusion', 'facile', 10, 15, 2, 1.6, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose']::text[], array['Coupe le tofu en petits cubes et enrobe-les de farine et de paprika.', 'Fais-les griller environ 10 minutes dans l''huile jusqu''à ce qu''ils soient croustillants, puis réserve.', 'Mélange la sauce soja, le sirop d''érable, l''huile de sésame, l''ail et le gingembre râpés.', 'Verse la sauce dans la poêle avec le tofu et laisse caraméliser 3 à 4 minutes.', 'Sers avec du sésame, de la coriandre, du citron et du riz.']::text[], '@les_tips_de_cam', 'https://www.tiktok.com/@les_tips_de_cam/video/7476158228833881366', null, null, null, 'plat', null, null, null, null, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'tofu-caramelise-soja-erable');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 200, 'g', null, 0
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Tofu ferme'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 3, 'c. à soupe', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Farine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Paprika'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Huile de tournesol'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Sauce soja'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à soupe', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Sirop d''érable'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'gousse', null, 6
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Ail'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'morceau', 'de 1 cm', 7
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Gingembre frais'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à soupe', null, 8
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Huile de sésame'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 9
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Graines de sésame'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'poignée', 'facultatif', 10
+from public.recettes r, public.ingredients i where r.slug = 'tofu-caramelise-soja-erable' and i.nom = 'Coriandre fraîche'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('chia-parfait-framboise-proteine', 'Chia parfait framboise protéiné', 'Des verrines de chia pudding aux framboises et de yaourt grec, environ 25 g de protéines par portion.', 'fusion', 'facile', 10, 0, 2, 2, array['vegetarien', 'halal', 'casher', 'sans_gluten', 'leger']::text[], array['Mixe 130 g de framboises avec le lait, le sirop et la vanille.', 'Verse dans un bocal, ajoute les graines de chia et mélange.', 'Laisse prendre au frigo 2 heures ou toute la nuit.', 'Monte les verrines en alternant chia pudding, yaourt grec et framboises.']::text[], '@fitfoodieselma', 'https://www.tiktok.com/@fitfoodieselma/video/7417498431255498017', null, null, null, 'petit_dejeuner', 330, 25, 33, 10, true)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'chia-parfait-framboise-proteine');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 260, 'g', 'dont la moitié pour le dessus', 0
+from public.recettes r, public.ingredients i where r.slug = 'chia-parfait-framboise-proteine' and i.nom = 'Framboises'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 18, 'cl', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'chia-parfait-framboise-proteine' and i.nom = 'Lait'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 2, 'c. à café', 'ou miel', 2
+from public.recettes r, public.ingredients i where r.slug = 'chia-parfait-framboise-proteine' and i.nom = 'Sirop d''érable'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'c. à café', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'chia-parfait-framboise-proteine' and i.nom = 'Extrait de vanille'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 4, 'c. à soupe', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'chia-parfait-framboise-proteine' and i.nom = 'Graines de chia'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 380, 'g', 'allégé', 5
+from public.recettes r, public.ingredients i where r.slug = 'chia-parfait-framboise-proteine' and i.nom = 'Yaourt grec'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+
+insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees)
+values ('cookies-beurre-cacahuete', 'Cookies healthy au beurre de cacahuète', 'Des cookies moelleux sans beurre ni œufs, à la compote, au beurre de cacahuète, à l''avoine et au chocolat noir.', 'americaine', 'facile', 10, 7, 8, 0.6, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_lactose', 'leger']::text[], array['Préchauffe le four à 200 °C.', 'Mélange la compote, le sucre et le beurre de cacahuète.', 'Ajoute les flocons d''avoine (entiers ou mixés en poudre) et la levure, puis le chocolat en morceaux.', 'Forme des boules, aplatis-les sur une plaque recouverte de papier cuisson.', 'Fais cuire 6 à 7 minutes : ils durcissent en refroidissant.']::text[], '@juliaime.nutrition', 'https://www.tiktok.com/@juliaime.nutrition/video/7345067079244008736', null, null, null, 'gouter', 183, 3.8, 28, 5.8, false)
+on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees;
+
+delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'cookies-beurre-cacahuete');
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', 'sans sucre ajouté', 0
+from public.recettes r, public.ingredients i where r.slug = 'cookies-beurre-cacahuete' and i.nom = 'Compote de pomme'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 80, 'g', null, 1
+from public.recettes r, public.ingredients i where r.slug = 'cookies-beurre-cacahuete' and i.nom = 'Sucre'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 150, 'g', null, 2
+from public.recettes r, public.ingredients i where r.slug = 'cookies-beurre-cacahuete' and i.nom = 'Beurre de cacahuète'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 3
+from public.recettes r, public.ingredients i where r.slug = 'cookies-beurre-cacahuete' and i.nom = 'Flocons d''avoine'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 1, 'sachet', null, 4
+from public.recettes r, public.ingredients i where r.slug = 'cookies-beurre-cacahuete' and i.nom = 'Levure chimique'
+on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
+insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
+select r.id, i.id, 100, 'g', null, 5
+from public.recettes r, public.ingredients i where r.slug = 'cookies-beurre-cacahuete' and i.nom = 'Chocolat noir'
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;

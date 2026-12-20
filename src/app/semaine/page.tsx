@@ -5,7 +5,7 @@ import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { IconeHorloge } from "@/components/icones";
 import { formaterDuree, formaterPrix } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
-import { coutTotal, lundiDeLaSemaine, maSemaine } from "@/lib/semaine";
+import { lundiDeLaSemaine, maSemaine } from "@/lib/semaine";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
 
 // Page propre à chaque personne : toujours calculée à la demande.
@@ -16,47 +16,23 @@ export const metadata: Metadata = { title: "Ma semaine" };
 const formaterJour = (iso: string) =>
   new Date(`${iso}T12:00:00Z`).toLocaleDateString("fr-FR", { day: "numeric", month: "long", timeZone: "UTC" });
 
-function JaugeBudget({ total, budget }: { total: number; budget: number | null }) {
-  if (budget === null || budget <= 0) {
-    return (
-      <div className="rounded-carte border border-trait bg-carte p-5">
-        <p className="text-sm text-gris">Coût estimé de la semaine</p>
-        <p className="font-titre text-3xl font-semibold">{formaterPrix(total)}</p>
-        <p className="mt-2 text-sm text-gris">
+// Pas de prix estimé : une même recette coûte plus ou moins cher selon les produits choisis.
+// Le vrai total viendra des prix du magasin, quand le drive sera prêt.
+function RappelBudget({ budget }: { budget: number | null }) {
+  return (
+    <div className="rounded-carte border border-trait bg-carte p-5">
+      {budget ? (
+        <p className="font-titre text-xl font-semibold">Ton budget : {formaterPrix(budget)} par semaine</p>
+      ) : (
+        <p className="text-sm">
           <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
             Indique ton budget
           </Link>{" "}
-          pour voir si ta semaine rentre dedans.
+          pour que tes courses le respectent.
         </p>
-      </div>
-    );
-  }
-
-  const depasse = total > budget;
-  const part = Math.min(100, Math.round((total / budget) * 100));
-  return (
-    <div className="rounded-carte border border-trait bg-carte p-5">
-      <div className="flex items-end justify-between gap-4">
-        <div>
-          <p className="text-sm text-gris">Coût estimé de la semaine</p>
-          <p className="font-titre text-3xl font-semibold">{formaterPrix(total)}</p>
-        </div>
-        <p className="pb-1 text-sm text-gris">sur {formaterPrix(budget)}</p>
-      </div>
-      <div
-        role="meter"
-        aria-label="Budget utilisé"
-        aria-valuemin={0}
-        aria-valuemax={100}
-        aria-valuenow={part}
-        className="mt-3 h-3 overflow-hidden rounded-full bg-creme-fonce"
-      >
-        <div className={`h-full rounded-full ${depasse ? "bg-terracotta" : "bg-sauge"}`} style={{ width: `${part}%` }} />
-      </div>
-      <p className={`mt-2 text-sm font-medium ${depasse ? "text-terracotta" : "text-sauge-fonce"}`}>
-        {depasse
-          ? `Tu dépasses ton budget de ${formaterPrix(total - budget)}.`
-          : `Il te reste ${formaterPrix(budget - total)}.`}
+      )}
+      <p className="mt-1 text-sm text-gris">
+        Le prix réel s&apos;affichera avec les tarifs de ton magasin, quand ton drive sera prêt.
       </p>
     </div>
   );
@@ -71,7 +47,7 @@ export default async function PageSemaine() {
         <h1 className="font-titre text-3xl font-semibold">Ma semaine</h1>
         <p className="text-gris">
           {supabaseEstConfigure
-            ? "Crée un compte pour choisir tes recettes de la semaine et suivre ton budget."
+            ? "Crée un compte pour choisir tes recettes de la semaine."
             : "Mode démo : la semaine sera disponible dès que Supabase sera branché."}
         </p>
         {supabaseEstConfigure && (
@@ -87,7 +63,6 @@ export default async function PageSemaine() {
   }
 
   const semaine = await maSemaine(profil.id);
-  const total = coutTotal(semaine);
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -96,7 +71,7 @@ export default async function PageSemaine() {
         <p className="mt-1 text-gris">Semaine du {formaterJour(lundiDeLaSemaine())}</p>
       </div>
 
-      <JaugeBudget total={total} budget={profil.budget_hebdo_euros} />
+      <RappelBudget budget={profil.budget_hebdo_euros} />
 
       {semaine.length === 0 ? (
         <div className="rounded-carte border border-dashed border-trait p-8 text-center">
@@ -128,9 +103,6 @@ export default async function PageSemaine() {
                       <IconeHorloge /> {formaterDuree(recette.temps_total_min)}
                     </p>
                   </div>
-                  <p className="shrink-0 font-semibold text-terracotta">
-                    {formaterPrix(recette.cout_par_portion_euros * portions)}
-                  </p>
                 </div>
                 <div className="flex items-center justify-between gap-4">
                   <div className="flex items-center gap-1" role="group" aria-label={`Portions de ${recette.titre}`}>

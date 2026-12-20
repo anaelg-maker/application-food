@@ -32,7 +32,7 @@ function Puce({
 
 // Barre de recherche et filtres. Chaque choix met à jour l'adresse de la page,
 // ce qui permet de partager ou de garder une recherche.
-export function Filtres({ origines }: { origines: string[] }) {
+export function Filtres({ origines, connecte }: { origines: string[]; connecte: boolean }) {
   const router = useRouter();
   const chemin = usePathname();
   const params = useSearchParams();
@@ -47,7 +47,7 @@ export function Filtres({ origines }: { origines: string[] }) {
     demarrer(() => router.replace(requete ? `${chemin}?${requete}` : chemin, { scroll: false }));
   };
 
-  const nbFiltres = ["repas", "temps", "difficulte", "origine"].filter((c) => params.has(c)).length;
+  const nbFiltres = ["repas", "temps", "difficulte", "origine", "favoris"].filter((c) => params.has(c)).length;
 
   return (
     <div className="flex flex-col gap-3" aria-busy={enCours}>
@@ -77,6 +77,11 @@ export function Filtres({ origines }: { origines: string[] }) {
       </form>
 
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Type de repas">
+        {connecte && (
+          <Puce actif={params.get("favoris") === "1"} onClick={() => changer("favoris", "1")}>
+            ♥ Mes favoris
+          </Puce>
+        )}
         {Object.entries(TYPES_REPAS).map(([cle, libelle]) => (
           <Puce key={cle} actif={params.get("repas") === cle} onClick={() => changer("repas", cle)}>
             {libelle}

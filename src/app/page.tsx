@@ -6,6 +6,7 @@ import { Filtres } from "@/components/filtres";
 import { DIFFICULTES, REGIMES, TYPES_REPAS, type Difficulte, type TypeRepas } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
 import { chercherRecettes, origineDisponibles } from "@/lib/recettes";
+import { mesFavoris, notesMoyennes } from "@/lib/avis";
 
 const nombreOuRien = (valeur?: string) => {
   const n = Number(valeur);
@@ -29,19 +30,22 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
     ...(profil?.aliments_evites ?? []).map((a) => `sans ${a.toLowerCase()}`),
   ];
 
-  const recettes = await chercherRecettes({
+  const voirFavoris = lire("favoris") === "1" && profil != null;
+  const [favoris, moyennes] = await Promise.all([profil ? mesFavoris(profil.id) : ([] as string[]), notesMoyennes()]);
+
+  const trouvees = await chercherRecettes({
     recherche: lire("q"),
     typeRepas: (lire("repas") ?? "") in TYPES_REPAS ? (lire("repas") as TypeRepas) : undefined,
     tempsMax: nombreOuRien(lire("temps")),
     difficulte: difficulte && difficulte in DIFFICULTES ? (difficulte as Difficulte) : undefined,
     origine: lire("origine"),
-    prixMax: nombreOuRien(lire("prix")),
     restrictions,
     objectif,
     allergies: profil?.allergies,
     alimentsEvites: profil?.aliments_evites,
     cuisinesPreferees: profil?.cuisines_preferees,
   });
+  const recettes = voirFavoris ? trouvees.filter((r) => favoris.includes(r.slug)) : trouvees;
 
   return (
     <div className="flex flex-col gap-6">
@@ -49,7 +53,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
         <h1 className="font-titre text-3xl font-semibold md:text-4xl">
           {profil?.prenom ? `Qu'est-ce qu'on mange, ${profil.prenom} ?` : "Qu'est-ce qu'on mange ?"}
         </h1>
-        <p className="text-gris">Des recettes simples, rapides et pas chères.</p>
+        <p className="text-gris">Des recettes simples, rapides et économiques.</p>
       </section>
 
       {compteSupprime && (
@@ -59,7 +63,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
       )}
 
       <Suspense>
-        <Filtres origines={origines} />
+        <Filtres origines={origines} connecte={profil != null} />
       </Suspense>
 
       {adaptations.length > 0 && (
@@ -73,8 +77,17 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
 
       {recettes.length === 0 ? (
         <div className="rounded-carte border border-dashed border-trait p-8 text-center">
-          <p className="font-titre text-xl">Aucune recette ne correspond.</p>
-          <p className="mt-1 text-gris">Essaie d&apos;enlever un filtre ou de chercher un autre mot.</p>
+          {voirFavoris && favoris.length === 0 ? (
+            <>
+              <p className="font-titre text-xl">Pas encore de favori.</p>
+              <p className="mt-1 text-gris">Ouvre une recette et appuie sur « Favori » pour la retrouver ici.</p>
+            </>
+          ) : (
+            <>
+              <p className="font-titre text-xl">Aucune recette ne correspond.</p>
+              <p className="mt-1 text-gris">Essaie d&apos;enlever un filtre ou de chercher un autre mot.</p>
+            </>
+          )}
         </div>
       ) : (
         <>
@@ -84,7 +97,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {recettes.map((r) => (
               <li key={r.slug} className="flex">
-                <CarteRecette recette={r} />
+                <CarteRecette recette={r} note={moyennes[r.slug]} favori={favoris.includes(r.slug)} />
               </li>
             ))}
           </ul>

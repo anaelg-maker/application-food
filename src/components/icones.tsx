@@ -84,3 +84,15 @@ export const IconeCoche = ({ className = "size-5" }: Props) => (
     <path d="m5 12.5 4.5 4.5L19 7.5" />
   </svg>
 );
+
+export const IconeCoeur = ({ className = "size-5", plein = false }: Props & { plein?: boolean }) => (
+  <svg {...base} fill={plein ? "currentColor" : "none"} className={className}>
+    <path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z" />
+  </svg>
+);
+
+export const IconeEtoile = ({ className = "size-5", plein = false }: Props & { plein?: boolean }) => (
+  <svg {...base} fill={plein ? "currentColor" : "none"} className={className}>
+    <path d="m12 3.5 2.6 5.3 5.8.8-4.2 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.2-4.1 5.8-.8Z" />
+  </svg>
+);

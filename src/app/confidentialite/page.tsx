@@ -52,6 +52,10 @@ export default function PageConfidentialite() {
             choisi. Ta position exacte n&apos;est jamais enregistrée : elle sert seulement, sur ton appareil, à
             trouver les magasins proches (données OpenStreetMap et Base Adresse Nationale).
           </li>
+          <li>
+            <strong>Tes favoris, les recettes que tu as faites et tes notes</strong> : pour retrouver tes recettes
+            et calculer la note moyenne. Les autres voient seulement la moyenne, jamais qui a noté quoi.
+          </li>
         </ul>
       </section>
 

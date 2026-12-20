@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { IconeCoche, IconeHorloge, IconeRetour, IconeToque } from "@/components/icones";
-import { DIFFICULTES, REGIMES, formaterDuree, formaterPrix, libelleOrigine } from "@/lib/libelles";
+import { IconeCoche, IconeCoeur, IconeEtoile, IconeHorloge, IconeRetour, IconeToque } from "@/components/icones";
+import { basculerFavori, direFaite, noter } from "@/app/recettes/avis-actions";
+import { maNote, mesFavoris, mesRecettesFaites, notesMoyennes } from "@/lib/avis";
+import { DIFFICULTES, REGIMES, formaterDuree, libelleOrigine } from "@/lib/libelles";
 import { ajouterALaSemaine, retirerDeLaSemaine } from "@/app/semaine/actions";
 import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { profilConnecte } from "@/lib/profil";
@@ -22,7 +24,18 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
   if (!recette) notFound();
 
   const profil = await profilConnecte();
-  const semaine = profil ? await maSemaine(profil.id) : [];
+  const [semaine, favoris, faites, note, moyennes] = profil
+    ? await Promise.all([
+        maSemaine(profil.id),
+        mesFavoris(profil.id),
+        mesRecettesFaites(profil.id),
+        maNote(profil.id, recette.slug),
+        notesMoyennes(),
+      ])
+    : ([[], [] as string[], [] as string[], null, await notesMoyennes()] as const);
+  const estFavori = favoris.includes(recette.slug);
+  const estFaite = faites.includes(recette.slug);
+  const moyenne = moyennes[recette.slug];
   const dansLaSemaine = semaine.some((s) => s.recette.slug === recette.slug);
   const allergenes = allergenesDeLaRecette(recette.ingredients);
   const alerte = allergenes.filter((a) => profil?.allergies.includes(a));
@@ -87,9 +100,12 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
           <li className="inline-flex items-center gap-1.5 rounded-full bg-carte px-3 py-1.5">
             <IconeToque /> {DIFFICULTES[recette.difficulte]}
           </li>
-          <li className="rounded-full bg-terracotta-clair px-3 py-1.5 font-medium text-terracotta">
-            {formaterPrix(recette.cout_par_portion_euros)} / pers.
-          </li>
+          {moyenne && (
+            <li className="inline-flex items-center gap-1.5 rounded-full bg-carte px-3 py-1.5">
+              <IconeEtoile plein className="size-4 text-terracotta" />
+              {moyenne.moyenne.toLocaleString("fr-FR")} ({moyenne.nombre} avis)
+            </li>
+          )}
         </ul>
         {recette.regimes.length > 0 && (
           <ul className="flex flex-wrap gap-2 text-xs" aria-label="Régimes compatibles">
@@ -100,10 +116,8 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             ))}
           </ul>
         )}
-        <form
-          action={(dansLaSemaine ? retirerDeLaSemaine : ajouterALaSemaine).bind(null, recette.slug)}
-          className="mt-1"
-        >
+        <div className="mt-1 flex flex-wrap items-center gap-3">
+        <form action={(dansLaSemaine ? retirerDeLaSemaine : ajouterALaSemaine).bind(null, recette.slug)}>
           {dansLaSemaine ? (
             <div className="flex flex-wrap items-center gap-3">
               <span className="inline-flex min-h-12 items-center gap-2 rounded-full bg-sauge-clair px-5 font-semibold text-sauge-fonce">
@@ -120,6 +134,19 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             </BoutonEnvoi>
           )}
         </form>
+        <form action={basculerFavori.bind(null, recette.slug, estFavori)}>
+          <BoutonEnvoi
+            enCours="…"
+            aria-pressed={estFavori}
+            className={`inline-flex min-h-12 items-center gap-2 rounded-full border px-5 font-semibold ${
+              estFavori ? "border-terracotta bg-terracotta-clair text-terracotta" : "border-trait bg-carte hover:border-terracotta"
+            }`}
+          >
+            <IconeCoeur plein={estFavori} />
+            {estFavori ? "Dans mes favoris" : "Favori"}
+          </BoutonEnvoi>
+        </form>
+        </div>
       </header>
 
       {recette.kcal_par_portion != null && (
@@ -189,6 +216,38 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             </li>
           ))}
         </ol>
+      </section>
+
+      <section className="rounded-carte border border-trait bg-carte p-5">
+        <h2 className="font-titre text-xl font-semibold">Ton avis</h2>
+        {!estFaite ? (
+          <div className="mt-2 flex flex-col gap-3">
+            <p className="text-gris">Les notes sont réservées à celles et ceux qui ont cuisiné la recette.</p>
+            <form action={direFaite.bind(null, recette.slug)}>
+              <BoutonEnvoi className="min-h-12 rounded-full border border-sauge px-6 font-semibold text-sauge-fonce hover:bg-sauge-clair">
+                Je l&apos;ai faite
+              </BoutonEnvoi>
+            </form>
+          </div>
+        ) : (
+          <div className="mt-2 flex flex-col gap-2">
+            <p className="text-gris">{note ? "Merci pour ta note ! Tu peux la changer." : "Tu l'as faite : quelle note lui donnes-tu ?"}</p>
+            <div className="flex gap-1" role="group" aria-label="Ta note sur 5">
+              {[1, 2, 3, 4, 5].map((n) => (
+                <form key={n} action={noter.bind(null, recette.slug, n)}>
+                  <BoutonEnvoi
+                    enCours="…"
+                    aria-label={`${n} sur 5`}
+                    aria-pressed={note === n}
+                    className="flex size-12 items-center justify-center rounded-full text-terracotta hover:bg-terracotta-clair"
+                  >
+                    <IconeEtoile plein={note != null && n <= note} className="size-8" />
+                  </BoutonEnvoi>
+                </form>
+              ))}
+            </div>
+          </div>
+        )}
       </section>
 
     </article>

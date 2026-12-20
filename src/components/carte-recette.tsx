@@ -1,14 +1,15 @@
 import Link from "next/link";
-import { DIFFICULTES, formaterDuree, formaterPrix, libelleOrigine } from "@/lib/libelles";
+import { DIFFICULTES, formaterDuree, libelleOrigine } from "@/lib/libelles";
+import type { NoteMoyenne } from "@/lib/avis";
 import type { Recette } from "@/lib/recettes";
-import { IconeHorloge, IconeToque } from "./icones";
+import { IconeCoeur, IconeEtoile, IconeHorloge, IconeToque } from "./icones";
 
 // Teinte de fond selon l'origine, en attendant les vraies photos.
 const TEINTES = ["bg-sauge-clair", "bg-terracotta-clair", "bg-creme-fonce"];
 const teinte = (texte: string) =>
   TEINTES[[...texte].reduce((somme, c) => somme + c.charCodeAt(0), 0) % TEINTES.length];
 
-export function CarteRecette({ recette }: { recette: Recette }) {
+export function CarteRecette({ recette, note, favori = false }: { recette: Recette; note?: NoteMoyenne; favori?: boolean }) {
   return (
     <Link
       href={`/recettes/${recette.slug}`}
@@ -21,6 +22,12 @@ export function CarteRecette({ recette }: { recette: Recette }) {
         ) : (
           <span className="rounded-full bg-carte/80 px-3 py-1 text-xs font-medium text-encre">
             {libelleOrigine(recette.origine)}
+          </span>
+        )}
+        {favori && (
+          <span className="absolute top-3 right-3 flex size-9 items-center justify-center rounded-full bg-carte/90 text-terracotta">
+            <IconeCoeur plein />
+            <span className="sr-only">Dans tes favoris</span>
           </span>
         )}
       </div>
@@ -44,9 +51,12 @@ export function CarteRecette({ recette }: { recette: Recette }) {
                 {recette.proteines_g != null && ` · ${recette.proteines_g.toLocaleString("fr-FR")} g prot.`}
               </li>
             )}
-          <li className="font-medium text-terracotta">
-            {formaterPrix(recette.cout_par_portion_euros)} / pers.
-          </li>
+          {note && (
+            <li className="inline-flex items-center gap-1 font-medium text-terracotta">
+              <IconeEtoile plein className="size-4" />
+              {note.moyenne.toLocaleString("fr-FR")} <span className="font-normal text-gris">({note.nombre})</span>
+            </li>
+          )}
         </ul>
       </div>
     </Link>

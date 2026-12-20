@@ -36,42 +36,38 @@ const SERVEURS_OVERPASS = [
   "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
 ];
 
-async function interrogerOverpass(requete: string): Promise<{ elements: ElementOsm[] }> {
-  let derniereErreur: unknown;
-  for (const serveur of SERVEURS_OVERPASS) {
-    try {
-      const reponse = await fetch(serveur, {
-        method: "POST",
-        body: new URLSearchParams({ data: requete }),
-        signal: AbortSignal.timeout(15000),
-      });
-      if (!reponse.ok) throw new Error(`Overpass ${reponse.status}`);
-      const donnees = (await reponse.json()) as { elements?: ElementOsm[] };
-      if (!Array.isArray(donnees.elements)) throw new Error("Overpass : réponse inattendue");
-      return { elements: donnees.elements };
-    } catch (e) {
-      derniereErreur = e;
-    }
-  }
-  throw derniereErreur;
+async function demander(serveur: string, requete: string, signal: AbortSignal): Promise<{ elements: ElementOsm[] }> {
+  const reponse = await fetch(serveur, { method: "POST", body: new URLSearchParams({ data: requete }), signal });
+  if (!reponse.ok) throw new Error(`Overpass ${reponse.status}`);
+  const donnees = (await reponse.json()) as { elements?: ElementOsm[] };
+  if (!Array.isArray(donnees.elements)) throw new Error("Overpass : réponse inattendue");
+  return { elements: donnees.elements };
 }
 
-export async function chercherMagasins(lat: number, lon: number, rayonKm: number): Promise<MagasinTrouve[]> {
-  const requete = `[out:json][timeout:20];
-(
-  nwr["shop"="supermarket"](around:${rayonKm * 1000},${lat},${lon});
-  nwr["shop"="convenience"]["brand"](around:${rayonKm * 1000},${lat},${lon});
-);
-out center tags 80;`;
-  const { elements } = await interrogerOverpass(requete);
+// On interroge deux serveurs en même temps et on garde le plus rapide ; le troisième en secours.
+async function interrogerOverpass(requete: string): Promise<{ elements: ElementOsm[] }> {
+  const arret = new AbortController();
+  const minuteur = setTimeout(() => arret.abort(), 12000);
+  try {
+    return await Promise.any(SERVEURS_OVERPASS.slice(0, 2).map((s) => demander(s, requete, arret.signal)));
+  } catch {
+    const secours = new AbortController();
+    setTimeout(() => secours.abort(), 15000);
+    return demander(SERVEURS_OVERPASS[2], requete, secours.signal);
+  } finally {
+    clearTimeout(minuteur);
+    arret.abort(); // coupe la requête la plus lente
+  }
+}
 
+function versMagasins(elements: ElementOsm[], lat: number, lon: number, nomParDefaut: string): MagasinTrouve[] {
   return elements
     .map((e): MagasinTrouve | null => {
       const t = e.tags ?? {};
       const position = e.center ?? (e.lat != null && e.lon != null ? { lat: e.lat, lon: e.lon } : null);
       if (!position) return null;
       const enseigne = t.brand ?? null;
-      const nom = t.name ?? enseigne ?? "Supermarché";
+      const nom = t.name ?? enseigne ?? nomParDefaut;
       const rue = [t["addr:housenumber"], t["addr:street"]].filter(Boolean).join(" ");
       const ville = [t["addr:postcode"], t["addr:city"]].filter(Boolean).join(" ");
       return {
@@ -86,6 +82,37 @@ out center tags 80;`;
     })
     .filter((m): m is MagasinTrouve => m !== null)
     .sort((a, b) => a.distance_km - b.distance_km);
+}
+
+// Boucheries halal ou casher (étiquette OpenStreetMap ou nom qui le dit).
+export async function chercherBoucheries(
+  lat: number,
+  lon: number,
+  rayonKm: number,
+  regime: "halal" | "casher",
+): Promise<MagasinTrouve[]> {
+  const autour = `(around:${rayonKm * 1000},${lat},${lon})`;
+  const [diete, motif] = regime === "halal" ? ["diet:halal", "halal"] : ["diet:kosher", "cash|kash|cach|kosher"];
+  const requete = `[out:json][timeout:12];
+(
+  nwr["shop"="butcher"]["${diete}"~"yes|only"]${autour};
+  nwr["shop"="butcher"]["name"~"${motif}",i]${autour};
+  nwr["shop"~"supermarket|convenience"]["${diete}"="only"]${autour};
+);
+out center tags 40;`;
+  const { elements } = await interrogerOverpass(requete);
+  return versMagasins(elements, lat, lon, regime === "halal" ? "Boucherie halal" : "Boucherie casher");
+}
+
+export async function chercherMagasins(lat: number, lon: number, rayonKm: number): Promise<MagasinTrouve[]> {
+  const requete = `[out:json][timeout:12];
+(
+  nwr["shop"="supermarket"](around:${rayonKm * 1000},${lat},${lon});
+  nwr["shop"="convenience"]["brand"](around:${rayonKm * 1000},${lat},${lon});
+);
+out center tags 80;`;
+  const { elements } = await interrogerOverpass(requete);
+  return versMagasins(elements, lat, lon, "Supermarché");
 }
 
 export type Commune = { libelle: string; code_postal: string; lat: number; lon: number };

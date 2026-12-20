@@ -35,9 +35,14 @@ export default async function PageMagasin() {
           <p className="text-sm">Ton magasin actuel</p>
           <p className="font-semibold">{profil.magasin.nom}</p>
           {profil.magasin.adresse && <p className="text-sm">{profil.magasin.adresse}</p>}
+          {profil.boucherie && <p className="mt-2 text-sm">Viande : {profil.boucherie.nom}</p>}
         </div>
       )}
-      <ChoixMagasin magasinActuel={profil.magasin?.osm_id ?? null} />
+      <ChoixMagasin
+        magasinActuel={profil.magasin?.osm_id ?? null}
+        regimeViande={profil.regimes.includes("halal") ? "halal" : profil.regimes.includes("casher") ? "casher" : null}
+        boucherieActuelle={profil.boucherie?.osm_id ?? null}
+      />
     </div>
   );
 }

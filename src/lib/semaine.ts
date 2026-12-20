@@ -1,6 +1,8 @@
 import "server-only";
 import { cache } from "react";
+import { profilConnecte } from "./profil";
 import { trouverRecettes, type Recette } from "./recettes";
+import { adapterRecette } from "./regimes";
 import { supabaseEstConfigure } from "./supabase/config";
 import { creerClientServeur } from "./supabase/server";
 
@@ -31,10 +33,11 @@ export const maSemaine = cache(async (utilisateurId: string): Promise<RecetteDeL
     console.error("Lecture de la semaine impossible :", error.message);
     return [];
   }
-  const recettes = await trouverRecettes(data.map((l) => l.recette_slug));
+  const [recettes, profil] = await Promise.all([trouverRecettes(data.map((l) => l.recette_slug)), profilConnecte()]);
+  // Version adaptée au régime (ex. speck remplacé par de la dinde fumée) : c'est elle qui va dans les courses.
   return data.flatMap((l) => {
     const recette = recettes.get(l.recette_slug);
-    return recette ? [{ recette, portions: l.portions }] : [];
+    return recette ? [{ recette: adapterRecette(recette, profil?.regimes ?? []).recette, portions: l.portions }] : [];
   });
 });
 

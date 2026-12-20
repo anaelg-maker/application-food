@@ -37,7 +37,12 @@ export default async function PageCourses() {
   }
 
   const [semaine, placard] = await Promise.all([maSemaine(profil.id), monPlacard(profil.id)]);
-  const { rayons, auPlacard } = listeDeCourses(semaine, placard);
+  const liste = listeDeCourses(semaine, placard);
+  const auPlacard = liste.auPlacard;
+  // Avec une boucherie halal ou casher choisie, la viande s'achète là-bas.
+  const rayons = liste.rayons.map((r) =>
+    r.rayon === "boucherie" && profil.boucherie ? { ...r, libelle: `Boucherie, chez ${profil.boucherie.nom}` } : r,
+  );
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -58,6 +63,9 @@ export default async function PageCourses() {
           <span className="min-w-0">
             <span className="block text-sm text-gris">Tes courses chez</span>
             <span className="block truncate font-semibold">{profil.magasin.nom}</span>
+            {profil.boucherie && (
+              <span className="block truncate text-sm text-gris">Viande chez {profil.boucherie.nom}</span>
+            )}
           </span>
           <span className="shrink-0 text-sm font-medium text-sauge underline underline-offset-4">Changer</span>
         </Link>

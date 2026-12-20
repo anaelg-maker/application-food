@@ -16,6 +16,7 @@ export type Profil = {
   objectif: Objectif | null;
   code_postal: string | null;
   magasin: Magasin | null;
+  boucherie: { osm_id: string; nom: string; adresse: string | null } | null;
   allergies: Allergene[];
   allergies_consentement_le: string | null;
   aliments_evites: string[];
@@ -44,7 +45,7 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
 
   const { data, error } = await supabase
     .from("profils")
-    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal, magasin_osm_id, magasin_nom, magasin_enseigne, magasin_adresse, magasin_lat, magasin_lon, allergies, allergies_consentement_le, aliments_evites, cuisines_preferees")
+    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal, magasin_osm_id, magasin_nom, magasin_enseigne, magasin_adresse, magasin_lat, magasin_lon, boucherie_osm_id, boucherie_nom, boucherie_adresse, allergies, allergies_consentement_le, aliments_evites, cuisines_preferees")
     .eq("id", id)
     .maybeSingle();
   // Pas de ligne : le profil sera créé au premier enregistrement.
@@ -68,6 +69,10 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
     allergies_consentement_le: data?.allergies_consentement_le ?? null,
     aliments_evites: (data?.aliments_evites ?? []) as string[],
     cuisines_preferees: (data?.cuisines_preferees ?? []) as string[],
+    boucherie:
+      data?.boucherie_osm_id && data.boucherie_nom
+        ? { osm_id: data.boucherie_osm_id, nom: data.boucherie_nom, adresse: data.boucherie_adresse }
+        : null,
     magasin:
       data?.magasin_osm_id && data.magasin_nom && data.magasin_lat != null && data.magasin_lon != null
         ? {

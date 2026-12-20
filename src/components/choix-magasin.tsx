@@ -2,8 +2,9 @@
 
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState, useTransition } from "react";
-import { choisirMagasin } from "@/app/magasin/actions";
+import { choisirBoucherie, choisirMagasin } from "@/app/magasin/actions";
 import {
+  chercherBoucheries,
   chercherCommunes,
   chercherMagasins,
   codePostalDe,
@@ -16,7 +17,17 @@ type Point = { lat: number; lon: number; code_postal: string | null; libelle: st
 const formaterDistance = (km: number) =>
   km < 1 ? `${Math.round(km * 1000 / 10) * 10} m` : `${km.toLocaleString("fr-FR", { maximumFractionDigits: 1 })} km`;
 
-export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }) {
+export function ChoixMagasin({
+  magasinActuel,
+  regimeViande = null,
+  boucherieActuelle = null,
+}: {
+  magasinActuel: string | null;
+  regimeViande?: "halal" | "casher" | null;
+  boucherieActuelle?: string | null;
+}) {
+  const [boucheries, setBoucheries] = useState<MagasinTrouve[] | null>(null);
+  const [boucherieChoisie, setBoucherieChoisie] = useState<string | null>(boucherieActuelle);
   const router = useRouter();
   const [texte, setTexte] = useState("");
   const [communes, setCommunes] = useState<Commune[]>([]);
@@ -54,6 +65,13 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
     setErreur(null);
     setChargement("Recherche des magasins autour…");
     try {
+      // Boucheries en même temps, sans bloquer la liste des magasins.
+      if (regimeViande) {
+        setBoucheries(null);
+        chercherBoucheries(p.lat, p.lon, Math.max(km, 5), regimeViande)
+          .then((b) => setBoucheries(b.slice(0, 10)))
+          .catch(() => setBoucheries([]));
+      }
       const liste = await chercherMagasins(p.lat, p.lon, km);
       setMagasins(liste.slice(0, 60));
     } catch {
@@ -71,9 +89,11 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
     setErreur(null);
     setChargement("Localisation en cours…");
     navigator.geolocation.getCurrentPosition(
-      async ({ coords }) => {
-        const code = await codePostalDe(coords.latitude, coords.longitude);
-        chercherAutour({ lat: coords.latitude, lon: coords.longitude, code_postal: code, libelle: "ta position" });
+      ({ coords }) => {
+        const p = { lat: coords.latitude, lon: coords.longitude, code_postal: null, libelle: "ta position" };
+        chercherAutour(p);
+        // Le code postal arrive en parallèle : il ne retarde pas la recherche.
+        codePostalDe(p.lat, p.lon).then((code) => code && setPoint((actuel) => (actuel === null || actuel.lat !== p.lat ? actuel : { ...actuel, code_postal: code })));
       },
       (e) => {
         setChargement(null);
@@ -128,7 +148,20 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
         setErreur(resultat.erreur);
         setChoisi(null);
       } else {
-        router.push("/courses");
+        // Avec une boucherie à choisir, on reste sur la page.
+        if (!regimeViande) router.push("/courses");
+        else router.refresh();
+        setChoisi(null);
+      }
+    });
+
+  const choisirLaBoucherie = (b: MagasinTrouve | null) =>
+    demarrerChoix(async () => {
+      const resultat = await choisirBoucherie(b && { osm_id: b.osm_id, nom: b.nom, adresse: b.adresse });
+      if (resultat.erreur) setErreur(resultat.erreur);
+      else {
+        setBoucherieChoisie(b?.osm_id ?? null);
+        router.refresh();
       }
     });
 
@@ -271,6 +304,46 @@ export function ChoixMagasin({ magasinActuel }: { magasinActuel: string | null }
               );
             })}
           </ul>
+          {regimeViande && (
+            <div className="mt-3 flex flex-col gap-2">
+              <h2 className="font-titre text-xl font-semibold">
+                Ta boucherie {regimeViande} <span className="font-sans text-sm font-normal text-gris">(facultatif)</span>
+              </h2>
+              <p className="text-sm text-gris">
+                La viande sera prévue là-bas, et le reste des courses dans ton magasin.
+              </p>
+              {boucheries === null ? (
+                <p role="status" className="text-sm text-gris">Recherche des boucheries {regimeViande}…</p>
+              ) : boucheries.length === 0 ? (
+                <p className="text-sm text-gris">Aucune boucherie {regimeViande} connue dans ce coin.</p>
+              ) : (
+                <ul className="flex flex-col gap-2">
+                  {boucheries.map((b) => {
+                    const actuelle = boucherieChoisie === b.osm_id;
+                    return (
+                      <li key={b.osm_id} className="flex items-center justify-between gap-3 rounded-carte border border-trait bg-carte p-4">
+                        <div className="min-w-0">
+                          <p className="font-semibold">{b.nom}</p>
+                          <p className="text-sm text-gris">
+                            {formaterDistance(b.distance_km)}
+                            {b.adresse ? ` · ${b.adresse}` : ""}
+                          </p>
+                        </div>
+                        <button
+                          type="button"
+                          disabled={choixEnCours}
+                          onClick={() => choisirLaBoucherie(actuelle ? null : b)}
+                          className="min-h-11 shrink-0 rounded-full border border-sauge px-4 text-sm font-semibold text-sauge-fonce hover:bg-sauge-clair disabled:opacity-60"
+                        >
+                          {actuelle ? "Retirer" : "Choisir"}
+                        </button>
+                      </li>
+                    );
+                  })}
+                </ul>
+              )}
+            </div>
+          )}
           <p className="text-xs text-gris">
             Données © les contributeurs d&apos;
             <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener noreferrer" className="underline">

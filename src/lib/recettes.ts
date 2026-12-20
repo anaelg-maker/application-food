@@ -4,6 +4,7 @@ import { allergenesDeLaRecette, contientAliment, type Allergene } from "./allerg
 import type { Difficulte, Objectif, Regime, Restriction, TypeRepas } from "./libelles";
 import { createClient } from "@supabase/supabase-js";
 import { unstable_cache } from "next/cache";
+import { adapterRecette, compatible, type Substitution } from "./regimes";
 import { cache } from "react";
 import { supabaseEstConfigure, supabaseKey, supabaseUrl } from "./supabase/config";
 
@@ -40,6 +41,7 @@ export type Recette = {
   image_credit?: string | null;
   image_source_url?: string | null;
   ingredients: IngredientRecette[];
+  substitutions?: Substitution[];
 };
 
 export type Filtres = {
@@ -82,7 +84,7 @@ async function lireRecettesDansLaBase(): Promise<Recette[]> {
   const { data, error } = await supabase
     .from("recettes")
     .select(
-      "slug, titre, description, origine, difficulte, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, image_credit, image_source_url, credit_source, credit_source_url, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
+      "slug, titre, description, origine, difficulte, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees, substitutions, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, image_credit, image_source_url, credit_source, credit_source_url, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
     )
     .order("cree_le", { ascending: false });
 
@@ -126,7 +128,10 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
   const recettes = await toutesLesRecettes();
   const recherche = filtres.recherche ? sansAccents(filtres.recherche.trim()) : "";
 
-  return recettes.filter((r) => {
+  const restrictions = filtres.restrictions ?? [];
+  return recettes
+    .map((origine) => ({ origine, r: adapterRecette(origine, restrictions).recette }))
+    .filter(({ origine, r }) => {
     if (recherche) {
       const texte = sansAccents(
         [r.titre, r.description, r.origine, ...r.ingredients.map((i) => i.nom)].join(" "),
@@ -138,7 +143,7 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
     if (filtres.difficulte && r.difficulte !== filtres.difficulte) return false;
     if (filtres.origine && r.origine !== filtres.origine) return false;
     if (filtres.prixMax && r.cout_par_portion_euros > filtres.prixMax) return false;
-    if (filtres.restrictions?.some((regime) => !r.regimes.includes(regime))) return false;
+    if (!compatible(origine, r, restrictions)) return false;
     if (filtres.objectif && !r.regimes.includes(filtres.objectif)) return false;
     if (filtres.allergies?.length) {
       const presents = allergenesDeLaRecette(r.ingredients);
@@ -146,7 +151,9 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
     }
     if (filtres.alimentsEvites?.some((aliment) => contientAliment(r.ingredients, aliment))) return false;
     return true;
-  }).sort((a, b) => {
+  })
+    .map(({ r }) => r)
+    .sort((a, b) => {
     // Les cuisines préférées passent en premier, sans rien cacher.
     const pref = filtres.cuisinesPreferees ?? [];
     return Number(pref.includes(b.origine)) - Number(pref.includes(a.origine));

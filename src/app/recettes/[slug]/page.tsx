@@ -11,6 +11,7 @@ import { profilConnecte } from "@/lib/profil";
 import { ALLERGENES, allergenesDeLaRecette } from "@/lib/allergenes";
 import { formaterQuantite } from "@/lib/courses";
 import { trouverRecette } from "@/lib/recettes";
+import { adapterRecette, compatible } from "@/lib/regimes";
 import { maSemaine } from "@/lib/semaine";
 
 export async function generateMetadata({ params }: PageProps<"/recettes/[slug]">): Promise<Metadata> {
@@ -20,10 +21,13 @@ export async function generateMetadata({ params }: PageProps<"/recettes/[slug]">
 
 
 export default async function PageRecette({ params }: PageProps<"/recettes/[slug]">) {
-  const recette = await trouverRecette((await params).slug);
-  if (!recette) notFound();
+  const origine = await trouverRecette((await params).slug);
+  if (!origine) notFound();
 
   const profil = await profilConnecte();
+  const restrictions = profil?.regimes ?? [];
+  const { recette, remplacements } = adapterRecette(origine, restrictions);
+  const incompatibles = restrictions.filter((r) => !compatible(origine, recette, [r]));
   const [semaine, favoris, faites, note, moyennes] = profil
     ? await Promise.all([
         maSemaine(profil.id),
@@ -172,6 +176,20 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
               : "Par portion, valeurs estimées."}
           </p>
         </section>
+      )}
+
+      {remplacements.length > 0 && (
+        <p role="status" className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+          <strong>Version adaptée à ton régime</strong> :{" "}
+          {remplacements.map((r) => `${r.remplace.toLowerCase()} remplacé par ${r.par.toLowerCase()}`).join(", ")}.
+        </p>
+      )}
+
+      {incompatibles.length > 0 && (
+        <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm font-medium text-terracotta">
+          Attention : cette recette n&apos;est pas {incompatibles.map((r) => REGIMES[r].toLowerCase()).join(" ni ")}, comme
+          indiqué dans ton profil.
+        </p>
       )}
 
       {alerte.length > 0 && (

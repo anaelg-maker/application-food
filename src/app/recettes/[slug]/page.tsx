@@ -6,6 +6,7 @@ import { DIFFICULTES, REGIMES, formaterDuree, formaterPrix, libelleOrigine } fro
 import { ajouterALaSemaine, retirerDeLaSemaine } from "@/app/semaine/actions";
 import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { profilConnecte } from "@/lib/profil";
+import { ALLERGENES, allergenesDeLaRecette } from "@/lib/allergenes";
 import { formaterQuantite } from "@/lib/courses";
 import { trouverRecette } from "@/lib/recettes";
 import { maSemaine } from "@/lib/semaine";
@@ -23,6 +24,8 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
   const profil = await profilConnecte();
   const semaine = profil ? await maSemaine(profil.id) : [];
   const dansLaSemaine = semaine.some((s) => s.recette.slug === recette.slug);
+  const allergenes = allergenesDeLaRecette(recette.ingredients);
+  const alerte = allergenes.filter((a) => profil?.allergies.includes(a));
 
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -119,6 +122,35 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         </form>
       </header>
 
+      {recette.kcal_par_portion != null && (
+        <section aria-label="Valeurs nutritionnelles" className="rounded-carte border border-trait bg-carte p-4">
+          <dl className="grid grid-cols-4 gap-2 text-center">
+            {[
+              ["Calories", `${recette.kcal_par_portion}`, "kcal"],
+              ["Protéines", recette.proteines_g, "g"],
+              ["Glucides", recette.glucides_g, "g"],
+              ["Lipides", recette.lipides_g, "g"],
+            ].map(([libelle, valeur, unite]) => (
+              <div key={libelle as string}>
+                <dt className="text-xs text-gris">{libelle}</dt>
+                <dd className="font-titre text-xl font-semibold">
+                  {valeur == null ? "–" : `${Number(valeur).toLocaleString("fr-FR")}`}
+                  <span className="ml-0.5 font-sans text-xs font-normal text-gris">{unite}</span>
+                </dd>
+              </div>
+            ))}
+          </dl>
+          <p className="mt-2 text-center text-xs text-gris">Par portion, valeurs estimées.</p>
+        </section>
+      )}
+
+      {alerte.length > 0 && (
+        <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm font-medium text-terracotta">
+          Attention : cette recette contient {alerte.map((a) => ALLERGENES[a].toLowerCase()).join(", ")}, indiqué
+          dans tes allergies.
+        </p>
+      )}
+
       <section className="rounded-carte border border-trait bg-carte p-5">
         <h2 className="font-titre text-xl font-semibold">
           Ingrédients <span className="font-sans text-base font-normal text-gris">pour {recette.portions} pers.</span>
@@ -134,6 +166,12 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             </li>
           ))}
         </ul>
+        {allergenes.length > 0 && (
+          <p className="mt-3 text-sm text-gris">
+            Allergènes repérés : {allergenes.map((a) => ALLERGENES[a].toLowerCase()).join(", ")}. Vérifie toujours
+            les étiquettes des produits.
+          </p>
+        )}
       </section>
 
       <section>

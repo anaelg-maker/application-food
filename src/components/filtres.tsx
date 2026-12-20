@@ -2,7 +2,7 @@
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useTransition } from "react";
-import { DIFFICULTES, libelleOrigine } from "@/lib/libelles";
+import { DIFFICULTES, TYPES_REPAS, libelleOrigine } from "@/lib/libelles";
 import { IconeLoupe } from "./icones";
 
 const TEMPS = [15, 30, 45];
@@ -48,7 +48,7 @@ export function Filtres({ origines }: { origines: string[] }) {
     demarrer(() => router.replace(requete ? `${chemin}?${requete}` : chemin, { scroll: false }));
   };
 
-  const nbFiltres = ["temps", "difficulte", "origine", "prix"].filter((c) => params.has(c)).length;
+  const nbFiltres = ["repas", "temps", "difficulte", "origine", "prix"].filter((c) => params.has(c)).length;
 
   return (
     <div className="flex flex-col gap-3" aria-busy={enCours}>
@@ -76,6 +76,14 @@ export function Filtres({ origines }: { origines: string[] }) {
           onChange={(e) => e.currentTarget.value === "" && params.has("q") && changer("q", null)}
         />
       </form>
+
+      <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label="Type de repas">
+        {Object.entries(TYPES_REPAS).map(([cle, libelle]) => (
+          <Puce key={cle} actif={params.get("repas") === cle} onClick={() => changer("repas", cle)}>
+            {libelle}
+          </Puce>
+        ))}
+      </div>
 
       <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1">
         {TEMPS.map((t) => (

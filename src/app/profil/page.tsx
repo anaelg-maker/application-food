@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { deconnecter, enregistrerProfil, supprimerCompte } from "@/app/compte/actions";
 import { Champ, Formulaire } from "@/components/formulaire";
-import { OBJECTIFS, REGIMES, RESTRICTIONS } from "@/lib/libelles";
+import { ALLERGENES, LISTE_ALLERGENES } from "@/lib/allergenes";
+import { OBJECTIFS, ORIGINES, REGIMES, RESTRICTIONS } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
 
 export const metadata: Metadata = { title: "Mon profil" };
@@ -38,7 +39,7 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
         </h1>
         <p className="mt-1 text-gris">
           {bienvenue
-            ? "Deux questions et on te propose des recettes qui te ressemblent."
+            ? "Quelques choix rapides, et on te propose des recettes qui te ressemblent. Tout se modifie plus tard."
             : "Ces choix filtrent les recettes qu'on te propose."}
         </p>
       </div>
@@ -101,6 +102,87 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
               </label>
             ))}
           </div>
+        </fieldset>
+
+        <fieldset className="flex flex-col gap-3">
+          <legend className="text-sm font-medium">Allergies et intolérances</legend>
+          <p className="-mt-1 text-sm text-gris">Les recettes qui en contiennent ne te seront pas proposées.</p>
+          <div className="flex flex-wrap gap-2">
+            {LISTE_ALLERGENES.map((a) => (
+              <label key={a} className="cursor-pointer">
+                <input
+                  type="checkbox"
+                  name="allergies"
+                  value={a}
+                  defaultChecked={profil.allergies.includes(a)}
+                  className="peer sr-only"
+                />
+                <span className="inline-flex min-h-11 items-center rounded-full border border-trait bg-carte px-4 text-sm font-medium peer-checked:border-sauge peer-checked:bg-sauge peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sauge">
+                  {ALLERGENES[a]}
+                </span>
+              </label>
+            ))}
+          </div>
+          <label className="flex cursor-pointer items-start gap-3 rounded-xl bg-creme-fonce/60 p-3 text-sm">
+            <input
+              type="checkbox"
+              name="consentement_allergies"
+              value="oui"
+              defaultChecked={Boolean(profil.allergies_consentement_le)}
+              className="mt-0.5 size-5 shrink-0 accent-sauge"
+            />
+            <span>
+              J&apos;accepte que mes allergies et intolérances soient enregistrées pour filtrer mes recettes.
+              Personne d&apos;autre ne les voit, et je peux les retirer à tout moment en décochant cette case.
+            </span>
+          </label>
+          <p className="text-xs text-gris">
+            Les allergènes sont repérés à partir des ingrédients : vérifie toujours les étiquettes des produits.
+          </p>
+        </fieldset>
+
+        <fieldset className="flex flex-col gap-3">
+          <legend className="text-sm font-medium">Tes goûts</legend>
+          <div className="flex flex-col gap-1.5">
+            <label htmlFor="champ-aliments_evites" className="text-sm">
+              Ce que tu n&apos;aimes pas
+            </label>
+            <input
+              id="champ-aliments_evites"
+              name="aliments_evites"
+              defaultValue={profil.aliments_evites.join(", ")}
+              placeholder="ex. coriandre, champignons, olives"
+              maxLength={600}
+              aria-describedby="aide-aliments_evites"
+              className="h-12 rounded-xl border border-trait bg-carte px-4 text-base focus:border-sauge"
+            />
+            <p id="aide-aliments_evites" className="text-sm text-gris">
+              Sépare par des virgules. Les recettes avec ces ingrédients seront cachées.
+            </p>
+          </div>
+          <details className="group" open={profil.cuisines_preferees.length > 0}>
+            <summary className="min-h-11 cursor-pointer content-center text-sm">
+              Tes cuisines préférées <span className="text-gris">(facultatif, elles passeront en premier)</span>
+            </summary>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {Object.entries(ORIGINES)
+              .sort((a, b) => a[1].localeCompare(b[1], "fr"))
+              .map(([cle, libelle]) => (
+                <label key={cle} className="cursor-pointer">
+                  <input
+                    type="checkbox"
+                    name="cuisines"
+                    value={cle}
+                    defaultChecked={profil.cuisines_preferees.includes(cle)}
+                    className="peer sr-only"
+                  />
+                  <span className="inline-flex min-h-11 items-center rounded-full border border-trait bg-carte px-4 text-sm font-medium peer-checked:border-sauge peer-checked:bg-sauge peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sauge">
+                    {libelle}
+                  </span>
+                </label>
+              ))}
+          </div>
+          </details>
         </fieldset>
 
         <div className="grid grid-cols-2 gap-4">

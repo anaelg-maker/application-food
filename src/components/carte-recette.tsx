@@ -37,6 +37,13 @@ export function CarteRecette({ recette }: { recette: Recette }) {
             <IconeToque />
             {DIFFICULTES[recette.difficulte]}
           </li>
+          {recette.kcal_par_portion != null &&
+            (recette.regimes.includes("prise_de_masse") || recette.regimes.includes("leger")) && (
+              <li>
+                {recette.kcal_par_portion} kcal
+                {recette.proteines_g != null && ` · ${recette.proteines_g.toLocaleString("fr-FR")} g prot.`}
+              </li>
+            )}
           <li className="font-medium text-terracotta">
             {formaterPrix(recette.cout_par_portion_euros)} / pers.
           </li>

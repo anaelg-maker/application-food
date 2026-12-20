@@ -3,7 +3,8 @@
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
-import { OBJECTIFS, RESTRICTIONS, type Objectif, type Restriction } from "@/lib/libelles";
+import { LISTE_ALLERGENES, type Allergene } from "@/lib/allergenes";
+import { OBJECTIFS, ORIGINES, RESTRICTIONS, type Objectif, type Restriction } from "@/lib/libelles";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
 import { creerClientServeur } from "@/lib/supabase/server";
 
@@ -109,10 +110,35 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
       erreur: "Pour enregistrer ton régime, coche la case d'accord juste en dessous. Sinon, décoche les régimes.",
     };
   }
+  const allergies = form
+    .getAll("allergies")
+    .map(String)
+    .filter((a): a is Allergene => (LISTE_ALLERGENES as string[]).includes(a));
+  const consentementAllergies = form.get("consentement_allergies") === "oui";
+  if (allergies.length > 0 && !consentementAllergies) {
+    return {
+      erreur:
+        "Pour enregistrer tes allergies, coche la case d'accord juste en dessous. Sinon, décoche les allergies.",
+    };
+  }
+  const alimentsEvites = [
+    ...new Set(
+      String(form.get("aliments_evites") ?? "")
+        .split(/[,;\n]/)
+        .map((a) => a.trim().slice(0, 40))
+        .filter((a) => a.length > 1),
+    ),
+  ].slice(0, 30);
+  const cuisinesPreferees = form
+    .getAll("cuisines")
+    .map(String)
+    .filter((c) => c in ORIGINES)
+    .slice(0, 20);
+
   // On garde la date du premier accord, lue en base (jamais envoyée par le navigateur).
   const { data: actuel } = await supabase
     .from("profils")
-    .select("regimes_consentement_le")
+    .select("regimes_consentement_le, allergies_consentement_le")
     .eq("id", auth.user.id)
     .maybeSingle();
 
@@ -128,6 +154,12 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
         ? (actuel?.regimes_consentement_le ?? new Date().toISOString())
         : null,
       objectif,
+      allergies: consentementAllergies ? allergies : [],
+      allergies_consentement_le: consentementAllergies
+        ? (actuel?.allergies_consentement_le ?? new Date().toISOString())
+        : null,
+      aliments_evites: alimentsEvites,
+      cuisines_preferees: cuisinesPreferees,
     })
     .select("id");
 

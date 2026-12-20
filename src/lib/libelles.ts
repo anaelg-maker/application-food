@@ -65,3 +65,14 @@ export const formaterPrix = (euros: number) =>
 
 export const formaterDuree = (minutes: number) =>
   minutes < 60 ? `${minutes} min` : `${Math.floor(minutes / 60)} h ${String(minutes % 60).padStart(2, "0")}`;
+
+export const TYPES_REPAS = {
+  petit_dejeuner: "Petit-déjeuner",
+  plat: "Plat",
+  gouter: "Goûter",
+  encas: "En-cas",
+  dessert: "Dessert",
+  boisson: "Boisson",
+} as const;
+
+export type TypeRepas = keyof typeof TYPES_REPAS;

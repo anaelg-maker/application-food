@@ -38,6 +38,13 @@ export default function PageConfidentialite() {
             recettes.
           </li>
           <li>
+            <strong>Tes allergies et intolérances</strong> : seulement si tu donnes ton accord avec la case prévue,
+            car ce sont des données de santé. On ne s&apos;en sert que pour écarter les recettes qui en contiennent.
+          </li>
+          <li>
+            <strong>Tes goûts</strong> (aliments évités, cuisines préférées) : pour trier tes recettes.
+          </li>
+          <li>
             <strong>Ton objectif</strong> (prise de masse, léger) : pour trier les recettes.
           </li>
           <li>
@@ -72,7 +79,7 @@ export default function PageConfidentialite() {
       <section className="flex flex-col gap-2">
         <h2>Tes droits</h2>
         <ul className="flex flex-col gap-1.5">
-          <li>Retirer ton accord pour le régime : décoche la case dans ton profil, le régime est effacé.</li>
+          <li>Retirer ton accord pour le régime ou les allergies : décoche la case dans ton profil, ils sont effacés.</li>
           <li>Modifier tes informations : depuis ton profil.</li>
           <li>Supprimer ton compte et toutes tes données : en bas de ton profil.</li>
           <li>

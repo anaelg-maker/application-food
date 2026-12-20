@@ -1,8 +1,9 @@
 import Link from "next/link";
+import { ALLERGENES } from "@/lib/allergenes";
 import { Suspense } from "react";
 import { CarteRecette } from "@/components/carte-recette";
 import { Filtres } from "@/components/filtres";
-import { DIFFICULTES, REGIMES, type Difficulte } from "@/lib/libelles";
+import { DIFFICULTES, REGIMES, TYPES_REPAS, type Difficulte, type TypeRepas } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
 import { chercherRecettes, origineDisponibles } from "@/lib/recettes";
 
@@ -21,16 +22,25 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
   // Le régime et l'objectif du profil filtrent le feed automatiquement.
   const restrictions = profil?.regimes ?? [];
   const objectif = profil?.objectif ?? null;
-  const adaptations = [...restrictions, ...(objectif ? [objectif] : [])];
+  const adaptations = [
+    ...restrictions.map((r) => REGIMES[r]),
+    ...(objectif ? [REGIMES[objectif]] : []),
+    ...(profil?.allergies ?? []).map((a) => `sans ${ALLERGENES[a].toLowerCase()}`),
+    ...(profil?.aliments_evites ?? []).map((a) => `sans ${a.toLowerCase()}`),
+  ];
 
   const recettes = await chercherRecettes({
     recherche: lire("q"),
+    typeRepas: (lire("repas") ?? "") in TYPES_REPAS ? (lire("repas") as TypeRepas) : undefined,
     tempsMax: nombreOuRien(lire("temps")),
     difficulte: difficulte && difficulte in DIFFICULTES ? (difficulte as Difficulte) : undefined,
     origine: lire("origine"),
     prixMax: nombreOuRien(lire("prix")),
     restrictions,
     objectif,
+    allergies: profil?.allergies,
+    alimentsEvites: profil?.aliments_evites,
+    cuisinesPreferees: profil?.cuisines_preferees,
   });
 
   return (
@@ -54,7 +64,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
 
       {adaptations.length > 0 && (
         <p className="text-sm text-gris">
-          Adapté à ton profil : {adaptations.map((r) => REGIMES[r]).join(", ")}.{" "}
+          Adapté à ton profil : {adaptations.join(", ")}.{" "}
           <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
             Modifier
           </Link>

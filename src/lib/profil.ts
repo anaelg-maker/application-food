@@ -1,5 +1,6 @@
 import "server-only";
 import { cache } from "react";
+import { LISTE_ALLERGENES, type Allergene } from "./allergenes";
 import { RESTRICTIONS, type Objectif, type Restriction } from "./libelles";
 import { supabaseEstConfigure } from "./supabase/config";
 import { creerClientServeur } from "./supabase/server";
@@ -15,6 +16,10 @@ export type Profil = {
   objectif: Objectif | null;
   code_postal: string | null;
   magasin: Magasin | null;
+  allergies: Allergene[];
+  allergies_consentement_le: string | null;
+  aliments_evites: string[];
+  cuisines_preferees: string[];
 };
 
 export type Magasin = {
@@ -39,7 +44,7 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
 
   const { data, error } = await supabase
     .from("profils")
-    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal, magasin_osm_id, magasin_nom, magasin_enseigne, magasin_adresse, magasin_lat, magasin_lon")
+    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal, magasin_osm_id, magasin_nom, magasin_enseigne, magasin_adresse, magasin_lat, magasin_lon, allergies, allergies_consentement_le, aliments_evites, cuisines_preferees")
     .eq("id", id)
     .maybeSingle();
   // Pas de ligne : le profil sera créé au premier enregistrement.
@@ -57,6 +62,12 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
     regimes_consentement_le: data?.regimes_consentement_le ?? null,
     objectif: (data?.objectif ?? null) as Objectif | null,
     code_postal: data?.code_postal ?? null,
+    allergies: ((data?.allergies ?? []) as string[]).filter((a): a is Allergene =>
+      (LISTE_ALLERGENES as string[]).includes(a),
+    ),
+    allergies_consentement_le: data?.allergies_consentement_le ?? null,
+    aliments_evites: (data?.aliments_evites ?? []) as string[],
+    cuisines_preferees: (data?.cuisines_preferees ?? []) as string[],
     magasin:
       data?.magasin_osm_id && data.magasin_nom && data.magasin_lat != null && data.magasin_lon != null
         ? {

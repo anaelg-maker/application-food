@@ -1,6 +1,7 @@
 import "server-only";
 import exemples from "../../data/recettes-exemple.json";
-import type { Difficulte, Objectif, Regime, Restriction } from "./libelles";
+import { allergenesDeLaRecette, contientAliment, type Allergene } from "./allergenes";
+import type { Difficulte, Objectif, Regime, Restriction, TypeRepas } from "./libelles";
 import { createClient } from "@supabase/supabase-js";
 import { unstable_cache } from "next/cache";
 import { cache } from "react";
@@ -20,6 +21,11 @@ export type Recette = {
   description: string;
   origine: string;
   difficulte: Difficulte;
+  type_repas: TypeRepas;
+  kcal_par_portion?: number | null;
+  proteines_g?: number | null;
+  glucides_g?: number | null;
+  lipides_g?: number | null;
   temps_preparation_min: number;
   temps_cuisson_min: number;
   temps_total_min: number;
@@ -37,15 +43,20 @@ export type Recette = {
 
 export type Filtres = {
   recherche?: string;
+  typeRepas?: TypeRepas;
   tempsMax?: number;
   difficulte?: Difficulte;
   origine?: string;
   prixMax?: number;
   restrictions?: Restriction[];
   objectif?: Objectif | null;
+  allergies?: Allergene[];
+  alimentsEvites?: string[];
+  cuisinesPreferees?: string[];
 };
 
-const recettesExemple: Recette[] = (exemples as Omit<Recette, "temps_total_min">[]).map((r) => ({
+const recettesExemple: Recette[] = (exemples as Omit<Recette, "temps_total_min" | "type_repas">[]).map((r) => ({
+  type_repas: "plat" as TypeRepas,
   ...r,
   temps_total_min: r.temps_preparation_min + r.temps_cuisson_min,
 }));
@@ -70,7 +81,7 @@ async function lireRecettesDansLaBase(): Promise<Recette[]> {
   const { data, error } = await supabase
     .from("recettes")
     .select(
-      "slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, image_credit, image_source_url, credit_source, credit_source_url, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
+      "slug, titre, description, origine, difficulte, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, temps_preparation_min, temps_cuisson_min, temps_total_min, portions, cout_par_portion_euros, regimes, etapes, image_url, image_credit, image_source_url, credit_source, credit_source_url, recette_ingredients(quantite, unite, precision, ordre, ingredients(nom, rayon))",
     )
     .order("cree_le", { ascending: false });
 
@@ -90,6 +101,9 @@ async function lireRecettesDansLaBase(): Promise<Recette[]> {
   return data.map(({ recette_ingredients, ...r }) => ({
     ...r,
     cout_par_portion_euros: Number(r.cout_par_portion_euros),
+    proteines_g: r.proteines_g == null ? null : Number(r.proteines_g),
+    glucides_g: r.glucides_g == null ? null : Number(r.glucides_g),
+    lipides_g: r.lipides_g == null ? null : Number(r.lipides_g),
     ingredients: ((recette_ingredients ?? []) as unknown as LigneIngredient[])
       .sort((a, b) => a.ordre - b.ordre)
       .map((ri) => ({
@@ -118,13 +132,23 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
       );
       if (!recherche.split(/\s+/).every((mot) => texte.includes(mot))) return false;
     }
+    if (filtres.typeRepas && r.type_repas !== filtres.typeRepas) return false;
     if (filtres.tempsMax && r.temps_total_min > filtres.tempsMax) return false;
     if (filtres.difficulte && r.difficulte !== filtres.difficulte) return false;
     if (filtres.origine && r.origine !== filtres.origine) return false;
     if (filtres.prixMax && r.cout_par_portion_euros > filtres.prixMax) return false;
     if (filtres.restrictions?.some((regime) => !r.regimes.includes(regime))) return false;
     if (filtres.objectif && !r.regimes.includes(filtres.objectif)) return false;
+    if (filtres.allergies?.length) {
+      const presents = allergenesDeLaRecette(r.ingredients);
+      if (filtres.allergies.some((a) => presents.includes(a))) return false;
+    }
+    if (filtres.alimentsEvites?.some((aliment) => contientAliment(r.ingredients, aliment))) return false;
     return true;
+  }).sort((a, b) => {
+    // Les cuisines préférées passent en premier, sans rien cacher.
+    const pref = filtres.cuisinesPreferees ?? [];
+    return Number(pref.includes(b.origine)) - Number(pref.includes(a.origine));
   });
 }
 

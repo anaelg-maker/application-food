@@ -14,6 +14,16 @@ export type Profil = {
   regimes_consentement_le: string | null;
   objectif: Objectif | null;
   code_postal: string | null;
+  magasin: Magasin | null;
+};
+
+export type Magasin = {
+  osm_id: string;
+  nom: string;
+  enseigne: string | null;
+  adresse: string | null;
+  lat: number;
+  lon: number;
 };
 
 // Renvoie le profil de la personne connectée, ou null si personne n'est connecté.
@@ -29,7 +39,7 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
 
   const { data, error } = await supabase
     .from("profils")
-    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal")
+    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal, magasin_osm_id, magasin_nom, magasin_enseigne, magasin_adresse, magasin_lat, magasin_lon")
     .eq("id", id)
     .maybeSingle();
   // Pas de ligne : le profil sera créé au premier enregistrement.
@@ -47,5 +57,16 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
     regimes_consentement_le: data?.regimes_consentement_le ?? null,
     objectif: (data?.objectif ?? null) as Objectif | null,
     code_postal: data?.code_postal ?? null,
+    magasin:
+      data?.magasin_osm_id && data.magasin_nom && data.magasin_lat != null && data.magasin_lon != null
+        ? {
+            osm_id: data.magasin_osm_id,
+            nom: data.magasin_nom,
+            enseigne: data.magasin_enseigne,
+            adresse: data.magasin_adresse,
+            lat: data.magasin_lat,
+            lon: data.magasin_lon,
+          }
+        : null,
   };
 });

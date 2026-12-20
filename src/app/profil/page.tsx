@@ -129,6 +129,19 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
         </div>
       </Formulaire>
 
+      <Link
+        href="/magasin"
+        className="flex items-center justify-between gap-3 rounded-carte border border-trait bg-carte p-4 hover:border-sauge"
+      >
+        <span className="min-w-0">
+          <span className="block text-sm font-medium">Mon magasin</span>
+          <span className="block truncate text-sm text-gris">{profil.magasin?.nom ?? "Pas encore choisi"}</span>
+        </span>
+        <span className="shrink-0 text-sm font-medium text-sauge underline underline-offset-4">
+          {profil.magasin ? "Changer" : "Choisir"}
+        </span>
+      </Link>
+
       <div className="flex items-center justify-between border-t border-trait pt-4 text-sm text-gris">
         <span>{profil.email}</span>
         <form action={deconnecter}>

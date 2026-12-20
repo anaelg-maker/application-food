@@ -50,6 +50,30 @@ export default async function PageCourses() {
         </p>
       </div>
 
+      {profil.magasin ? (
+        <Link
+          href="/magasin"
+          className="flex items-center justify-between gap-3 rounded-carte border border-trait bg-carte p-4 hover:border-sauge"
+        >
+          <span className="min-w-0">
+            <span className="block text-sm text-gris">Tes courses chez</span>
+            <span className="block truncate font-semibold">{profil.magasin.nom}</span>
+          </span>
+          <span className="shrink-0 text-sm font-medium text-sauge underline underline-offset-4">Changer</span>
+        </Link>
+      ) : (
+        <Link
+          href="/magasin"
+          className="flex items-center justify-between gap-3 rounded-carte border border-dashed border-sauge bg-sauge-clair/50 p-4"
+        >
+          <span>
+            <span className="block font-semibold text-sauge-fonce">Choisis ton magasin</span>
+            <span className="block text-sm text-gris">Pour préparer tes courses dans un magasin près de chez toi.</span>
+          </span>
+          <span aria-hidden="true" className="text-xl text-sauge-fonce">›</span>
+        </Link>
+      )}
+
       {rayons.length === 0 && auPlacard.length > 0 ? (
         <div className="rounded-carte border border-dashed border-trait p-8 text-center">
           <p className="font-titre text-xl">Tu as déjà tout ce qu&apos;il faut !</p>

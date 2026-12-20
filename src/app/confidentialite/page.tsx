@@ -40,6 +40,11 @@ export default function PageConfidentialite() {
           <li>
             <strong>Ton objectif</strong> (prise de masse, léger) : pour trier les recettes.
           </li>
+          <li>
+            <strong>Ton magasin et ton code postal</strong> : pour préparer tes courses dans le magasin que tu as
+            choisi. Ta position exacte n&apos;est jamais enregistrée : elle sert seulement, sur ton appareil, à
+            trouver les magasins proches (données OpenStreetMap et Base Adresse Nationale).
+          </li>
         </ul>
       </section>
 

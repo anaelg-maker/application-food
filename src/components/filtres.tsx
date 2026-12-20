@@ -109,6 +109,11 @@ export function Filtres({ origines }: { origines: string[] }) {
             </option>
           ))}
         </select>
+        {enCours && (
+          <span role="status" className="inline-flex min-h-11 shrink-0 items-center px-2 text-sm text-gris">
+            Un instant…
+          </span>
+        )}
         {nbFiltres > 0 && (
           <button
             type="button"

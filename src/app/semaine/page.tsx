@@ -8,6 +8,9 @@ import { profilConnecte } from "@/lib/profil";
 import { coutTotal, lundiDeLaSemaine, maSemaine } from "@/lib/semaine";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
 
+// Page propre à chaque personne : toujours calculée à la demande.
+export const dynamic = "force-dynamic";
+
 export const metadata: Metadata = { title: "Ma semaine" };
 
 const formaterJour = (iso: string) =>

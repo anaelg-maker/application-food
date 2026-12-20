@@ -2,9 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { ListeCourses } from "@/components/liste-courses";
 import { listeDeCourses } from "@/lib/courses";
+import { monPlacard } from "@/lib/placard";
 import { profilConnecte } from "@/lib/profil";
 import { lundiDeLaSemaine, maSemaine } from "@/lib/semaine";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
+
+// Page propre à chaque personne : toujours calculée à la demande.
+export const dynamic = "force-dynamic";
 
 export const metadata: Metadata = { title: "Mes courses" };
 
@@ -32,8 +36,8 @@ export default async function PageCourses() {
     );
   }
 
-  const semaine = await maSemaine(profil.id);
-  const rayons = listeDeCourses(semaine);
+  const [semaine, placard] = await Promise.all([maSemaine(profil.id), monPlacard(profil.id)]);
+  const { rayons, auPlacard } = listeDeCourses(semaine, placard);
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -46,7 +50,12 @@ export default async function PageCourses() {
         </p>
       </div>
 
-      {rayons.length === 0 ? (
+      {rayons.length === 0 && auPlacard.length > 0 ? (
+        <div className="rounded-carte border border-dashed border-trait p-8 text-center">
+          <p className="font-titre text-xl">Tu as déjà tout ce qu&apos;il faut !</p>
+          <p className="mt-1 text-gris">Tous les ingrédients de ta semaine sont dans ton placard.</p>
+        </div>
+      ) : rayons.length === 0 ? (
         <div className="rounded-carte border border-dashed border-trait p-8 text-center">
           <p className="font-titre text-xl">Rien à acheter pour l&apos;instant.</p>
           <p className="mt-1 text-gris">Ajoute des recettes à ta semaine et ta liste se fera toute seule.</p>
@@ -59,6 +68,16 @@ export default async function PageCourses() {
         </div>
       ) : (
         <ListeCourses rayons={rayons} semaine={lundiDeLaSemaine()} />
+      )}
+
+      {auPlacard.length > 0 && (
+        <section className="rounded-carte bg-creme-fonce/60 p-4">
+          <h2 className="text-sm font-medium">Déjà dans ton placard, pas besoin de l&apos;acheter</h2>
+          <p className="mt-1 text-sm text-gris">{auPlacard.map((a) => a.nom).join(", ")}.</p>
+          <Link href="/placard" className="mt-2 inline-flex min-h-11 items-center text-sm font-medium text-sauge underline underline-offset-4">
+            Gérer mon placard
+          </Link>
+        </section>
       )}
     </div>
   );

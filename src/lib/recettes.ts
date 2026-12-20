@@ -1,8 +1,10 @@
 import "server-only";
 import exemples from "../../data/recettes-exemple.json";
 import type { Difficulte, Objectif, Regime, Restriction } from "./libelles";
-import { supabaseEstConfigure } from "./supabase/config";
-import { creerClientServeur } from "./supabase/server";
+import { createClient } from "@supabase/supabase-js";
+import { unstable_cache } from "next/cache";
+import { cache } from "react";
+import { supabaseEstConfigure, supabaseKey, supabaseUrl } from "./supabase/config";
 
 export type IngredientRecette = {
   nom: string;
@@ -48,12 +50,23 @@ const recettesExemple: Recette[] = (exemples as Omit<Recette, "temps_total_min">
   temps_total_min: r.temps_preparation_min + r.temps_cuisson_min,
 }));
 
+// Les recettes sont publiques : on les garde en mémoire 5 minutes au lieu de
+// redemander la base à chaque clic. C'est ce qui rend la navigation rapide.
+const recettesEnCache = unstable_cache(lireRecettesDansLaBase, ["recettes"], {
+  revalidate: 300,
+  tags: ["recettes"],
+});
+
 // Récupère toutes les recettes publiées : depuis Supabase si branché,
 // sinon depuis le fichier d'exemple.
-async function toutesLesRecettes(): Promise<Recette[]> {
+const toutesLesRecettes = cache(async (): Promise<Recette[]> => {
   if (!supabaseEstConfigure) return recettesExemple;
+  return recettesEnCache();
+});
 
-  const supabase = await creerClientServeur();
+async function lireRecettesDansLaBase(): Promise<Recette[]> {
+  // Client sans session : les recettes sont les mêmes pour tout le monde.
+  const supabase = createClient(supabaseUrl, supabaseKey, { auth: { persistSession: false } });
   const { data, error } = await supabase
     .from("recettes")
     .select(
@@ -62,8 +75,8 @@ async function toutesLesRecettes(): Promise<Recette[]> {
     .order("cree_le", { ascending: false });
 
   if (error) {
-    console.error("Lecture des recettes impossible :", error.message);
-    return [];
+    // On lève l'erreur pour ne pas garder une liste vide en mémoire.
+    throw new Error(`Lecture des recettes impossible : ${error.message}`);
   }
 
   type LigneIngredient = {
@@ -128,4 +141,12 @@ export async function trouverRecette(slug: string): Promise<Recette | null> {
 export async function trouverRecettes(slugs: string[]): Promise<Map<string, Recette>> {
   const recettes = await toutesLesRecettes();
   return new Map(recettes.filter((r) => slugs.includes(r.slug)).map((r) => [r.slug, r]));
+}
+
+// Tous les ingrédients connus, pour proposer des noms quand on remplit son placard.
+export async function tousLesIngredients(): Promise<{ nom: string; rayon: string }[]> {
+  const recettes = await toutesLesRecettes();
+  const parNom = new Map<string, string>();
+  for (const r of recettes) for (const i of r.ingredients) parNom.set(i.nom, i.rayon);
+  return [...parNom].map(([nom, rayon]) => ({ nom, rayon })).sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 }

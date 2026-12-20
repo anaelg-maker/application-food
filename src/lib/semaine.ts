@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { trouverRecettes, type Recette } from "./recettes";
 import { supabaseEstConfigure } from "./supabase/config";
 import { creerClientServeur } from "./supabase/server";
@@ -17,7 +18,7 @@ export function lundiDeLaSemaine(date = new Date()): string {
   return jourMidi.toISOString().slice(0, 10);
 }
 
-export async function maSemaine(utilisateurId: string): Promise<RecetteDeLaSemaine[]> {
+export const maSemaine = cache(async (utilisateurId: string): Promise<RecetteDeLaSemaine[]> => {
   if (!supabaseEstConfigure) return [];
   const supabase = await creerClientServeur();
   const { data, error } = await supabase
@@ -35,7 +36,7 @@ export async function maSemaine(utilisateurId: string): Promise<RecetteDeLaSemai
     const recette = recettes.get(l.recette_slug);
     return recette ? [{ recette, portions: l.portions }] : [];
   });
-}
+});
 
 export const coutTotal = (liste: RecetteDeLaSemaine[]) =>
   liste.reduce((somme, { recette, portions }) => somme + recette.cout_par_portion_euros * portions, 0);

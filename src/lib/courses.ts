@@ -12,13 +12,24 @@ export type ArticleCourses = {
 export type RayonCourses = { rayon: string; libelle: string; articles: ArticleCourses[] };
 
 // Ordre de passage dans un magasin classique.
-const RAYONS: [string, string][] = [
+export const RAYONS: [string, string][] = [
   ["fruits_legumes", "Fruits et légumes"],
   ["boucherie", "Boucherie, poisson"],
   ["frais", "Frais"],
   ["epicerie", "Épicerie"],
   ["surgeles", "Surgelés"],
 ];
+
+export const ORDRE_RAYONS = RAYONS.map(([r]) => r);
+export const LIBELLES_RAYONS: Record<string, string> = Object.fromEntries(RAYONS);
+
+const normaliser = (nom: string) =>
+  nom
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .replace(/œ/gi, "oe")
+    .toLowerCase()
+    .trim();
 
 // Arrondit à une valeur pratique selon l'unité.
 function arrondir(quantite: number, unite: string | null) {
@@ -29,7 +40,12 @@ function arrondir(quantite: number, unite: string | null) {
 
 // Additionne les ingrédients de toutes les recettes de la semaine,
 // en adaptant les quantités au nombre de portions choisi.
-export function listeDeCourses(semaine: RecetteDeLaSemaine[]): RayonCourses[] {
+// Les articles déjà au placard sont mis de côté.
+export function listeDeCourses(
+  semaine: RecetteDeLaSemaine[],
+  placard: string[] = [],
+): { rayons: RayonCourses[]; auPlacard: ArticleCourses[] } {
+  const dansLePlacard = new Set(placard.map(normaliser));
   const articles = new Map<string, ArticleCourses>();
 
   for (const { recette, portions } of semaine) {
@@ -55,13 +71,17 @@ export function listeDeCourses(semaine: RecetteDeLaSemaine[]): RayonCourses[] {
     }
   }
 
-  const tous = [...articles.values()].map((a) => ({
+  const arrondis = [...articles.values()].map((a) => ({
     ...a,
     quantite: a.quantite === null ? null : arrondir(a.quantite, a.unite),
   }));
+  const tous = arrondis.filter((a) => !dansLePlacard.has(normaliser(a.nom)));
+  const auPlacard = arrondis
+    .filter((a) => dansLePlacard.has(normaliser(a.nom)))
+    .sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 
   const connus = new Set(RAYONS.map(([r]) => r));
-  return [...RAYONS, ["autre", "Divers"] as [string, string]]
+  const rayons = [...RAYONS, ["autre", "Divers"] as [string, string]]
     .map(([rayon, libelle]) => ({
       rayon,
       libelle,
@@ -70,6 +90,7 @@ export function listeDeCourses(semaine: RecetteDeLaSemaine[]): RayonCourses[] {
         .sort((a, b) => a.nom.localeCompare(b.nom, "fr")),
     }))
     .filter((r) => r.articles.length > 0);
+  return { rayons, auPlacard };
 }
 
 export function formaterQuantite(quantite: number | null, unite: string | null) {

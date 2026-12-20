@@ -1,4 +1,5 @@
 import "server-only";
+import { cache } from "react";
 import { RESTRICTIONS, type Objectif, type Restriction } from "./libelles";
 import { supabaseEstConfigure } from "./supabase/config";
 import { creerClientServeur } from "./supabase/server";
@@ -16,24 +17,27 @@ export type Profil = {
 };
 
 // Renvoie le profil de la personne connectée, ou null si personne n'est connecté.
-export async function profilConnecte(): Promise<Profil | null> {
+// cache() : lu une seule fois par affichage de page, même si plusieurs morceaux le demandent.
+export const profilConnecte = cache(async (): Promise<Profil | null> => {
   if (!supabaseEstConfigure) return null;
   const supabase = await creerClientServeur();
 
-  const { data: auth } = await supabase.auth.getUser();
-  if (!auth.user) return null;
+  // getClaims vérifie la session sur place, sans aller-retour vers le serveur d'authentification.
+  const { data: auth } = await supabase.auth.getClaims();
+  const id = auth?.claims?.sub;
+  if (!id) return null;
 
   const { data, error } = await supabase
     .from("profils")
     .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal")
-    .eq("id", auth.user.id)
+    .eq("id", id)
     .maybeSingle();
   // Pas de ligne : le profil sera créé au premier enregistrement.
   if (error) console.error("Lecture du profil impossible :", error.message);
 
   return {
-    id: auth.user.id,
-    email: auth.user.email ?? "",
+    id,
+    email: typeof auth.claims.email === "string" ? auth.claims.email : "",
     prenom: data?.prenom ?? null,
     nb_personnes: data?.nb_personnes ?? 1,
     budget_hebdo_euros: data?.budget_hebdo_euros == null ? null : Number(data.budget_hebdo_euros),
@@ -44,4 +48,4 @@ export async function profilConnecte(): Promise<Profil | null> {
     objectif: (data?.objectif ?? null) as Objectif | null,
     code_postal: data?.code_postal ?? null,
   };
-}
+});

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { IconeCoche, IconeCoeur, IconeEtoile, IconeHorloge, IconeRetour, IconeToque } from "@/components/icones";
-import { basculerFavori, direFaite, noter } from "@/app/recettes/avis-actions";
+import { basculerFavori, direFaite, noter, refaite } from "@/app/recettes/avis-actions";
 import { maNote, mesFavoris, mesRecettesFaites, notesMoyennes } from "@/lib/avis";
 import { DIFFICULTES, REGIMES, formaterDuree, libelleOrigine } from "@/lib/libelles";
 import { ajouterALaSemaine, retirerDeLaSemaine } from "@/app/semaine/actions";
@@ -222,7 +222,10 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         <h2 className="font-titre text-xl font-semibold">Ton avis</h2>
         {!estFaite ? (
           <div className="mt-2 flex flex-col gap-3">
-            <p className="text-gris">Les notes sont réservées à celles et ceux qui ont cuisiné la recette.</p>
+            <p className="text-gris">
+              Les notes sont réservées à celles et ceux qui ont cuisiné la recette. Les ingrédients utilisés seront
+              aussi déduits de ton placard.
+            </p>
             <form action={direFaite.bind(null, recette.slug)}>
               <BoutonEnvoi className="min-h-12 rounded-full border border-sauge px-6 font-semibold text-sauge-fonce hover:bg-sauge-clair">
                 Je l&apos;ai faite
@@ -246,6 +249,11 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
                 </form>
               ))}
             </div>
+            <form action={refaite.bind(null, recette.slug)}>
+              <BoutonEnvoi className="min-h-11 text-sm font-medium text-sauge underline-offset-4 hover:underline">
+                Je l&apos;ai refaite : déduire les ingrédients du placard
+              </BoutonEnvoi>
+            </form>
           </div>
         )}
       </section>

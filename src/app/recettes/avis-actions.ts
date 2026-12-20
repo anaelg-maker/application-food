@@ -2,7 +2,10 @@
 
 import { revalidatePath, updateTag } from "next/cache";
 import { redirect } from "next/navigation";
-import { profilConnecte } from "@/lib/profil";
+import { deduireDuPlacard } from "@/lib/placard-deduction";
+import { profilConnecte, type Profil } from "@/lib/profil";
+import { trouverRecette } from "@/lib/recettes";
+import { maSemaine } from "@/lib/semaine";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
 import { creerClientServeur } from "@/lib/supabase/server";
 
@@ -30,8 +33,29 @@ export async function basculerFavori(slug: string, estFavori: boolean) {
   rafraichir(slug);
 }
 
+// Enlève du placard les ingrédients utilisés, pour le nombre de portions cuisinées.
+async function consommer(profil: Profil, slug: string) {
+  const recette = await trouverRecette(slug);
+  if (!recette) return;
+  const dansLaSemaine = (await maSemaine(profil.id)).find((s) => s.recette.slug === slug);
+  const portions = dansLaSemaine?.portions ?? profil.nb_personnes ?? recette.portions;
+  const facteur = portions / recette.portions;
+  await deduireDuPlacard(
+    profil.id,
+    recette.ingredients.map((i) => ({ nom: i.nom, unite: i.unite, quantite: i.quantite === null ? null : i.quantite * facteur })),
+  );
+}
+
+// Recette déjà faite, cuisinée une nouvelle fois.
+export async function refaite(slug: string) {
+  const profil = await connecte(slug);
+  await consommer(profil, slug);
+  rafraichir(slug);
+}
+
 export async function direFaite(slug: string) {
   const profil = await connecte(slug);
+  await consommer(profil, slug);
   const supabase = await creerClientServeur();
   const { error } = await supabase
     .from("recettes_faites")

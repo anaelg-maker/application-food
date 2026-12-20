@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { ajouterAuPlacard, retirerDuPlacard } from "@/app/placard/actions";
+import { ajouterAuPlacard, changerQuantite, retirerDuPlacard } from "@/app/placard/actions";
 import { BoutonEnvoi } from "@/components/bouton-semaine";
-import { LIBELLES_RAYONS, ORDRE_RAYONS } from "@/lib/courses";
+import { LIBELLES_RAYONS, ORDRE_RAYONS, formaterQuantite } from "@/lib/courses";
+import { UNITES_PLACARD } from "@/lib/quantites";
 import { monPlacard, normaliserNom } from "@/lib/placard";
 import { profilConnecte } from "@/lib/profil";
 import { tousLesIngredients } from "@/lib/recettes";
@@ -31,6 +32,41 @@ const BASIQUES = [
   "Œufs",
 ];
 
+// Quantité facultative : vide = « j'en ai, sans savoir combien ».
+function ChampsQuantite({ cle, quantite = null, unite = null }: { cle: string; quantite?: number | null; unite?: string | null }) {
+  return (
+    <span className="flex min-w-0 flex-[1_1_9rem] gap-1">
+      <label className="sr-only" htmlFor={`q-${cle}`}>
+        Quantité (facultatif)
+      </label>
+      <input
+        id={`q-${cle}`}
+        name="quantite"
+        inputMode="decimal"
+        defaultValue={quantite ?? ""}
+        placeholder="Qté"
+        pattern="[0-9]+([.,][0-9]+)?"
+        className="h-12 w-20 min-w-0 flex-1 rounded-full border border-trait bg-carte px-4 text-base placeholder:text-gris focus:border-sauge"
+      />
+      <label className="sr-only" htmlFor={`u-${cle}`}>
+        Unité
+      </label>
+      <select
+        id={`u-${cle}`}
+        name="unite"
+        defaultValue={unite ?? "g"}
+        className="h-12 rounded-full border border-trait bg-carte px-3 text-base"
+      >
+        {UNITES_PLACARD.map((u) => (
+          <option key={u} value={u}>
+            {u}
+          </option>
+        ))}
+      </select>
+    </span>
+  );
+}
+
 export default async function PagePlacard() {
   const profil = await profilConnecte();
 
@@ -56,31 +92,31 @@ export default async function PagePlacard() {
   }
 
   const [placard, ingredients] = await Promise.all([monPlacard(profil.id), tousLesIngredients()]);
-  const dansLePlacard = new Set(placard.map(normaliserNom));
+  const dansLePlacard = new Set(placard.map((a) => normaliserNom(a.nom)));
   const rayonDe = new Map(ingredients.map((i) => [normaliserNom(i.nom), i.rayon]));
   const suggestions = BASIQUES.filter((b) => !dansLePlacard.has(normaliserNom(b))).slice(0, 8);
 
   const groupes = [...ORDRE_RAYONS, "autre"]
     .map((rayon) => ({
       rayon,
-      noms: placard.filter((nom) => {
-        const r = rayonDe.get(normaliserNom(nom));
+      articles: placard.filter((a) => {
+        const r = rayonDe.get(normaliserNom(a.nom));
         return rayon === "autre" ? !r || !ORDRE_RAYONS.includes(r) : r === rayon;
       }),
     }))
-    .filter((g) => g.noms.length > 0);
+    .filter((g) => g.articles.length > 0);
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
       <div>
         <h1 className="font-titre text-3xl font-semibold">Mon placard</h1>
         <p className="mt-1 text-gris">
-          Ce que tu as déjà chez toi sort de ta liste de courses. Quand tu n&apos;en as plus, appuie sur « Je n&apos;en ai
-          plus » : il reviendra dans tes prochaines courses.
+          Ce que tu as déjà chez toi sort de ta liste de courses. Indique les quantités si tu veux : ce que tu cuisines
+          s&apos;en déduit tout seul. Quand tu n&apos;en as plus, il revient dans tes prochaines courses.
         </p>
       </div>
 
-      <form action={ajouterAuPlacard.bind(null, null)} className="flex gap-2">
+      <form action={ajouterAuPlacard.bind(null, null)} className="flex flex-wrap gap-2">
         <label htmlFor="nouvel-ingredient" className="sr-only">
           Ajouter un ingrédient
         </label>
@@ -92,8 +128,9 @@ export default async function PagePlacard() {
           maxLength={80}
           autoComplete="off"
           placeholder="Riz, lentilles, curry…"
-          className="h-12 min-w-0 flex-1 rounded-full border border-trait bg-carte px-5 text-base placeholder:text-gris focus:border-sauge"
+          className="h-12 min-w-0 basis-full rounded-full border border-trait bg-carte px-5 text-base placeholder:text-gris focus:border-sauge"
         />
+        <ChampsQuantite cle="nouveau" />
         <datalist id="ingredients-connus">
           {ingredients
             .filter((i) => !dansLePlacard.has(normaliserNom(i.nom)))
@@ -139,18 +176,39 @@ export default async function PagePlacard() {
           <section key={g.rayon} className="rounded-carte border border-trait bg-carte p-4">
             <h2 className="font-titre text-lg font-semibold">{LIBELLES_RAYONS[g.rayon] ?? "Divers"}</h2>
             <ul className="mt-2 divide-y divide-trait">
-              {g.noms.map((nom) => (
-                <li key={nom} className="flex min-h-12 items-center justify-between gap-3 py-1">
-                  <span>{nom}</span>
-                  <form action={retirerDuPlacard.bind(null, nom)}>
-                    <BoutonEnvoi
-                      enCours="…"
-                      aria-label={`Je n'ai plus de ${nom}`}
-                      className="min-h-11 px-2 text-sm font-medium text-gris underline-offset-4 hover:underline"
-                    >
-                      Je n&apos;en ai plus
-                    </BoutonEnvoi>
-                  </form>
+              {g.articles.map((a) => (
+                <li key={a.nom} className="relative flex min-h-12 flex-wrap items-center gap-x-1 gap-y-1 py-1">
+                  <span className="mr-auto">
+                    {a.nom}
+                    {a.quantite !== null && (
+                      <span className="ml-2 font-medium text-sauge-fonce">{formaterQuantite(a.quantite, a.unite)}</span>
+                    )}
+                  </span>
+                  <div className="contents">
+                    <details className="order-last open:basis-full sm:order-none sm:open:basis-auto">
+                      <summary className="flex min-h-11 cursor-pointer list-none items-center px-2 text-sm font-medium text-sauge underline-offset-4 hover:underline">
+                        Quantité
+                      </summary>
+                      <form
+                        action={changerQuantite.bind(null, a.nom)}
+                        className="mb-2 flex gap-2 sm:absolute sm:right-4 sm:z-10 sm:w-80 sm:rounded-2xl sm:border sm:border-trait sm:bg-carte sm:p-3 sm:shadow-lg"
+                      >
+                        <ChampsQuantite cle={a.nom} quantite={a.quantite} unite={a.unite} />
+                        <BoutonEnvoi enCours="…" className="min-h-11 shrink-0 rounded-full bg-sauge px-4 text-sm font-semibold text-white">
+                          OK
+                        </BoutonEnvoi>
+                      </form>
+                    </details>
+                    <form action={retirerDuPlacard.bind(null, a.nom)}>
+                      <BoutonEnvoi
+                        enCours="…"
+                        aria-label={`Je n'ai plus de ${a.nom}`}
+                        className="min-h-11 px-2 text-sm font-medium text-gris underline-offset-4 hover:underline"
+                      >
+                        Je n&apos;en ai plus
+                      </BoutonEnvoi>
+                    </form>
+                  </div>
                 </li>
               ))}
             </ul>

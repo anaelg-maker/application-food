@@ -41,7 +41,7 @@ export function ListeCourses({ rayons, semaine }: { rayons: RayonCourses[]; sema
 
   const ranger = () =>
     demarrerRangement(async () => {
-      const n = await rangerAuPlacard(aRanger.map((a) => a.nom));
+      const n = await rangerAuPlacard(aRanger.map((a) => ({ nom: a.nom, quantite: a.quantite, unite: a.unite })));
       setMessage(
         n > 0
           ? `${n} article${n > 1 ? "s" : ""} d'épicerie rangé${n > 1 ? "s" : ""} dans ton placard.`
@@ -130,6 +130,9 @@ export function ListeCourses({ rayons, semaine }: { rayons: RayonCourses[]; sema
                       {a.nom}
                       {a.recettes.length > 1 && (
                         <span className="block text-xs text-gris">Pour {a.recettes.length} recettes</span>
+                      )}
+                      {a.dejaAuPlacard && (
+                        <span className="block text-xs text-sauge-fonce">Tu en as déjà {a.dejaAuPlacard} au placard</span>
                       )}
                     </span>
                     <span className={`shrink-0 text-sm ${coche ? "text-gris line-through" : "text-gris"}`}>

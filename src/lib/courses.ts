@@ -1,3 +1,5 @@
+import type { ArticlePlacard } from "./placard";
+import { soustraire } from "./quantites";
 import type { RecetteDeLaSemaine } from "./semaine";
 
 export type ArticleCourses = {
@@ -7,6 +9,8 @@ export type ArticleCourses = {
   quantite: number | null;
   unite: string | null;
   recettes: string[];
+  // Ce qu'il y a déjà au placard, quand il en manque encore un peu.
+  dejaAuPlacard?: string;
 };
 
 export type RayonCourses = { rayon: string; libelle: string; articles: ArticleCourses[] };
@@ -43,9 +47,9 @@ function arrondir(quantite: number, unite: string | null) {
 // Les articles déjà au placard sont mis de côté.
 export function listeDeCourses(
   semaine: RecetteDeLaSemaine[],
-  placard: string[] = [],
+  placard: ArticlePlacard[] = [],
 ): { rayons: RayonCourses[]; auPlacard: ArticleCourses[] } {
-  const dansLePlacard = new Set(placard.map(normaliser));
+  const stock = new Map(placard.map((p) => [normaliser(p.nom), p]));
   const articles = new Map<string, ArticleCourses>();
 
   for (const { recette, portions } of semaine) {
@@ -75,10 +79,23 @@ export function listeDeCourses(
     ...a,
     quantite: a.quantite === null ? null : arrondir(a.quantite, a.unite),
   }));
-  const tous = arrondis.filter((a) => !dansLePlacard.has(normaliser(a.nom)));
-  const auPlacard = arrondis
-    .filter((a) => dansLePlacard.has(normaliser(a.nom)))
-    .sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+  // Au placard : on n'achète que ce qui manque. Sans quantité connue, on considère qu'il y en a assez.
+  const tous: ArticleCourses[] = [];
+  const auPlacard: ArticleCourses[] = [];
+  for (const a of arrondis) {
+    const p = stock.get(normaliser(a.nom));
+    if (!p) {
+      tous.push(a);
+      continue;
+    }
+    const reste =
+      a.quantite === null || p.quantite === null
+        ? null
+        : soustraire({ quantite: a.quantite, unite: a.unite }, { quantite: p.quantite, unite: p.unite });
+    if (reste === null || reste <= 0) auPlacard.push(a);
+    else tous.push({ ...a, quantite: arrondir(reste, a.unite), dejaAuPlacard: formaterQuantite(p.quantite, p.unite) });
+  }
+  auPlacard.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 
   const connus = new Set(RAYONS.map(([r]) => r));
   const rayons = [...RAYONS, ["autre", "Divers"] as [string, string]]

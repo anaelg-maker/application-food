@@ -31,6 +31,7 @@ export type Difficulte = keyof typeof DIFFICULTES;
 
 export const ORIGINES: Record<string, string> = {
   afghane: "Afghane",
+  algerienne: "Algérienne",
   americaine: "Américaine",
   antillaise: "Antillaise",
   britannique: "Britannique",
@@ -42,6 +43,7 @@ export const ORIGINES: Record<string, string> = {
   grecque: "Grecque",
   hawaienne: "Hawaïenne",
   indienne: "Indienne",
+  indonesienne: "Indonésienne",
   italienne: "Italienne",
   japonaise: "Japonaise",
   libanaise: "Libanaise",
@@ -50,10 +52,14 @@ export const ORIGINES: Record<string, string> = {
   mediterraneenne: "Méditerranéenne",
   mexicaine: "Mexicaine",
   moyen_orientale: "Moyen-Orient",
+  philippine: "Philippine",
+  reunionnaise: "Réunionnaise",
   senegalaise: "Sénégalaise",
   texmex: "Tex-Mex",
   thailandaise: "Thaïlandaise",
+  tunisienne: "Tunisienne",
   turque: "Turque",
+  venezuelienne: "Vénézuélienne",
   vietnamienne: "Vietnamienne",
 };
 

@@ -6,6 +6,7 @@ import { DIFFICULTES, REGIMES, formaterDuree, formaterPrix, libelleOrigine } fro
 import { ajouterALaSemaine, retirerDeLaSemaine } from "@/app/semaine/actions";
 import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { profilConnecte } from "@/lib/profil";
+import { formaterQuantite } from "@/lib/courses";
 import { trouverRecette } from "@/lib/recettes";
 import { maSemaine } from "@/lib/semaine";
 
@@ -14,12 +15,6 @@ export async function generateMetadata({ params }: PageProps<"/recettes/[slug]">
   return { title: recette?.titre ?? "Recette introuvable" };
 }
 
-const formaterQuantite = (quantite: number | null, unite: string | null) => {
-  if (quantite === null) return unite ?? "";
-  const nombre = quantite.toLocaleString("fr-FR");
-  if (!unite || unite === "pièce") return nombre;
-  return `${nombre} ${unite}`;
-};
 
 export default async function PageRecette({ params }: PageProps<"/recettes/[slug]">) {
   const recette = await trouverRecette((await params).slug);

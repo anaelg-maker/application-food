@@ -8,7 +8,8 @@ Cette première version contient :
 - la **fiche recette** (ingrédients, étapes, régimes compatibles) ;
 - les **comptes** : inscription, connexion, profil (prénom, régime, budget de la semaine, nombre de personnes). Les régimes du profil filtrent automatiquement le feed ;
 - l'onglet **Semaine** : un bouton « Ajouter à ma semaine » sur chaque recette, le choix des portions et une jauge qui compare le coût estimé à ton budget ;
-- les onglets **Courses** et **Placard**, encore vides (prochaines étapes) ;
+- l'onglet **Courses** : la liste se fait toute seule à partir de la semaine, quantités adaptées aux portions, rangée par rayon, avec des cases à cocher et un bouton pour copier ou partager la liste ;
+- l'onglet **Placard**, encore vide (prochaine étape) ;
 - **10 recettes d'exemple**, en attendant les vraies.
 
 ## Lancer l'appli sur ton ordinateur

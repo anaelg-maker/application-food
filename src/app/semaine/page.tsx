@@ -164,9 +164,13 @@ export default async function PageSemaine() {
               </li>
             ))}
           </ul>
-          <p className="text-center text-sm text-gris">
-            Prix estimés d&apos;après le coût moyen des ingrédients. La liste de courses arrive bientôt.
-          </p>
+          <Link
+            href="/courses"
+            className="inline-flex min-h-12 items-center justify-center rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce"
+          >
+            Voir ma liste de courses
+          </Link>
+          <p className="text-center text-sm text-gris">Prix estimés d&apos;après le coût moyen des ingrédients.</p>
         </>
       )}
     </div>

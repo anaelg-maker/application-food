@@ -78,3 +78,9 @@ export const IconeRetour = ({ className = "size-5" }: Props) => (
     <path d="M15 5 8 12l7 7" />
   </svg>
 );
+
+export const IconeCoche = ({ className = "size-5" }: Props) => (
+  <svg {...base} className={className}>
+    <path d="m5 12.5 4.5 4.5L19 7.5" />
+  </svg>
+);

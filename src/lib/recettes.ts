@@ -121,3 +121,8 @@ export async function trouverRecette(slug: string): Promise<Recette | null> {
   const recettes = await toutesLesRecettes();
   return recettes.find((r) => r.slug === slug) ?? null;
 }
+
+export async function trouverRecettes(slugs: string[]): Promise<Map<string, Recette>> {
+  const recettes = await toutesLesRecettes();
+  return new Map(recettes.filter((r) => slugs.includes(r.slug)).map((r) => [r.slug, r]));
+}

@@ -67,8 +67,9 @@ export async function connecter(_: EtatFormulaire, form: FormData): Promise<Etat
   });
   if (error) return { erreur: traduire(error.message) };
 
+  const suite = String(form.get("suite") ?? "/");
   revalidatePath("/", "layout");
-  redirect("/");
+  redirect(suite.startsWith("/") && !suite.startsWith("//") ? suite : "/");
 }
 
 export async function deconnecter() {

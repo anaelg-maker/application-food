@@ -1,9 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { IconeHorloge, IconeRetour, IconeToque } from "@/components/icones";
+import { IconeCoche, IconeHorloge, IconeRetour, IconeToque } from "@/components/icones";
 import { DIFFICULTES, REGIMES, formaterDuree, formaterPrix, libelleOrigine } from "@/lib/libelles";
+import { ajouterALaSemaine, retirerDeLaSemaine } from "@/app/semaine/actions";
+import { BoutonEnvoi } from "@/components/bouton-semaine";
+import { profilConnecte } from "@/lib/profil";
 import { trouverRecette } from "@/lib/recettes";
+import { maSemaine } from "@/lib/semaine";
 
 export async function generateMetadata({ params }: PageProps<"/recettes/[slug]">): Promise<Metadata> {
   const recette = await trouverRecette((await params).slug);
@@ -20,6 +24,10 @@ const formaterQuantite = (quantite: number | null, unite: string | null) => {
 export default async function PageRecette({ params }: PageProps<"/recettes/[slug]">) {
   const recette = await trouverRecette((await params).slug);
   if (!recette) notFound();
+
+  const profil = await profilConnecte();
+  const semaine = profil ? await maSemaine(profil.id) : [];
+  const dansLaSemaine = semaine.some((s) => s.recette.slug === recette.slug);
 
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -54,6 +62,26 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             ))}
           </ul>
         )}
+        <form
+          action={(dansLaSemaine ? retirerDeLaSemaine : ajouterALaSemaine).bind(null, recette.slug)}
+          className="mt-1"
+        >
+          {dansLaSemaine ? (
+            <div className="flex flex-wrap items-center gap-3">
+              <span className="inline-flex min-h-12 items-center gap-2 rounded-full bg-sauge-clair px-5 font-semibold text-sauge-fonce">
+                <IconeCoche />
+                Dans ma semaine
+              </span>
+              <BoutonEnvoi className="min-h-11 text-sm font-medium text-gris underline-offset-4 hover:underline">
+                Retirer
+              </BoutonEnvoi>
+            </div>
+          ) : (
+            <BoutonEnvoi className="min-h-12 w-full rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce sm:w-auto">
+              Ajouter à ma semaine
+            </BoutonEnvoi>
+          )}
+        </form>
       </header>
 
       <section className="rounded-carte border border-trait bg-carte p-5">

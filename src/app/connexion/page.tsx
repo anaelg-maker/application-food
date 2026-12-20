@@ -7,7 +7,7 @@ import { Champ, Formulaire } from "@/components/formulaire";
 export const metadata: Metadata = { title: "Se connecter" };
 
 export default async function PageConnexion({ searchParams }: PageProps<"/connexion">) {
-  const { erreur } = await searchParams;
+  const { erreur, suite } = await searchParams;
   return (
     <div className="mx-auto flex max-w-sm flex-col gap-6">
       <div>
@@ -20,7 +20,13 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
           Ce lien n&apos;a pas pu ouvrir ta session. Ton compte est sans doute déjà activé : essaie de te connecter.
         </p>
       )}
+      {typeof suite === "string" && suite.startsWith("/recettes/") && (
+        <p className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+          Connecte-toi pour ajouter cette recette à ta semaine.
+        </p>
+      )}
       <Formulaire action={connecter} boutonTexte="Se connecter">
+        <input type="hidden" name="suite" value={typeof suite === "string" ? suite : "/"} />
         <Champ label="E-mail" name="email" type="email" autoComplete="email" required />
         <Champ label="Mot de passe" name="mot_de_passe" type="password" autoComplete="current-password" required />
       </Formulaire>

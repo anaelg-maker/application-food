@@ -7,7 +7,8 @@ Cette première version contient :
 - le **feed de recettes** avec recherche et filtres (temps, difficulté, prix, origine de la cuisine) ;
 - la **fiche recette** (ingrédients, étapes, régimes compatibles) ;
 - les **comptes** : inscription, connexion, profil (prénom, régime, budget de la semaine, nombre de personnes). Les régimes du profil filtrent automatiquement le feed ;
-- les onglets **Semaine**, **Courses** et **Placard**, encore vides (prochaines étapes) ;
+- l'onglet **Semaine** : un bouton « Ajouter à ma semaine » sur chaque recette, le choix des portions et une jauge qui compare le coût estimé à ton budget ;
+- les onglets **Courses** et **Placard**, encore vides (prochaines étapes) ;
 - **10 recettes d'exemple**, en attendant les vraies.
 
 ## Lancer l'appli sur ton ordinateur
@@ -27,7 +28,7 @@ Supabase est gratuit pour démarrer (offre Free), ce qui tient dans le budget de
 
 1. Crée un compte sur https://supabase.com puis un projet. **Choisis une région européenne** (Paris ou Francfort) : c'est important pour le RGPD.
 2. Dans le projet, ouvre **SQL Editor**, colle le contenu de `supabase/migrations/0001_schema_initial.sql` et clique sur **Run**. Cela crée les tables.
-3. Fais pareil avec `supabase/seed.sql` pour ajouter les 10 recettes d'exemple.
+3. Fais pareil avec `supabase/migrations/0002_semaine.sql` (l'onglet Semaine), puis avec `supabase/seed.sql` pour ajouter les 10 recettes d'exemple.
 4. Dans **Project Settings > API Keys**, copie l'URL du projet et la clé « publishable ».
 5. Copie le fichier `.env.example` en `.env.local` et colle ces deux valeurs dedans.
 6. Dans **Authentication > URL Configuration**, mets `http://localhost:3000` comme « Site URL », et ajoute `http://localhost:3000/**` dans « Redirect URLs » (tu ajouteras l'adresse en ligne plus tard).

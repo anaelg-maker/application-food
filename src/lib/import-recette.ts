@@ -37,7 +37,7 @@ export const SchemaRecette = z.object({
 
 export type RecetteImportee = z.infer<typeof SchemaRecette>;
 
-const CONSIGNES = `Tu lis une recette de cuisine (page web, vidéo TikTok/Instagram décrite par son texte, ou photo) et tu la remets au format de l'appli Hopanier, en français.
+const CONSIGNES = `Tu lis une recette de cuisine (page web, vidéo TikTok/Instagram décrite par son texte, ou photo) et tu la remets au format de l'appli Yummizy, en français.
 Règles :
 - Reprends seulement les ingrédients et les étapes, réécrits avec tes propres mots : ne recopie pas les phrases du créateur.
 - Quantités en nombres (0.5 plutôt que « un demi »). Si une quantité manque, estime-la raisonnablement.
@@ -82,7 +82,7 @@ export async function lirePage(brute: string): Promise<string> {
     reponse = await fetch(url, {
       redirect: "manual",
       signal: AbortSignal.timeout(10000),
-      headers: { "user-agent": "Mozilla/5.0 (compatible; HopanierBot/1.0)", "accept-language": "fr-FR,fr;q=0.9" },
+      headers: { "user-agent": "Mozilla/5.0 (compatible; YummizyBot/1.0)", "accept-language": "fr-FR,fr;q=0.9" },
     });
     const suite = reponse.headers.get("location");
     if (reponse.status >= 300 && reponse.status < 400 && suite) {

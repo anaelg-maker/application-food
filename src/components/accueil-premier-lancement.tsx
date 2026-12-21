@@ -66,7 +66,7 @@ export function AccueilPremierLancement() {
       illustration: <SymboleLogo className="size-28" />,
       titre: t("Avec {appli}, tout devient simple", { appli: NOM_APPLI }),
       liste: [
-        t("🍳 Des recettes faciles et rapides, pour ton régime"),
+        t("🍳 Des recettes faciles et rapides"),
         t("🛒 La liste de courses se fait toute seule"),
         t("💶 Ton budget est respecté"),
         t("🥫 Ton placard est géré : rien en double"),

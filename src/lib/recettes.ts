@@ -223,8 +223,10 @@ export async function tousLesIngredients(): Promise<{ nom: string; libelle: stri
 }
 
 // ---------- Créateurs (pages /createurs/<pseudo>, à mettre dans leur bio) ----------
-// Pseudo d'adresse : « @Toto.Cuistot » devient « toto.cuistot ».
-export const pseudoCreateur = (credit: string) => credit.trim().replace(/^@/, "").toLowerCase();
+// Pseudo d'adresse : « @Toto.Cuistot » devient « toto.cuistot ». Si le crédit cite
+// plusieurs comptes (« @a, inspirée de @b »), on garde le premier.
+export const pseudoCreateur = (credit: string) =>
+  (credit.match(/@?([\w.]+)/)?.[1] ?? credit.trim()).replace(/\.+$/, "").toLowerCase();
 
 export type Createur = { pseudo: string; nom: string; lien: string | null; nbRecettes: number };
 
@@ -248,13 +250,13 @@ export async function tousLesCreateurs(): Promise<Createur[]> {
     const pseudo = pseudoCreateur(r.credit_source);
     const deja = parPseudo.get(pseudo);
     if (deja) deja.nbRecettes++;
-    else parPseudo.set(pseudo, { pseudo, nom: r.credit_source.trim(), lien: lienProfil(r, pseudo), nbRecettes: 1 });
+    else parPseudo.set(pseudo, { pseudo, nom: `@${pseudo}`, lien: lienProfil(r, pseudo), nbRecettes: 1 });
   }
   return [...parPseudo.values()].sort((a, b) => b.nbRecettes - a.nbRecettes || a.pseudo.localeCompare(b.pseudo));
 }
 
 export async function recettesDuCreateur(pseudo: string): Promise<{ createur: Createur; recettes: Recette[] } | null> {
-  const cle = decodeURIComponent(pseudo).replace(/^@/, "").toLowerCase();
+  const cle = pseudoCreateur(decodeURIComponent(pseudo));
   const [createurs, recettes] = await Promise.all([tousLesCreateurs(), toutesLesRecettes()]);
   const createur = createurs.find((c) => c.pseudo === cle);
   if (!createur) return null;

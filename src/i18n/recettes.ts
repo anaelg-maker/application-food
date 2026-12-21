@@ -14,14 +14,15 @@ const TRADUCTIONS: Record<Langue, Record<string, TraductionRecette>> = { fr: {},
 // Remplace les textes d'une recette par leur traduction, quand elle existe.
 // Les noms d'ingrédients restent en français dans les données (ils servent pour les courses
 // et le placard) : ils sont traduits à l'affichage avec t().
-export function traduireRecette<R extends { slug: string; titre: string; description: string; etapes: string[] }>(
-  recette: R,
-  langue: Langue,
-): R {
+// etapes_fr garde les étapes en français : les gestes (« Voir le geste ») y sont repérés.
+export function traduireRecette<
+  R extends { slug: string; titre: string; description: string; etapes: string[]; etapes_fr?: string[] },
+>(recette: R, langue: Langue): R {
   const t = TRADUCTIONS[langue][recette.slug];
   if (!t) return recette;
   return {
     ...recette,
+    etapes_fr: recette.etapes,
     titre: t.titre,
     description: t.description || recette.description,
     etapes: t.etapes.length === recette.etapes.length ? t.etapes : recette.etapes,

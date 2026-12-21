@@ -38,6 +38,8 @@ export type Recette = {
   cout_par_portion_euros: number;
   regimes: Regime[];
   etapes: string[];
+  // Étapes d'origine en français, quand la recette est affichée dans une autre langue.
+  etapes_fr?: string[];
   image_url?: string | null;
   credit_source?: string | null;
   credit_source_url?: string | null;

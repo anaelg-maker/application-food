@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
+import { AccueilPremierLancement } from "@/components/accueil-premier-lancement";
 import { IconeProfil } from "@/components/icones";
 import { Logo } from "@/components/logo";
 import { NavigationBas, NavigationHaut } from "@/components/navigation";
@@ -64,6 +65,7 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
         <NavigationBas />
         <ServiceWorker />
         <OuvertureNotification />
+        <AccueilPremierLancement />
         </FournisseurLangue>
       </body>
     </html>

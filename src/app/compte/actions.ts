@@ -81,6 +81,49 @@ export async function connecter(_: EtatFormulaire, form: FormData): Promise<Etat
   redirect(suite.startsWith("/") && !suite.startsWith("//") ? suite : "/");
 }
 
+// Mot de passe oublié : Supabase envoie un e-mail avec un lien de réinitialisation.
+// Même réponse que le compte existe ou non, pour ne pas révéler qui est inscrit.
+export async function demanderNouveauMotDePasse(_: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {
+  if (!supabaseEstConfigure) return NON_CONFIGURE;
+  const email = String(form.get("email") ?? "").trim();
+  if (!email.includes("@")) return { erreur: tt("Indique l'e-mail de ton compte.") };
+
+  const origine = (await headers()).get("origin") ?? "";
+  const supabase = await creerClientServeur();
+  const { error } = await supabase.auth.resetPasswordForEmail(email, {
+    // Modèle d'e-mail par défaut. Le modèle conseillé (supabase/templates/reinitialisation.html)
+    // passe par /auth/confirm et marche aussi si le lien est ouvert sur un autre appareil.
+    redirectTo: `${origine}/auth/callback?suite=${encodeURIComponent("/mot-de-passe/nouveau")}`,
+  });
+  if (error?.message.includes("rate limit")) return { erreur: traduire(error.message) };
+  return {
+    message: tt("Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams."),
+  };
+}
+
+// Nouveau mot de passe, une fois le lien de l'e-mail ouvert (la session est alors ouverte).
+export async function choisirNouveauMotDePasse(_: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {
+  if (!supabaseEstConfigure) return NON_CONFIGURE;
+  const motDePasse = String(form.get("mot_de_passe") ?? "");
+  if (motDePasse.length < 8) return { erreur: tt("Le mot de passe doit faire au moins 8 caractères.") };
+  if (motDePasse !== String(form.get("confirmation") ?? "")) {
+    return { erreur: tt("Les deux mots de passe ne sont pas identiques.") };
+  }
+
+  const supabase = await creerClientServeur();
+  const { data: auth } = await supabase.auth.getUser();
+  if (!auth.user) return { erreur: tt("Ce lien a expiré. Redemande un e-mail depuis « Mot de passe oublié ».") };
+  const { error } = await supabase.auth.updateUser({ password: motDePasse });
+  if (error) {
+    if (error.message.includes("different from the old")) {
+      return { erreur: tt("Choisis un mot de passe différent de l'ancien.") };
+    }
+    return { erreur: traduire(error.message) };
+  }
+  revalidatePath("/", "layout");
+  redirect("/profil?mot_de_passe=1");
+}
+
 export async function deconnecter() {
   if (supabaseEstConfigure) {
     const supabase = await creerClientServeur();

@@ -11,7 +11,7 @@ import { titreTraduit, traducteur } from "@/i18n/serveur";
 export const generateMetadata = titreTraduit("Mon profil");
 
 export default async function PageProfil({ searchParams }: PageProps<"/profil">) {
-  const [profil, { bienvenue }, t] = await Promise.all([profilConnecte(), searchParams, traducteur()]);
+  const [profil, { bienvenue, mot_de_passe }, t] = await Promise.all([profilConnecte(), searchParams, traducteur()]);
 
   if (!profil) {
     return (
@@ -50,6 +50,12 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
             : t("Ces choix filtrent les recettes qu'on te propose.")}
         </p>
       </div>
+
+      {mot_de_passe && (
+        <p role="status" className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
+          {t("Ton nouveau mot de passe est enregistré.")}
+        </p>
+      )}
 
       <ChoixLangue />
 

@@ -12,7 +12,11 @@ export async function GET(request: NextRequest) {
   if (tokenHash && type) {
     const supabase = await creerClientServeur();
     const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type });
-    if (!error) return NextResponse.redirect(`${origin}/profil?bienvenue=1`);
+    if (!error) {
+      // Lien « Mot de passe oublié » : on va choisir le nouveau mot de passe.
+      const destination = type === "recovery" ? "/mot-de-passe/nouveau" : "/profil?bienvenue=1";
+      return NextResponse.redirect(`${origin}${destination}`);
+    }
   }
   return NextResponse.redirect(`${origin}/connexion?erreur=lien`);
 }

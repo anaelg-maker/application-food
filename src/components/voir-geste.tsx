@@ -1,0 +1,50 @@
+"use client";
+
+import { useState } from "react";
+import type { Geste } from "@/lib/gestes";
+
+// Bouton « Voir le geste » sous une étape : ouvre les conseils et la vidéo sur place.
+// La vidéo n'est chargée qu'à l'ouverture (rien n'est demandé à YouTube avant).
+export function VoirGeste({ geste }: { geste: Pick<Geste, "id" | "titre" | "conseils" | "youtube" | "fichier"> }) {
+  const [ouvert, setOuvert] = useState(false);
+  return (
+    <div className="mt-2">
+      <button
+        type="button"
+        onClick={() => setOuvert((o) => !o)}
+        aria-expanded={ouvert}
+        className="inline-flex min-h-9 items-center gap-2 rounded-full bg-sauge-clair px-4 text-sm font-semibold text-sauge-fonce hover:bg-trait"
+      >
+        <span aria-hidden>{ouvert ? "▾" : "▸"}</span>
+        {ouvert ? "Masquer le geste" : `Voir le geste : ${geste.titre.toLowerCase()}`}
+      </button>
+      {ouvert && (
+        <div className="mt-3 rounded-carte border border-trait bg-carte p-4">
+          {geste.fichier ? (
+            <video
+              src={geste.fichier}
+              controls
+              autoPlay
+              muted
+              loop
+              playsInline
+              className="mb-3 aspect-video w-full rounded-xl bg-black"
+            />
+          ) : geste.youtube ? (
+            <iframe
+              src={`https://www.youtube-nocookie.com/embed/${geste.youtube}?rel=0&playsinline=1`}
+              title={geste.titre}
+              allow="encrypted-media; picture-in-picture; fullscreen"
+              className="mb-3 aspect-video w-full rounded-xl bg-black"
+            />
+          ) : null}
+          <ul className="flex list-disc flex-col gap-1.5 pl-5 text-sm">
+            {geste.conseils.map((c) => (
+              <li key={c}>{c}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+}

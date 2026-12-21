@@ -5,7 +5,7 @@ import type { Geste } from "@/lib/gestes";
 
 // Bouton « Voir le geste » sous une étape : ouvre les conseils et la vidéo sur place.
 // La vidéo n'est chargée qu'à l'ouverture (rien n'est demandé à YouTube avant).
-export function VoirGeste({ geste }: { geste: Pick<Geste, "id" | "titre" | "conseils" | "youtube" | "fichier"> }) {
+export function VoirGeste({ geste }: { geste: Pick<Geste, "id" | "titre" | "conseils" | "youtube" | "auteur" | "fichier"> }) {
   const [ouvert, setOuvert] = useState(false);
   return (
     <div className="mt-2">
@@ -35,9 +35,22 @@ export function VoirGeste({ geste }: { geste: Pick<Geste, "id" | "titre" | "cons
               src={`https://www.youtube-nocookie.com/embed/${geste.youtube}?rel=0&playsinline=1`}
               title={geste.titre}
               allow="encrypted-media; picture-in-picture; fullscreen"
-              className="mb-3 aspect-video w-full rounded-xl bg-black"
+              className="aspect-video w-full rounded-xl bg-black"
             />
           ) : null}
+          {geste.youtube && (
+            <p className="mt-1.5 mb-3 text-xs text-gris">
+              Vidéo de {geste.auteur ?? "son auteur"}, sur{" "}
+              <a
+                href={`https://www.youtube.com/watch?v=${geste.youtube}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="underline"
+              >
+                YouTube
+              </a>
+            </p>
+          )}
           <ul className="flex list-disc flex-col gap-1.5 pl-5 text-sm">
             {geste.conseils.map((c) => (
               <li key={c}>{c}</li>

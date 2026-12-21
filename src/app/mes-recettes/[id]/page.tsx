@@ -75,7 +75,7 @@ export default async function PageRecettePerso({ params }: PageProps<"/mes-recet
               <div className="min-w-0 pt-1">
                 <p>{etape}</p>
                 {gestes[n].map((g) => (
-                  <VoirGeste key={g.id} geste={{ id: g.id, titre: g.titre, conseils: g.conseils, youtube: g.youtube, fichier: g.fichier }} />
+                  <VoirGeste key={g.id} geste={{ id: g.id, titre: g.titre, conseils: g.conseils, youtube: g.youtube, auteur: g.auteur, fichier: g.fichier }} />
                 ))}
               </div>
             </li>

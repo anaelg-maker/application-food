@@ -43,7 +43,7 @@ export async function inscrire(_: EtatFormulaire, form: FormData): Promise<EtatF
       data: { prenom },
       // Utilisé par le modèle d'e-mail par défaut. Le modèle conseillé dans le README
       // passe par /auth/confirm, qui marche aussi si on ouvre le lien dans un autre navigateur.
-      emailRedirectTo: `${origine}/auth/callback?suite=${encodeURIComponent("/profil?bienvenue=1")}`,
+      emailRedirectTo: `${origine}/auth/callback?suite=${encodeURIComponent("/bienvenue")}`,
     },
   });
   if (error) return { erreur: traduire(error.message) };
@@ -57,7 +57,7 @@ export async function inscrire(_: EtatFormulaire, form: FormData): Promise<EtatF
   if (!data.session) {
     return { message: `C'est presque fini : clique sur le lien envoyé à ${email} pour activer ton compte.` };
   }
-  redirect("/profil?bienvenue=1");
+  redirect("/bienvenue");
 }
 
 export async function connecter(_: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {
@@ -210,6 +210,7 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
         : null,
       aliments_evites: alimentsEvites,
       cuisines_preferees: cuisinesPreferees,
+      prefere_bio: form.get("bio") === "oui",
       langue: await langueActuelle(),
     })
     .select("id");
@@ -220,6 +221,14 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
   }
   revalidatePath("/", "layout");
   return { message: "C'est enregistré. Tes recettes sont maintenant adaptées." };
+}
+
+// Parcours de bienvenue après l'inscription : mêmes règles que le profil, puis on continue.
+export async function enregistrerParcours(etat: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {
+  const resultat = await enregistrerProfil(etat, form);
+  if (resultat.erreur) return resultat;
+  const suite = String(form.get("suite") ?? "/");
+  redirect(suite === "/magasin" ? "/magasin" : "/");
 }
 
 export async function supprimerCompte(_: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {

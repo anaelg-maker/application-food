@@ -10,7 +10,7 @@ import { useT } from "@/i18n/client";
 // Petit accueil en 3 écrans, montré une seule fois au premier lancement.
 const CLE = "yummizy-accueil-vu";
 // Pages où l'accueil gênerait (liens reçus par e-mail, pages légales).
-const PAGES_SANS_ACCUEIL = ["/auth", "/mot-de-passe", "/confidentialite", "/connexion", "/inscription"];
+const PAGES_SANS_ACCUEIL = ["/auth", "/mot-de-passe", "/confidentialite", "/connexion", "/inscription", "/bienvenue"];
 
 export function AccueilPremierLancement() {
   const t = useT();

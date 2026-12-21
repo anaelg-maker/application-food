@@ -14,7 +14,7 @@ export async function GET(request: NextRequest) {
     const { error } = await supabase.auth.verifyOtp({ token_hash: tokenHash, type });
     if (!error) {
       // Lien « Mot de passe oublié » : on va choisir le nouveau mot de passe.
-      const destination = type === "recovery" ? "/mot-de-passe/nouveau" : "/profil?bienvenue=1";
+      const destination = type === "recovery" ? "/mot-de-passe/nouveau" : "/bienvenue";
       return NextResponse.redirect(`${origin}${destination}`);
     }
   }

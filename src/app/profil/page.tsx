@@ -229,6 +229,19 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
             aide="À la maison."
           />
         </div>
+        <label className="flex cursor-pointer items-start gap-3 rounded-xl bg-pousse-clair/60 p-3 text-sm">
+          <input
+            type="checkbox"
+            name="bio"
+            value="oui"
+            defaultChecked={profil.prefere_bio}
+            className="mt-0.5 size-5 shrink-0 accent-sauge"
+          />
+          <span>
+            <span className="font-medium">{t("Je préfère le bio")}</span>
+            <span className="block text-gris">{t("On privilégiera les produits bio quand ton drive sera prêt.")}</span>
+          </span>
+        </label>
       </Formulaire>
 
       <RappelsNotifications />

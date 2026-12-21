@@ -221,3 +221,42 @@ export async function tousLesIngredients(): Promise<{ nom: string; libelle: stri
     .map(([nom, rayon]) => ({ nom, libelle: t(nom), rayon }))
     .sort((a, b) => a.libelle.localeCompare(b.libelle));
 }
+
+// ---------- Créateurs (pages /createurs/<pseudo>, à mettre dans leur bio) ----------
+// Pseudo d'adresse : « @Toto.Cuistot » devient « toto.cuistot ».
+export const pseudoCreateur = (credit: string) => credit.trim().replace(/^@/, "").toLowerCase();
+
+export type Createur = { pseudo: string; nom: string; lien: string | null; nbRecettes: number };
+
+function lienProfil(r: Recette, pseudo: string): string | null {
+  try {
+    const url = new URL(r.credit_source_url ?? "");
+    if (url.hostname.endsWith("tiktok.com")) return `https://www.tiktok.com/@${pseudo}`;
+    if (url.hostname.endsWith("instagram.com")) return `https://www.instagram.com/${pseudo}/`;
+    if (url.hostname.endsWith("youtube.com")) return `https://www.youtube.com/@${pseudo}`;
+    return url.origin;
+  } catch {
+    return null;
+  }
+}
+
+export async function tousLesCreateurs(): Promise<Createur[]> {
+  const recettes = await toutesLesRecettes();
+  const parPseudo = new Map<string, Createur>();
+  for (const r of recettes) {
+    if (!r.credit_source?.trim()) continue;
+    const pseudo = pseudoCreateur(r.credit_source);
+    const deja = parPseudo.get(pseudo);
+    if (deja) deja.nbRecettes++;
+    else parPseudo.set(pseudo, { pseudo, nom: r.credit_source.trim(), lien: lienProfil(r, pseudo), nbRecettes: 1 });
+  }
+  return [...parPseudo.values()].sort((a, b) => b.nbRecettes - a.nbRecettes || a.pseudo.localeCompare(b.pseudo));
+}
+
+export async function recettesDuCreateur(pseudo: string): Promise<{ createur: Createur; recettes: Recette[] } | null> {
+  const cle = decodeURIComponent(pseudo).replace(/^@/, "").toLowerCase();
+  const [createurs, recettes] = await Promise.all([tousLesCreateurs(), toutesLesRecettes()]);
+  const createur = createurs.find((c) => c.pseudo === cle);
+  if (!createur) return null;
+  return { createur, recettes: recettes.filter((r) => r.credit_source && pseudoCreateur(r.credit_source) === cle) };
+}

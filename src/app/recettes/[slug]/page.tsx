@@ -12,7 +12,7 @@ import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { profilConnecte } from "@/lib/profil";
 import { ALLERGENES, allergenesDeLaRecette } from "@/lib/allergenes";
 import { formaterQuantite } from "@/lib/courses";
-import { trouverRecette } from "@/lib/recettes";
+import { pseudoCreateur, trouverRecette } from "@/lib/recettes";
 import { adapterRecette, compatible } from "@/lib/regimes";
 import { maSemaine } from "@/lib/semaine";
 import { localeDe } from "@/i18n/langues";
@@ -101,6 +101,13 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             ) : (
               <span className="font-medium text-encre">{recette.credit_source}</span>
             )}
+            {" · "}
+            <Link
+              href={`/createurs/${encodeURIComponent(pseudoCreateur(recette.credit_source))}`}
+              className="font-medium text-sauge underline underline-offset-4"
+            >
+              {t("Toutes ses recettes")}
+            </Link>
           </p>
         )}
         <p className="text-lg text-gris">{recette.description}</p>

@@ -28,6 +28,8 @@ const config: CapacitorConfig = {
       showSpinner: false,
     },
     // Barre d'état (heure, batterie) en texte foncé sur le fond crème, site bord à bord.
+    // Rappels (ex. « Choisis tes recettes de la semaine ») : affichés aussi si l'appli est ouverte.
+    PushNotifications: { presentationOptions: ["badge", "sound", "alert"] },
     SystemBars: { insetsHandling: "native", style: "LIGHT" },
   },
 };

@@ -3,6 +3,7 @@ import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
 import { IconeProfil } from "@/components/icones";
 import { NavigationBas, NavigationHaut } from "@/components/navigation";
+import { OuvertureNotification } from "@/components/rappels-notifications";
 import { ServiceWorker } from "@/components/service-worker";
 import { COULEUR_FOND, DESCRIPTION_APPLI, NOM_APPLI } from "@/lib/appli";
 import "./globals.css";
@@ -57,6 +58,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         <main className="mx-auto max-w-5xl px-4 pt-6 pb-28 md:pb-12">{children}</main>
         <NavigationBas />
         <ServiceWorker />
+        <OuvertureNotification />
       </body>
     </html>
   );

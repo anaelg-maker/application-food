@@ -1,0 +1,24 @@
+{
+  "name": "application-food-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Applis Android et iOS : une enveloppe Capacitor autour du site en ligne.",
+  "scripts": {
+    "sync": "cap sync",
+    "icones": "capacitor-assets generate --android --ios --iconBackgroundColor '#e0301e' --splashBackgroundColor '#fff5e6' --splashBackgroundColorDark '#2a1f14'",
+    "android": "cap open android",
+    "ios": "cap open ios"
+  },
+  "dependencies": {
+    "@capacitor/android": "^9.2.0",
+    "@capacitor/app": "^9.0.2",
+    "@capacitor/core": "^9.2.0",
+    "@capacitor/ios": "^9.2.0",
+    "@capacitor/splash-screen": "^9.0.2"
+  },
+  "devDependencies": {
+    "@capacitor/assets": "^4.0.0",
+    "@capacitor/cli": "^9.2.0",
+    "typescript": "^5"
+  }
+}

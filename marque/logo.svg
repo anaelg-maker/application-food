@@ -1,0 +1,9 @@
+<!-- Logo PROVISOIRE (en attendant le vrai logo). Pour le changer : remplacer ce fichier
+     par le nouveau logo (carré, 1024 x 1024 conseillé), puis lancer `npm run icones`. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+  <rect width="1024" height="1024" rx="0" fill="#e0301e"/>
+  <circle cx="840" cy="190" r="150" fill="#ffb800"/>
+  <circle cx="170" cy="880" r="140" fill="#4cc24a"/>
+  <text x="512" y="640" text-anchor="middle" font-family="Arial Black, Arial, sans-serif"
+        font-weight="900" font-size="520" fill="#fff5e6">Y</text>
+</svg>

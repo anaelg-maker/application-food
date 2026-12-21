@@ -18,6 +18,10 @@ self.addEventListener("activate", (event) => {
 });
 
 self.addEventListener("fetch", (event) => {
-  if (event.request.mode !== "navigate") return;
-  event.respondWith(fetch(event.request).catch(() => caches.match(PAGE_HORS_LIGNE)));
+  if (event.request.mode === "navigate") {
+    event.respondWith(fetch(event.request).catch(() => caches.match(PAGE_HORS_LIGNE)));
+  } else if (new URL(event.request.url).pathname === "/icones/icone-192.png") {
+    // Icône de la page hors ligne.
+    event.respondWith(fetch(event.request).catch(() => caches.match(event.request)));
+  }
 });

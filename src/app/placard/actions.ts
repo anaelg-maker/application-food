@@ -32,7 +32,13 @@ export async function ajouterAuPlacard(nomDirect: string | null, form?: FormData
   const profil = await utilisateur();
   const nom = (nomDirect ?? String(form?.get("nom") ?? "")).trim().slice(0, 80);
   if (!nom) return;
-  const cle = normaliserNom(nom);
+  // On reprend l'orthographe d'un ingrédient connu (tapé en français ou dans la langue de l'appli),
+  // pour qu'il soit reconnu dans les courses.
+  const tape = normaliserNom(nom);
+  const connu = (await tousLesIngredients()).find(
+    (i) => normaliserNom(i.nom) === tape || normaliserNom(i.libelle) === tape,
+  );
+  const cle = normaliserNom(connu?.nom ?? nom);
   const { quantite, unite } = lireQuantite(form);
   const supabase = await creerClientServeur();
 
@@ -43,8 +49,6 @@ export async function ajouterAuPlacard(nomDirect: string | null, form?: FormData
     rafraichir();
     return;
   }
-  // On reprend l'orthographe d'un ingrédient connu, pour qu'il soit reconnu dans les courses.
-  const connu = (await tousLesIngredients()).find((i) => normaliserNom(i.nom) === cle);
   const propre = connu?.nom ?? nom.charAt(0).toUpperCase() + nom.slice(1);
 
   const { error } = await supabase

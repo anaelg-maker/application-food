@@ -1,28 +1,28 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { connecter } from "@/app/compte/actions";
 import { AvertissementSupabase } from "@/components/avertissement-supabase";
 import { Champ, Formulaire } from "@/components/formulaire";
+import { titreTraduit, traducteur } from "@/i18n/serveur";
 
-export const metadata: Metadata = { title: "Se connecter" };
+export const generateMetadata = titreTraduit("Se connecter");
 
 export default async function PageConnexion({ searchParams }: PageProps<"/connexion">) {
-  const { erreur, suite } = await searchParams;
+  const [{ erreur, suite }, t] = await Promise.all([searchParams, traducteur()]);
   return (
     <div className="mx-auto flex max-w-sm flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-extrabold">Se connecter</h1>
-        <p className="mt-1 text-gris">Content de te revoir.</p>
+        <h1 className="font-titre text-3xl font-extrabold">{t("Se connecter")}</h1>
+        <p className="mt-1 text-gris">{t("Content de te revoir.")}</p>
       </div>
       <AvertissementSupabase />
       {erreur === "lien" && (
         <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm text-terracotta">
-          Ce lien n&apos;a pas pu ouvrir ta session. Ton compte est sans doute déjà activé : essaie de te connecter.
+          {t("Ce lien n'a pas pu ouvrir ta session. Ton compte est sans doute déjà activé : essaie de te connecter.")}
         </p>
       )}
       {typeof suite === "string" && suite.startsWith("/recettes/") && (
         <p className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
-          Connecte-toi pour ajouter cette recette à ta semaine.
+          {t("Connecte-toi pour ajouter cette recette à ta semaine.")}
         </p>
       )}
       <Formulaire action={connecter} boutonTexte="Se connecter">
@@ -31,9 +31,9 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
         <Champ label="Mot de passe" name="mot_de_passe" type="password" autoComplete="current-password" required />
       </Formulaire>
       <p className="text-center text-sm text-gris">
-        Pas encore de compte ?{" "}
+        {t("Pas encore de compte ?")}{" "}
         <Link href="/inscription" className="font-medium text-sauge underline underline-offset-4">
-          Créer un compte
+          {t("Créer un compte")}
         </Link>
       </p>
     </div>

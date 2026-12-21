@@ -145,7 +145,8 @@ export type SourceImport =
   | { type: "texte"; contenu: string }
   | { type: "image"; mediaType: "image/jpeg" | "image/png" | "image/webp" | "image/gif"; base64: string };
 
-export async function extraireRecette(source: SourceImport): Promise<RecetteImportee | null> {
+// langue : nom de la langue dans laquelle écrire la recette (celle de l'appli de la personne).
+export async function extraireRecette(source: SourceImport, langue = "français"): Promise<RecetteImportee | null> {
   const client = new Anthropic();
   const contenu: Anthropic.Beta.BetaContentBlockParam[] =
     source.type === "image"
@@ -160,7 +161,10 @@ export async function extraireRecette(source: SourceImport): Promise<RecetteImpo
     max_tokens: 16000,
     betas: ["server-side-fallback-2026-07-01"],
     fallbacks: "default",
-    system: CONSIGNES,
+    system:
+      langue === "français"
+        ? CONSIGNES
+        : `${CONSIGNES}\n\nImportant : écris le titre, la description, les noms d'ingrédients, les unités et les étapes en ${langue} (la langue de la personne), pas en français. Les valeurs fixes du format (rayon, difficulté, origine…) restent celles prévues.`,
     output_config: { effort: "low", format: betaZodOutputFormat(SchemaRecette) },
     messages: [{ role: "user", content: contenu }],
   });

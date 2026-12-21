@@ -8,7 +8,8 @@
     "start": "next start",
     "lint": "eslint",
     "seed:generer": "node scripts/generer-seed.mjs",
-    "icones": "node scripts/generer-icones.mjs"
+    "icones": "node scripts/generer-icones.mjs",
+    "traduire": "node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/traduire.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.23.0",

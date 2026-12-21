@@ -2,11 +2,14 @@
 
 import { useState } from "react";
 import type { Geste } from "@/lib/gestes";
+import { useLangue, useT } from "@/i18n/client";
 
 // Bouton « Voir le geste » sous une étape : ouvre les conseils et la vidéo sur place.
 // La vidéo n'est chargée qu'à l'ouverture (rien n'est demandé à YouTube avant).
 export function VoirGeste({ geste }: { geste: Pick<Geste, "id" | "titre" | "conseils" | "youtube" | "auteur" | "fichier"> }) {
   const [ouvert, setOuvert] = useState(false);
+  const t = useT();
+  const { langue } = useLangue();
   return (
     <div className="mt-2">
       <button
@@ -16,7 +19,9 @@ export function VoirGeste({ geste }: { geste: Pick<Geste, "id" | "titre" | "cons
         className="inline-flex min-h-9 items-center gap-2 rounded-full bg-sauge-clair px-4 text-sm font-semibold text-sauge-fonce hover:bg-trait"
       >
         <span aria-hidden>{ouvert ? "▾" : "▸"}</span>
-        {ouvert ? "Masquer le geste" : `Voir le geste : ${geste.titre.toLowerCase()}`}
+        {ouvert
+          ? t("Masquer le geste")
+          : t("Voir le geste : {geste}", { geste: langue === "de" ? geste.titre : geste.titre.toLowerCase() })}
       </button>
       {ouvert && (
         <div className="mt-3 rounded-carte border border-trait bg-carte p-4">
@@ -40,7 +45,7 @@ export function VoirGeste({ geste }: { geste: Pick<Geste, "id" | "titre" | "cons
           ) : null}
           {geste.youtube && (
             <p className="mt-1.5 mb-3 text-xs text-gris">
-              Vidéo de {geste.auteur ?? "son auteur"}, sur{" "}
+              {geste.auteur ? t("Vidéo de {auteur}, sur", { auteur: geste.auteur }) : t("Vidéo de son auteur, sur")}{" "}
               <a
                 href={`https://www.youtube.com/watch?v=${geste.youtube}`}
                 target="_blank"

@@ -6,7 +6,7 @@ import { notFound } from "next/navigation";
 import { IconeCoche, IconeCoeur, IconeEtoile, IconeHorloge, IconeRetour, IconeToque } from "@/components/icones";
 import { basculerFavori, direFaite, noter, refaite } from "@/app/recettes/avis-actions";
 import { maNote, mesFavoris, mesRecettesFaites, notesMoyennes } from "@/lib/avis";
-import { DIFFICULTES, REGIMES, formaterDuree, libelleOrigine } from "@/lib/libelles";
+import { DIFFICULTES, REGIMES, formaterDuree, libelleCuisine } from "@/lib/libelles";
 import { ajouterALaSemaine, retirerDeLaSemaine } from "@/app/semaine/actions";
 import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { profilConnecte } from "@/lib/profil";
@@ -15,10 +15,13 @@ import { formaterQuantite } from "@/lib/courses";
 import { trouverRecette } from "@/lib/recettes";
 import { adapterRecette, compatible } from "@/lib/regimes";
 import { maSemaine } from "@/lib/semaine";
+import { localeDe } from "@/i18n/langues";
+import { langueActuelle, traducteur } from "@/i18n/serveur";
 
 export async function generateMetadata({ params }: PageProps<"/recettes/[slug]">): Promise<Metadata> {
   const recette = await trouverRecette((await params).slug);
-  return { title: recette?.titre ?? "Recette introuvable" };
+  const t = await traducteur();
+  return { title: recette?.titre ?? t("Recette introuvable") };
 }
 
 
@@ -26,7 +29,8 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
   const origine = await trouverRecette((await params).slug);
   if (!origine) notFound();
 
-  const profil = await profilConnecte();
+  const [profil, t, langue] = await Promise.all([profilConnecte(), traducteur(), langueActuelle()]);
+  const locale = localeDe(langue);
   const restrictions = profil?.regimes ?? [];
   const { recette, remplacements } = adapterRecette(origine, restrictions);
   const incompatibles = restrictions.filter((r) => !compatible(origine, recette, [r]));
@@ -45,13 +49,13 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
   const dansLaSemaine = semaine.some((s) => s.recette.slug === recette.slug);
   const allergenes = allergenesDeLaRecette(recette.ingredients);
   const alerte = allergenes.filter((a) => profil?.allergies.includes(a));
-  const gestes = gestesParEtape(recette.etapes);
+  const gestes = gestesParEtape(recette.etapes_fr ?? recette.etapes);
 
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-6">
       <Link href="/" className="inline-flex min-h-11 items-center gap-1 self-start text-sm font-medium text-gris hover:text-encre">
         <IconeRetour />
-        Toutes les recettes
+        {t("Toutes les recettes")}
       </Link>
 
       {recette.image_url && (
@@ -64,13 +68,13 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
           />
           {recette.image_credit && (
             <figcaption className="mt-1.5 px-4 text-xs text-gris sm:px-0">
-              {recette.image_credit.startsWith("Image") ? "" : "Photo : "}
+              {recette.image_credit.startsWith("Image") ? "" : t("Photo : ")}
               {recette.image_source_url ? (
                 <a href={recette.image_source_url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2">
-                  {recette.image_credit}
+                  {t(recette.image_credit)}
                 </a>
               ) : (
-                recette.image_credit
+                t(recette.image_credit)
               )}
             </figcaption>
           )}
@@ -79,12 +83,12 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
 
       <header className="flex flex-col gap-3">
         <p className="text-sm font-medium tracking-wide text-terracotta uppercase">
-          Cuisine {libelleOrigine(recette.origine).toLowerCase()}
+          {libelleCuisine(recette.origine, t, langue)}
         </p>
         <h1 className="font-titre text-3xl leading-tight font-extrabold md:text-4xl">{recette.titre}</h1>
         {recette.credit_source && (
           <p className="-mt-1 text-sm text-gris">
-            Inspirée de{" "}
+            {t("Inspirée de")}{" "}
             {recette.credit_source_url ? (
               <a
                 href={recette.credit_source_url}
@@ -105,20 +109,20 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             <IconeHorloge /> {formaterDuree(recette.temps_total_min)}
           </li>
           <li className="inline-flex items-center gap-1.5 rounded-full bg-carte px-3 py-1.5">
-            <IconeToque /> {DIFFICULTES[recette.difficulte]}
+            <IconeToque /> {t(DIFFICULTES[recette.difficulte])}
           </li>
           {moyenne && (
             <li className="inline-flex items-center gap-1.5 rounded-full bg-carte px-3 py-1.5">
               <IconeEtoile plein className="size-4 text-terracotta" />
-              {moyenne.moyenne.toLocaleString("fr-FR")} ({moyenne.nombre} avis)
+              {moyenne.moyenne.toLocaleString(locale)} ({t("{n} avis", { n: moyenne.nombre })})
             </li>
           )}
         </ul>
         {recette.regimes.length > 0 && (
-          <ul className="flex flex-wrap gap-2 text-xs" aria-label="Régimes compatibles">
+          <ul className="flex flex-wrap gap-2 text-xs" aria-label={t("Régimes compatibles")}>
             {recette.regimes.map((r) => (
               <li key={r} className="rounded-full bg-pousse-clair px-2.5 py-1 font-medium text-pousse-fonce">
-                {REGIMES[r]}
+                {t(REGIMES[r])}
               </li>
             ))}
           </ul>
@@ -129,15 +133,15 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             <div className="flex flex-wrap items-center gap-3">
               <span className="inline-flex min-h-12 items-center gap-2 rounded-full bg-pousse-clair px-5 font-semibold text-pousse-fonce">
                 <IconeCoche />
-                Dans ma semaine
+                {t("Dans ma semaine")}
               </span>
               <BoutonEnvoi className="min-h-11 text-sm font-medium text-gris underline-offset-4 hover:underline">
-                Retirer
+                {t("Retirer")}
               </BoutonEnvoi>
             </div>
           ) : (
             <BoutonEnvoi className="min-h-12 w-full rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce sm:w-auto">
-              Ajouter à ma semaine
+              {t("Ajouter à ma semaine")}
             </BoutonEnvoi>
           )}
         </form>
@@ -150,83 +154,92 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             }`}
           >
             <IconeCoeur plein={estFavori} />
-            {estFavori ? "Dans mes favoris" : "Favori"}
+            {estFavori ? t("Dans mes favoris") : t("Favori")}
           </BoutonEnvoi>
         </form>
         </div>
       </header>
 
       {recette.kcal_par_portion != null && (
-        <section aria-label="Valeurs nutritionnelles" className="rounded-carte border border-trait bg-carte p-4">
+        <section aria-label={t("Valeurs nutritionnelles")} className="rounded-carte border border-trait bg-carte p-4">
           <dl className="grid grid-cols-4 gap-2 text-center">
             {[
-              ["Calories", `${recette.kcal_par_portion}`, "kcal"],
-              ["Protéines", recette.proteines_g, "g"],
-              ["Glucides", recette.glucides_g, "g"],
-              ["Lipides", recette.lipides_g, "g"],
+              [t("Calories"), `${recette.kcal_par_portion}`, "kcal"],
+              [t("Protéines"), recette.proteines_g, "g"],
+              [t("Glucides"), recette.glucides_g, "g"],
+              [t("Lipides"), recette.lipides_g, "g"],
             ].map(([libelle, valeur, unite]) => (
               <div key={libelle as string}>
                 <dt className="text-xs text-gris">{libelle}</dt>
                 <dd className="font-titre text-xl font-extrabold">
-                  {valeur == null ? "–" : `${Number(valeur).toLocaleString("fr-FR")}`}
+                  {valeur == null ? "–" : `${Number(valeur).toLocaleString(locale)}`}
                   <span className="ml-0.5 font-sans text-xs font-normal text-gris">{unite}</span>
                 </dd>
               </div>
             ))}
           </dl>
           <p className="mt-2 text-center text-xs text-gris">{recette.macros_estimees === false
-              ? `Par portion, chiffres de ${recette.credit_source ?? "la créatrice ou du créateur"}.`
-              : "Par portion, valeurs estimées."}
+              ? recette.credit_source
+                ? t("Par portion, chiffres de {source}.", { source: recette.credit_source })
+                : t("Par portion, chiffres de la créatrice ou du créateur.")
+              : t("Par portion, valeurs estimées.")}
           </p>
         </section>
       )}
 
       {remplacements.length > 0 && (
         <p role="status" className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
-          <strong>Version adaptée à ton régime</strong> :{" "}
-          {remplacements.map((r) => `${r.remplace.toLowerCase()} remplacé par ${r.par.toLowerCase()}`).join(", ")}.
+          <strong>{t("Version adaptée à ton régime")}</strong> :{" "}
+          {remplacements
+            .map((r) => t("{avant} remplacé par {apres}", { avant: t(r.remplace).toLowerCase(), apres: t(r.par).toLowerCase() }))
+            .join(", ")}
+          .
         </p>
       )}
 
       {incompatibles.length > 0 && (
         <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm font-medium text-terracotta">
-          Attention : cette recette n&apos;est pas {incompatibles.map((r) => REGIMES[r].toLowerCase()).join(" ni ")}, comme
-          indiqué dans ton profil.
+          {t("Attention : cette recette n'est pas {regimes}, comme indiqué dans ton profil.", {
+            regimes: incompatibles.map((r) => t(REGIMES[r]).toLowerCase()).join(t(" ni ")),
+          })}
         </p>
       )}
 
       {alerte.length > 0 && (
         <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm font-medium text-terracotta">
-          Attention : cette recette contient {alerte.map((a) => ALLERGENES[a].toLowerCase()).join(", ")}, indiqué
-          dans tes allergies.
+          {t("Attention : cette recette contient {allergenes}, indiqué dans tes allergies.", {
+            allergenes: alerte.map((a) => t(ALLERGENES[a]).toLowerCase()).join(", "),
+          })}
         </p>
       )}
 
       <section className="rounded-carte border border-trait bg-carte p-5">
         <h2 className="font-titre text-xl font-extrabold">
-          Ingrédients <span className="font-sans text-base font-normal text-gris">pour {recette.portions} pers.</span>
+          {t("Ingrédients")}{" "}
+          <span className="font-sans text-base font-normal text-gris">{t("pour {n} pers.", { n: recette.portions })}</span>
         </h2>
         <ul className="mt-3 divide-y divide-trait">
           {recette.ingredients.map((i) => (
             <li key={i.nom} className="flex justify-between gap-4 py-2.5">
               <span>
-                {i.nom}
-                {i.precision && <span className="text-gris"> ({i.precision})</span>}
+                {t(i.nom)}
+                {i.precision && <span className="text-gris"> ({t(i.precision)})</span>}
               </span>
-              <span className="shrink-0 text-gris">{formaterQuantite(i.quantite, i.unite)}</span>
+              <span className="shrink-0 text-gris">{formaterQuantite(i.quantite, i.unite, t, locale)}</span>
             </li>
           ))}
         </ul>
         {allergenes.length > 0 && (
           <p className="mt-3 text-sm text-gris">
-            Allergènes repérés : {allergenes.map((a) => ALLERGENES[a].toLowerCase()).join(", ")}. Vérifie toujours
-            les étiquettes des produits.
+            {t("Allergènes repérés : {allergenes}. Vérifie toujours les étiquettes des produits.", {
+              allergenes: allergenes.map((a) => t(ALLERGENES[a]).toLowerCase()).join(", "),
+            })}
           </p>
         )}
       </section>
 
       <section>
-        <h2 className="font-titre text-xl font-extrabold">Étapes</h2>
+        <h2 className="font-titre text-xl font-extrabold">{t("Étapes")}</h2>
         <ol className="mt-3 flex flex-col gap-4">
           {recette.etapes.map((etape, n) => (
             <li key={n} className="flex gap-4">
@@ -236,7 +249,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
               <div className="min-w-0 pt-1">
                 <p>{etape}</p>
                 {gestes[n].map((g) => (
-                  <VoirGeste key={g.id} geste={{ id: g.id, titre: g.titre, conseils: g.conseils, youtube: g.youtube, auteur: g.auteur, fichier: g.fichier }} />
+                  <VoirGeste key={g.id} geste={{ id: g.id, titre: t(g.titre), conseils: g.conseils.map((c) => t(c)), youtube: g.youtube, auteur: g.auteur, fichier: g.fichier }} />
                 ))}
               </div>
             </li>
@@ -245,28 +258,29 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
       </section>
 
       <section className="rounded-carte border border-trait bg-carte p-5">
-        <h2 className="font-titre text-xl font-extrabold">Ton avis</h2>
+        <h2 className="font-titre text-xl font-extrabold">{t("Ton avis")}</h2>
         {!estFaite ? (
           <div className="mt-2 flex flex-col gap-3">
             <p className="text-gris">
-              Les notes sont réservées à celles et ceux qui ont cuisiné la recette. Les ingrédients utilisés seront
-              aussi déduits de ton placard.
+              {t(
+                "Les notes sont réservées à celles et ceux qui ont cuisiné la recette. Les ingrédients utilisés seront aussi déduits de ton placard.",
+              )}
             </p>
             <form action={direFaite.bind(null, recette.slug)}>
               <BoutonEnvoi className="min-h-12 rounded-full border border-sauge px-6 font-semibold text-sauge-fonce hover:bg-sauge-clair">
-                Je l&apos;ai faite
+                {t("Je l'ai faite")}
               </BoutonEnvoi>
             </form>
           </div>
         ) : (
           <div className="mt-2 flex flex-col gap-2">
-            <p className="text-gris">{note ? "Merci pour ta note ! Tu peux la changer." : "Tu l'as faite : quelle note lui donnes-tu ?"}</p>
-            <div className="flex gap-1" role="group" aria-label="Ta note sur 5">
+            <p className="text-gris">{note ? t("Merci pour ta note ! Tu peux la changer.") : t("Tu l'as faite : quelle note lui donnes-tu ?")}</p>
+            <div className="flex gap-1" role="group" aria-label={t("Ta note sur 5")}>
               {[1, 2, 3, 4, 5].map((n) => (
                 <form key={n} action={noter.bind(null, recette.slug, n)}>
                   <BoutonEnvoi
                     enCours="…"
-                    aria-label={`${n} sur 5`}
+                    aria-label={t("{n} sur 5", { n })}
                     aria-pressed={note === n}
                     className="flex size-12 items-center justify-center rounded-full text-terracotta hover:bg-terracotta-clair"
                   >
@@ -277,7 +291,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             </div>
             <form action={refaite.bind(null, recette.slug)}>
               <BoutonEnvoi className="min-h-11 text-sm font-medium text-sauge underline-offset-4 hover:underline">
-                Je l&apos;ai refaite : déduire les ingrédients du placard
+                {t("Je l'ai refaite : déduire les ingrédients du placard")}
               </BoutonEnvoi>
             </form>
           </div>

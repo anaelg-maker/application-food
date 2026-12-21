@@ -1,6 +1,8 @@
 "use server";
 
-import { headers } from "next/headers";
+import { COOKIE_LANGUE, estLangue, tt } from "@/i18n/langues";
+import { langueActuelle } from "@/i18n/serveur";
+import { cookies, headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { revalidatePath } from "next/cache";
 import { LISTE_ALLERGENES, type Allergene } from "@/lib/allergenes";
@@ -16,12 +18,12 @@ const NON_CONFIGURE: EtatFormulaire = {
 
 // Traduit les erreurs Supabase les plus courantes.
 function traduire(message: string) {
-  if (message.includes("Invalid login credentials")) return "E-mail ou mot de passe incorrect.";
-  if (message.includes("already registered")) return "Un compte existe déjà avec cet e-mail. Connecte-toi.";
-  if (message.includes("Email not confirmed")) return "Confirme d'abord ton e-mail grâce au lien reçu.";
-  if (message.includes("Password should be")) return "Le mot de passe doit faire au moins 8 caractères.";
-  if (message.includes("rate limit")) return "Trop de tentatives. Réessaie dans quelques minutes.";
-  return "Une erreur est survenue. Réessaie.";
+  if (message.includes("Invalid login credentials")) return tt("E-mail ou mot de passe incorrect.");
+  if (message.includes("already registered")) return tt("Un compte existe déjà avec cet e-mail. Connecte-toi.");
+  if (message.includes("Email not confirmed")) return tt("Confirme d'abord ton e-mail grâce au lien reçu.");
+  if (message.includes("Password should be")) return tt("Le mot de passe doit faire au moins 8 caractères.");
+  if (message.includes("rate limit")) return tt("Trop de tentatives. Réessaie dans quelques minutes.");
+  return tt("Une erreur est survenue. Réessaie.");
 }
 
 export async function inscrire(_: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {
@@ -62,11 +64,17 @@ export async function connecter(_: EtatFormulaire, form: FormData): Promise<Etat
   if (!supabaseEstConfigure) return NON_CONFIGURE;
 
   const supabase = await creerClientServeur();
-  const { error } = await supabase.auth.signInWithPassword({
+  const { data: session, error } = await supabase.auth.signInWithPassword({
     email: String(form.get("email") ?? "").trim(),
     password: String(form.get("mot_de_passe") ?? ""),
   });
   if (error) return { erreur: traduire(error.message) };
+
+  // On retrouve la langue choisie sur un autre appareil.
+  const { data: profil } = await supabase.from("profils").select("langue").eq("id", session.user.id).maybeSingle();
+  if (estLangue(profil?.langue)) {
+    (await cookies()).set(COOKIE_LANGUE, profil.langue, { path: "/", maxAge: 60 * 60 * 24 * 365, sameSite: "lax" });
+  }
 
   const suite = String(form.get("suite") ?? "/");
   revalidatePath("/", "layout");
@@ -117,8 +125,7 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
   const consentementAllergies = form.get("consentement_allergies") === "oui";
   if (allergies.length > 0 && !consentementAllergies) {
     return {
-      erreur:
-        "Pour enregistrer tes allergies, coche la case d'accord juste en dessous. Sinon, décoche les allergies.",
+      erreur: "Pour enregistrer tes allergies, coche la case d'accord juste en dessous. Sinon, décoche les allergies.",
     };
   }
   const alimentsEvites = [
@@ -160,6 +167,7 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
         : null,
       aliments_evites: alimentsEvites,
       cuisines_preferees: cuisinesPreferees,
+      langue: await langueActuelle(),
     })
     .select("id");
 

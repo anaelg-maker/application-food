@@ -1,5 +1,6 @@
 "use client";
 
+import { useT } from "@/i18n/client";
 import { useRouter } from "next/navigation";
 import { useEffect, useState } from "react";
 import { enregistrerAppareil, retirerAppareil } from "@/app/notifications/actions";
@@ -75,6 +76,7 @@ type Etat = "inconnu" | "absent" | "actif" | "inactif" | "en-cours" | "refuse" |
 
 export function RappelsNotifications() {
   const [etat, setEtat] = useState<Etat>("inconnu");
+  const t = useT();
 
   useEffect(() => {
     const natif = pluginNatif();
@@ -114,17 +116,17 @@ export function RappelsNotifications() {
 
   return (
     <section className="flex flex-col gap-3 rounded-carte border border-trait bg-carte p-4">
-      <h2 className="font-titre text-lg font-extrabold">Rappels sur ton téléphone</h2>
+      <h2 className="font-titre text-lg font-extrabold">{t("Rappels sur ton téléphone")}</h2>
       <p className="text-sm text-gris">
-        Un petit message par semaine pour choisir tes recettes et préparer tes courses. Rien d&apos;autre.
+        {t("Un petit message par semaine pour choisir tes recettes et préparer tes courses. Rien d'autre.")}
       </p>
       {etat === "refuse" && (
         <p className="text-sm text-tomate">
-          Les notifications sont bloquées. Tu peux les autoriser dans les réglages du téléphone.
+          {t("Les notifications sont bloquées. Tu peux les autoriser dans les réglages du téléphone.")}
         </p>
       )}
       {etat === "erreur" && (
-        <p className="text-sm text-tomate">Impossible d&apos;activer les rappels pour l&apos;instant. Réessaie plus tard.</p>
+        <p className="text-sm text-tomate">{t("Impossible d'activer les rappels pour l'instant. Réessaie plus tard.")}</p>
       )}
       {etat === "actif" ? (
         <button
@@ -132,7 +134,7 @@ export function RappelsNotifications() {
           onClick={desactiver}
           className="inline-flex min-h-12 items-center justify-center rounded-full border border-trait px-6 font-semibold hover:bg-creme-fonce"
         >
-          Arrêter les rappels
+          {t("Arrêter les rappels")}
         </button>
       ) : (
         <button
@@ -141,7 +143,7 @@ export function RappelsNotifications() {
           disabled={etat === "en-cours"}
           className="inline-flex min-h-12 items-center justify-center rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce disabled:opacity-60"
         >
-          {etat === "en-cours" ? "Un instant…" : "Recevoir les rappels"}
+          {etat === "en-cours" ? t("Un instant…") : t("Recevoir les rappels")}
         </button>
       )}
     </section>

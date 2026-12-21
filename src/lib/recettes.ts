@@ -1,12 +1,15 @@
 import "server-only";
 import exemples from "../../data/recettes-exemple.json";
 import { allergenesDeLaRecette, contientAliment, type Allergene } from "./allergenes";
-import type { Difficulte, Objectif, Regime, Restriction, TypeRepas } from "./libelles";
+import { libelleOrigine, type Difficulte, type Objectif, type Regime, type Restriction, type TypeRepas } from "./libelles";
 import { createClient } from "@supabase/supabase-js";
 import { unstable_cache } from "next/cache";
 import { adapterRecette, compatible, type Substitution } from "./regimes";
 import { cache } from "react";
 import { supabaseEstConfigure, supabaseKey, supabaseUrl } from "./supabase/config";
+import { langueActuelle, traducteur } from "@/i18n/serveur";
+import { traduireRecette } from "@/i18n/recettes";
+import type { Langue } from "@/i18n/langues";
 
 export type IngredientRecette = {
   nom: string;
@@ -35,6 +38,8 @@ export type Recette = {
   cout_par_portion_euros: number;
   regimes: Regime[];
   etapes: string[];
+  // Étapes d'origine en français, quand la recette est affichée dans une autre langue.
+  etapes_fr?: string[];
   image_url?: string | null;
   credit_source?: string | null;
   credit_source_url?: string | null;
@@ -73,9 +78,24 @@ const recettesEnCache = unstable_cache(lireRecettesDansLaBase, ["recettes"], {
 
 // Récupère toutes les recettes publiées : depuis Supabase si branché,
 // sinon depuis le fichier d'exemple.
-const toutesLesRecettes = cache(async (): Promise<Recette[]> => {
+const recettesFrancaises = cache(async (): Promise<Recette[]> => {
   if (!supabaseEstConfigure) return recettesExemple;
   return recettesEnCache();
+});
+
+// Langue de la page en cours ; français s'il n'y a pas de visiteur (tâche planifiée).
+async function langueOuFrancais(): Promise<Langue> {
+  try {
+    return await langueActuelle();
+  } catch {
+    return "fr";
+  }
+}
+
+// Les recettes dans la langue du visiteur (titre, description, étapes).
+const toutesLesRecettes = cache(async (): Promise<Recette[]> => {
+  const [recettes, langue] = await Promise.all([recettesFrancaises(), langueOuFrancais()]);
+  return langue === "fr" ? recettes : recettes.map((r) => traduireRecette(r, langue));
 });
 
 async function lireRecettesDansLaBase(): Promise<Recette[]> {
@@ -125,8 +145,10 @@ const sansAccents = (texte: string) =>
 // Le tri et les filtres se font ici : simple et rapide tant qu'il y a
 // quelques centaines de recettes. On passera côté base au-delà.
 export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
-  const recettes = await toutesLesRecettes();
+  const [recettes, francaises, t] = await Promise.all([toutesLesRecettes(), recettesFrancaises(), traducteur()]);
   const recherche = filtres.recherche ? sansAccents(filtres.recherche.trim()) : "";
+  // On cherche dans la langue du visiteur et en français (les deux marchent).
+  const titresFrancais = new Map(francaises.map((r) => [r.slug, r.titre]));
 
   const restrictions = filtres.restrictions ?? [];
   return recettes
@@ -134,7 +156,14 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
     .filter(({ origine, r }) => {
     if (recherche) {
       const texte = sansAccents(
-        [r.titre, r.description, r.origine, ...r.ingredients.map((i) => i.nom)].join(" "),
+        [
+          r.titre,
+          titresFrancais.get(r.slug) ?? "",
+          r.description,
+          r.origine,
+          t(libelleOrigine(r.origine)),
+          ...r.ingredients.flatMap((i) => [i.nom, t(i.nom)]),
+        ].join(" "),
       );
       if (!recherche.split(/\s+/).every((mot) => texte.includes(mot))) return false;
     }
@@ -149,7 +178,14 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
       const presents = allergenesDeLaRecette(r.ingredients);
       if (filtres.allergies.some((a) => presents.includes(a))) return false;
     }
-    if (filtres.alimentsEvites?.some((aliment) => contientAliment(r.ingredients, aliment))) return false;
+    if (
+      filtres.alimentsEvites?.some(
+        (aliment) =>
+          contientAliment(r.ingredients, aliment) ||
+          contientAliment(r.ingredients.map((i) => ({ ...i, nom: t(i.nom) })), aliment),
+      )
+    )
+      return false;
     return true;
   })
     .map(({ r }) => r)
@@ -176,9 +212,12 @@ export async function trouverRecettes(slugs: string[]): Promise<Map<string, Rece
 }
 
 // Tous les ingrédients connus, pour proposer des noms quand on remplit son placard.
-export async function tousLesIngredients(): Promise<{ nom: string; rayon: string }[]> {
-  const recettes = await toutesLesRecettes();
+// nom : le nom en français (celui des recettes) ; libelle : le même dans la langue du visiteur.
+export async function tousLesIngredients(): Promise<{ nom: string; libelle: string; rayon: string }[]> {
+  const [recettes, t] = await Promise.all([recettesFrancaises(), traducteur()]);
   const parNom = new Map<string, string>();
   for (const r of recettes) for (const i of r.ingredients) parNom.set(i.nom, i.rayon);
-  return [...parNom].map(([nom, rayon]) => ({ nom, rayon })).sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
+  return [...parNom]
+    .map(([nom, rayon]) => ({ nom, libelle: t(nom), rayon }))
+    .sort((a, b) => a.libelle.localeCompare(b.libelle));
 }

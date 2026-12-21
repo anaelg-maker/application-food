@@ -2,14 +2,16 @@
 
 import Link from "next/link";
 import { usePathname } from "next/navigation";
+import { tt } from "@/i18n/langues";
+import { useT } from "@/i18n/client";
 import { IconeCourses, IconePlacard, IconeRecettes, IconeSemaine } from "./icones";
 
 // Les 4 onglets de l'appli. Un seul geste pour passer de l'un à l'autre.
 const ONGLETS = [
-  { href: "/", libelle: "Recettes", Icone: IconeRecettes },
-  { href: "/semaine", libelle: "Semaine", Icone: IconeSemaine },
-  { href: "/courses", libelle: "Courses", Icone: IconeCourses },
-  { href: "/placard", libelle: "Placard", Icone: IconePlacard },
+  { href: "/", libelle: tt("Recettes"), Icone: IconeRecettes },
+  { href: "/semaine", libelle: tt("Semaine"), Icone: IconeSemaine },
+  { href: "/courses", libelle: tt("Courses"), Icone: IconeCourses },
+  { href: "/placard", libelle: tt("Placard"), Icone: IconePlacard },
 ];
 
 const estActif = (chemin: string, href: string) =>
@@ -17,9 +19,10 @@ const estActif = (chemin: string, href: string) =>
 
 export function NavigationBas() {
   const chemin = usePathname();
+  const t = useT();
   return (
     <nav
-      aria-label="Navigation principale"
+      aria-label={t("Navigation principale")}
       className="fixed inset-x-0 bottom-0 z-20 border-t border-trait bg-carte/95 pb-[env(safe-area-inset-bottom)] backdrop-blur md:hidden"
     >
       <ul className="mx-auto grid max-w-md grid-cols-4">
@@ -35,7 +38,7 @@ export function NavigationBas() {
                 }`}
               >
                 <Icone />
-                {libelle}
+                {t(libelle)}
               </Link>
             </li>
           );
@@ -47,8 +50,9 @@ export function NavigationBas() {
 
 export function NavigationHaut() {
   const chemin = usePathname();
+  const t = useT();
   return (
-    <nav aria-label="Navigation principale" className="hidden md:block">
+    <nav aria-label={t("Navigation principale")} className="hidden md:block">
       <ul className="flex gap-1">
         {ONGLETS.map(({ href, libelle }) => {
           const actif = estActif(chemin, href);
@@ -61,7 +65,7 @@ export function NavigationHaut() {
                   actif ? "bg-sauge-clair text-sauge-fonce" : "text-gris hover:bg-creme-fonce"
                 }`}
               >
-                {libelle}
+                {t(libelle)}
               </Link>
             </li>
           );

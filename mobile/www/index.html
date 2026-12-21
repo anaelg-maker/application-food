@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- Page de secours embarquée dans l'appli : l'appli charge normalement le site en ligne
+     (server.url dans capacitor.config.ts). Elle ne s'affiche que si le site ne répond pas. -->
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Pas de connexion</title>
+    <style>
+      body { margin: 0; min-height: 100dvh; display: grid; place-items: center; background: #fff5e6;
+             color: #2a1f14; font-family: system-ui, sans-serif; text-align: center; padding: 24px; box-sizing: border-box; }
+      h1 { font-size: 1.4rem; margin: 0 0 8px; }
+      p { color: #6b5a48; margin: 0 0 24px; }
+      a { display: inline-block; background: #e0301e; color: #fff; text-decoration: none; border-radius: 999px;
+          padding: 14px 28px; font-weight: 700; }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Pas de connexion internet</h1>
+      <p>Vérifie ton wifi ou tes données mobiles, puis réessaie.</p>
+      <a href="https://application-food-gwrs.vercel.app/">Réessayer</a>
+    </main>
+  </body>
+</html>

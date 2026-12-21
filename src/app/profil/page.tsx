@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { deconnecter, enregistrerProfil, supprimerCompte } from "@/app/compte/actions";
 import { Champ, Formulaire } from "@/components/formulaire";
+import { RappelsNotifications } from "@/components/rappels-notifications";
 import { ALLERGENES, LISTE_ALLERGENES } from "@/lib/allergenes";
 import { OBJECTIFS, ORIGINES, REGIMES, RESTRICTIONS } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
@@ -211,6 +212,8 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
           />
         </div>
       </Formulaire>
+
+      <RappelsNotifications />
 
       <Link
         href="/magasin"

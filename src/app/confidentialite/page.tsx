@@ -60,6 +60,11 @@ export default function PageConfidentialite() {
             <strong>Les recettes que tu ajoutes</strong> (lien ou photo) : le contenu est envoyé à notre fournisseur
             d&apos;IA (Anthropic) pour être mis au format, puis gardé dans ton compte, visible par toi seul.
           </li>
+          <li>
+            <strong>Le code de notifications de ton téléphone</strong>, seulement si tu actives les rappels dans
+            l&apos;appli : pour t&apos;envoyer un rappel par semaine, via Google (Android) ou Apple (iPhone). Le bouton
+            « Arrêter les rappels » l&apos;efface.
+          </li>
         </ul>
       </section>
 

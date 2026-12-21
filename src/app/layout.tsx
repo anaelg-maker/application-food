@@ -4,7 +4,9 @@ import Link from "next/link";
 import { IconeProfil } from "@/components/icones";
 import { Logo } from "@/components/logo";
 import { NavigationBas, NavigationHaut } from "@/components/navigation";
-import { NOM_APPLI } from "@/lib/appli";
+import { OuvertureNotification } from "@/components/rappels-notifications";
+import { ServiceWorker } from "@/components/service-worker";
+import { COULEUR_FOND, DESCRIPTION_APPLI, NOM_APPLI } from "@/lib/appli";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
@@ -12,12 +14,18 @@ const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin
 
 export const metadata: Metadata = {
   title: { default: NOM_APPLI, template: `%s · ${NOM_APPLI}` },
-  description: "Des recettes faciles et pas chères, et les courses qui vont avec.",
+  description: DESCRIPTION_APPLI,
+  applicationName: NOM_APPLI,
+  // Installé sur l'écran d'accueil d'un iPhone : plein écran, nom et icône de l'appli.
+  // Icônes : src/app/icon.svg, favicon.ico et apple-icon.png (voir marque/README.md).
   appleWebApp: { capable: true, title: NOM_APPLI, statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#fff5e6",
+  themeColor: COULEUR_FOND,
+  // Le site va jusqu'aux bords de l'écran (encoche, barre du bas) dans l'appli installée ;
+  // l'en-tête et la barre d'onglets laissent la place nécessaire (safe-area).
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -30,7 +38,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <span className="bg-orange" style={{ width: 220, height: 200, top: "40%", right: -90 }} />
           <span className="bg-citron" style={{ width: 180, height: 170, top: "18%", left: -70 }} />
         </div>
-        <header className="sticky top-0 z-20 border-b border-trait bg-creme/95 backdrop-blur">
+        <header className="sticky top-0 z-20 border-b border-trait bg-creme/95 pt-[env(safe-area-inset-top)] backdrop-blur">
           <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-2">
             <Link href="/" aria-label={`${NOM_APPLI}, accueil`} className="shrink-0">
               <Logo />
@@ -47,6 +55,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </header>
         <main className="mx-auto max-w-5xl px-4 pt-6 pb-28 md:pb-12">{children}</main>
         <NavigationBas />
+        <ServiceWorker />
+        <OuvertureNotification />
       </body>
     </html>
   );

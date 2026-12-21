@@ -1,7 +1,8 @@
 // Bibliothèque des gestes de base : l'appli les repère dans le texte des étapes
 // et propose « Voir le geste » juste en dessous (conseils + vidéo si on en a une).
 // Pour ajouter une vidéo : mettre l'identifiant YouTube dans `youtube`
-// (ou un fichier de public/gestes/ dans `fichier`).
+// et le nom de la chaîne dans `auteur` (ou un fichier de public/gestes/ dans `fichier`).
+// Vérifié le 21/12/2026 : toutes ces vidéos acceptent l'intégration.
 
 export type Geste = {
   id: string;
@@ -9,13 +10,18 @@ export type Geste = {
   // Repère le geste dans le texte d'une étape (sans tenir compte des majuscules).
   motif: RegExp;
   conseils: string[];
+  // Vidéo YouTube intégrée (lecteur officiel, l'auteur a autorisé l'intégration) :
+  // jamais téléchargée ni copiée, le nom de la chaîne est affiché.
   youtube?: string;
+  auteur?: string;
   fichier?: string;
 };
 
 export const GESTES: Geste[] = [
   {
     id: "emincer-oignon",
+    youtube: "BiHRL06LXBk",
+    auteur: "L'atelier des Chefs",
     titre: "Émincer ou ciseler un oignon",
     motif: /(émince|émincé|cisel|hach|coupe)\w*[^.]{0,40}oignon|oignons?[^.]{0,25}(émincé|ciselé|haché|en dés|en lamelles)/i,
     conseils: [
@@ -27,6 +33,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "hacher-ail",
+    youtube: "jQogFrmCyxk",
+    auteur: "L'atelier des Chefs",
     titre: "Éplucher et hacher l'ail",
     motif: /(hach|écras|émince|presse)\w*[^.]{0,25}\bail\b|\bail\b[^.]{0,20}(haché|écrasé|émincé|pressé)|gousses? d'ail/i,
     conseils: [
@@ -37,6 +45,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "cuire-riz",
+    youtube: "aqxRvM14v1A",
+    auteur: "Ricardo Cuisine",
     titre: "Cuire le riz",
     motif: /(cui[st]|rinc|lave)\w*[^.]{0,60}\briz\b|\briz\b[^.]{0,60}(cuit|cuire|cuisson|rincé)/i,
     conseils: [
@@ -47,6 +57,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "cuire-pates",
+    youtube: "aC4R8_yGvLk",
+    auteur: "L'atelier des Chefs",
     titre: "Cuire les pâtes al dente",
     motif: /al dente|(cui[st]|plonge)\w*[^.]{0,30}(pâtes|spaghetti|penne|fusilli|tagliatelle|orecchiette)/i,
     conseils: [
@@ -77,6 +89,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "couper-avocat",
+    youtube: "eGw24ZarfFI",
+    auteur: "L'atelier des Chefs",
     titre: "Ouvrir un avocat",
     motif: /avocats?\b/i,
     conseils: [
@@ -87,6 +101,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "couper-mangue",
+    youtube: "GvTxnPKHhJY",
+    auteur: "L'atelier des Chefs",
     titre: "Couper une mangue",
     motif: /mangues?\b/i,
     conseils: [
@@ -97,6 +113,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "carotte",
+    youtube: "lU1-zVsfSms",
+    auteur: "Chef Simon",
     titre: "Éplucher et tailler une carotte",
     motif: /carottes?[^.]{0,30}(rondelles|bâtonnets|julienne|dés|râpée|épluch)|(épluch|coup|taill)\w*[^.]{0,25}carottes?/i,
     conseils: [
@@ -107,6 +125,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "separer-oeufs",
+    youtube: "DaoeDfrEr2k",
+    auteur: "Allrecipes France",
     titre: "Séparer le blanc du jaune",
     motif: /sépar\w*[^.]{0,30}(blanc|jaune)|jaunes? d'œufs?|blancs? d'œufs?/i,
     conseils: [
@@ -117,6 +137,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "blancs-en-neige",
+    youtube: "zFZ54VbFL8g",
+    auteur: "L'atelier des Chefs",
     titre: "Monter des blancs en neige",
     motif: /blancs? en neige|monte[rz]? les blancs/i,
     conseils: [
@@ -137,6 +159,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "vanille",
+    youtube: "7B5OpqC2sBk",
+    auteur: "L'atelier des Chefs",
     titre: "Fendre une gousse de vanille",
     motif: /gousses? de vanille/i,
     conseils: [
@@ -147,6 +171,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "petrir",
+    youtube: "YV_vBmeKIKc",
+    auteur: "CuisineAZ",
     titre: "Pétrir une pâte",
     motif: /pétri/i,
     conseils: [
@@ -157,6 +183,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "bechamel",
+    youtube: "IZ5b5kL6BPY",
+    auteur: "L'atelier des Chefs",
     titre: "Réussir une béchamel",
     motif: /béchamel|\broux\b/i,
     conseils: [
@@ -167,6 +195,8 @@ export const GESTES: Geste[] = [
   },
   {
     id: "pocher-oeuf",
+    youtube: "HcxJkjJswPM",
+    auteur: "L'atelier des Chefs",
     titre: "Pocher un œuf",
     motif: /poch[ée]/i,
     conseils: [

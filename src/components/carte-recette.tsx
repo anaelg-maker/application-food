@@ -32,7 +32,7 @@ export function CarteRecette({ recette, note, favori = false }: { recette: Recet
         )}
       </div>
       <div className="flex flex-1 flex-col gap-2 p-4">
-        <h2 className="font-titre text-lg leading-snug font-semibold group-hover:text-sauge-fonce">
+        <h2 className="font-titre text-lg leading-snug font-extrabold group-hover:text-sauge-fonce">
           {recette.titre}
         </h2>
         <ul className="mt-auto flex flex-wrap gap-x-4 gap-y-1 text-sm text-gris">

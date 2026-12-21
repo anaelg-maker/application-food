@@ -102,7 +102,7 @@ export function ListeCourses({
   return (
     <div className="flex flex-col gap-6">
       {drive && (
-        <div className="flex flex-col gap-2 rounded-carte border border-sauge bg-sauge-clair/50 p-4">
+        <div className="flex flex-col gap-2 rounded-carte border border-sauge bg-pousse-clair/50 p-4">
           <button
             type="button"
             onClick={ouvrirDrive}
@@ -146,7 +146,7 @@ export function ListeCourses({
 
       {rayons.map((r) => (
         <section key={r.rayon} className="rounded-carte border border-trait bg-carte p-4">
-          <h2 className="font-titre text-lg font-semibold">{r.libelle}</h2>
+          <h2 className="font-titre text-lg font-extrabold">{r.libelle}</h2>
           <ul className="mt-2 divide-y divide-trait">
             {r.articles.map((a) => {
               const coche = cochees.has(a.cle);

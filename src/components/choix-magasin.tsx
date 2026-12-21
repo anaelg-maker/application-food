@@ -254,7 +254,7 @@ export function ChoixMagasin({
 
       {magasins && !chargement && (
         <section className="flex flex-col gap-3">
-          <h2 className="font-titre text-xl font-semibold">
+          <h2 className="font-titre text-xl font-extrabold">
             {affiches.length > 0
               ? `${affiches.length} magasin${affiches.length > 1 ? "s" : ""} près de ${point?.libelle}`
               : `Aucun magasin trouvé près de ${point?.libelle}`}
@@ -306,7 +306,7 @@ export function ChoixMagasin({
           </ul>
           {regimeViande && (
             <div className="mt-3 flex flex-col gap-2">
-              <h2 className="font-titre text-xl font-semibold">
+              <h2 className="font-titre text-xl font-extrabold">
                 Ta boucherie {regimeViande} <span className="font-sans text-sm font-normal text-gris">(facultatif)</span>
               </h2>
               <p className="text-sm text-gris">

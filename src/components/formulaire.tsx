@@ -27,7 +27,7 @@ export function Formulaire({
         </p>
       )}
       {etat.message && (
-        <p role="status" className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+        <p role="status" className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
           {etat.message}
         </p>
       )}

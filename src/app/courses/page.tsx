@@ -19,7 +19,7 @@ export default async function PageCourses() {
   if (!profil) {
     return (
       <div className="mx-auto flex max-w-sm flex-col items-center gap-4 py-12 text-center">
-        <h1 className="font-titre text-3xl font-semibold">Mes courses</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Mes courses</h1>
         <p className="text-gris">
           {supabaseEstConfigure
             ? "Crée un compte : ta liste de courses se fera toute seule à partir de tes recettes de la semaine."
@@ -49,7 +49,7 @@ export default async function PageCourses() {
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-semibold">Mes courses</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Mes courses</h1>
         <p className="mt-1 text-gris">
           {semaine.length > 0
             ? `Pour ${semaine.length} recette${semaine.length > 1 ? "s" : ""} de ta semaine.`
@@ -79,7 +79,7 @@ export default async function PageCourses() {
       ) : (
         <Link
           href="/magasin"
-          className="flex items-center justify-between gap-3 rounded-carte border border-dashed border-sauge bg-sauge-clair/50 p-4"
+          className="flex items-center justify-between gap-3 rounded-carte border border-dashed border-sauge bg-pousse-clair/50 p-4"
         >
           <span>
             <span className="block font-semibold text-sauge-fonce">Choisis ton magasin</span>

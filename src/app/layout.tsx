@@ -1,5 +1,5 @@
 import type { Metadata, Viewport } from "next";
-import { Fraunces, Inter } from "next/font/google";
+import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
 import { IconeProfil } from "@/components/icones";
 import { NavigationBas, NavigationHaut } from "@/components/navigation";
@@ -7,7 +7,7 @@ import { NOM_APPLI } from "@/lib/appli";
 import "./globals.css";
 
 const inter = Inter({ variable: "--font-inter", subsets: ["latin"] });
-const fraunces = Fraunces({ variable: "--font-fraunces", subsets: ["latin"] });
+const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin"], weight: ["700", "800"] });
 
 export const metadata: Metadata = {
   title: { default: NOM_APPLI, template: `%s · ${NOM_APPLI}` },
@@ -15,16 +15,22 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6efe2",
+  themeColor: "#fff5e6",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
-    <html lang="fr" className={`${inter.variable} ${fraunces.variable} antialiased`}>
+    <html lang="fr" className={`${inter.variable} ${jakarta.variable} antialiased`}>
       <body className="min-h-dvh">
+        <div className="taches" aria-hidden="true">
+          <span className="bg-soleil" style={{ width: 420, height: 380, top: -120, right: -140 }} />
+          <span className="bg-pousse" style={{ width: 360, height: 340, bottom: -120, left: -120 }} />
+          <span className="bg-orange" style={{ width: 220, height: 200, top: "40%", right: -90 }} />
+          <span className="bg-citron" style={{ width: 180, height: 170, top: "18%", left: -70 }} />
+        </div>
         <header className="sticky top-0 z-20 border-b border-trait bg-creme/95 backdrop-blur">
           <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-2">
-            <Link href="/" className="font-titre text-xl font-semibold text-sauge-fonce">
+            <Link href="/" className="font-titre text-2xl font-extrabold tracking-tight text-tomate">
               {NOM_APPLI}
             </Link>
             <NavigationHaut />

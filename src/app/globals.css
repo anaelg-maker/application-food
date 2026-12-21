@@ -1,21 +1,31 @@
 @import "tailwindcss";
 
-/* Direction artistique « Marché du dimanche » : crème, vert sauge, terracotta. */
+/* Direction artistique « Potager vitaminé » (choisie le 21/12) : fond crème, cartes blanches,
+   tomate pour l'action, soleil, orange et verts en taches de couleur.
+   Les noms « sauge » et « terracotta » sont gardés pour ne pas tout renommer :
+   sauge = couleur d'action (tomate), terracotta = accent chaud (orange). */
 @theme {
-  --color-creme: #f6efe2;
-  --color-creme-fonce: #ece2cf;
-  --color-carte: #fffbf4;
-  --color-encre: #2b2a24;
-  --color-gris: #5e5a50;
-  --color-trait: #ddd2bd;
-  --color-sauge: #4a6636;
-  --color-sauge-fonce: #3a5229;
-  --color-sauge-clair: #dfe7d4;
-  --color-terracotta: #a44a28;
-  --color-terracotta-clair: #f3dccf;
+  --color-creme: #fff5e6;
+  --color-creme-fonce: #ffe9c7;
+  --color-carte: #ffffff;
+  --color-encre: #2a1f14;
+  --color-gris: #6b5a48;
+  --color-trait: #f2dfc2;
+  --color-sauge: #d42b19;
+  --color-sauge-fonce: #a81f10;
+  --color-sauge-clair: #ffe3dc;
+  --color-terracotta: #b35400;
+  --color-terracotta-clair: #fff0cc;
+  --color-tomate: #e0301e;
+  --color-soleil: #ffb800;
+  --color-orange: #ff8a00;
+  --color-pousse: #4cc24a;
+  --color-pousse-fonce: #1f7a1d;
+  --color-pousse-clair: #def5d6;
+  --color-citron: #8bd33c;
 
   --font-sans: var(--font-inter), system-ui, sans-serif;
-  --font-titre: var(--font-fraunces), Georgia, serif;
+  --font-titre: var(--font-jakarta), system-ui, sans-serif;
 
   --radius-carte: 1.25rem;
 }
@@ -32,4 +42,18 @@ body {
 :focus-visible {
   outline: 3px solid var(--color-sauge);
   outline-offset: 2px;
+}
+
+/* Taches de couleur sur le fond crème, derrière le contenu. */
+.taches {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+.taches span {
+  position: absolute;
+  border-radius: 48% 52% 60% 40% / 55% 45% 55% 45%;
+  opacity: 0.22;
 }

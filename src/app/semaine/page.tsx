@@ -22,7 +22,7 @@ function RappelBudget({ budget }: { budget: number | null }) {
   return (
     <div className="rounded-carte border border-trait bg-carte p-5">
       {budget ? (
-        <p className="font-titre text-xl font-semibold">Ton budget : {formaterPrix(budget)} par semaine</p>
+        <p className="font-titre text-xl font-extrabold">Ton budget : {formaterPrix(budget)} par semaine</p>
       ) : (
         <p className="text-sm">
           <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
@@ -44,7 +44,7 @@ export default async function PageSemaine() {
   if (!profil) {
     return (
       <div className="mx-auto flex max-w-sm flex-col items-center gap-4 py-12 text-center">
-        <h1 className="font-titre text-3xl font-semibold">Ma semaine</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Ma semaine</h1>
         <p className="text-gris">
           {supabaseEstConfigure
             ? "Crée un compte pour choisir tes recettes de la semaine."
@@ -67,7 +67,7 @@ export default async function PageSemaine() {
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-semibold">Ma semaine</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Ma semaine</h1>
         <p className="mt-1 text-gris">Semaine du {formaterJour(lundiDeLaSemaine())}</p>
       </div>
 
@@ -95,7 +95,7 @@ export default async function PageSemaine() {
                   <div>
                     <Link
                       href={`/recettes/${recette.slug}`}
-                      className="block font-titre text-lg font-semibold hover:text-sauge-fonce"
+                      className="block font-titre text-lg font-extrabold hover:text-sauge-fonce"
                     >
                       {recette.titre}
                     </Link>

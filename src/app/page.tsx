@@ -50,7 +50,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
   return (
     <div className="flex flex-col gap-6">
       <section className="flex flex-col gap-1">
-        <h1 className="font-titre text-3xl font-semibold md:text-4xl">
+        <h1 className="font-titre text-3xl font-extrabold md:text-4xl">
           {profil?.prenom ? `Qu'est-ce qu'on mange, ${profil.prenom} ?` : "Qu'est-ce qu'on mange ?"}
         </h1>
         <p className="text-gris">
@@ -64,7 +64,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
       </section>
 
       {compteSupprime && (
-        <p role="status" className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+        <p role="status" className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
           Ton compte et tes données ont bien été supprimés.
         </p>
       )}

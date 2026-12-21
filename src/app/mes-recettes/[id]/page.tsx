@@ -27,7 +27,7 @@ export default async function PageRecettePerso({ params }: PageProps<"/mes-recet
       </Link>
       <header className="flex flex-col gap-3">
         <p className="text-sm font-medium tracking-wide text-terracotta uppercase">Ma recette · visible par toi seul</p>
-        <h1 className="font-titre text-3xl leading-tight font-semibold">{recette.titre}</h1>
+        <h1 className="font-titre text-3xl leading-tight font-extrabold">{recette.titre}</h1>
         {(recette.credit_source || recette.source_url) && (
           <p className="-mt-1 text-sm text-gris">
             Inspirée de{" "}
@@ -51,7 +51,7 @@ export default async function PageRecettePerso({ params }: PageProps<"/mes-recet
         </ul>
       </header>
       <section className="rounded-carte border border-trait bg-carte p-5">
-        <h2 className="font-titre text-xl font-semibold">
+        <h2 className="font-titre text-xl font-extrabold">
           Ingrédients <span className="font-sans text-base font-normal text-gris">pour {recette.portions} pers.</span>
         </h2>
         <ul className="mt-3 divide-y divide-trait">
@@ -64,7 +64,7 @@ export default async function PageRecettePerso({ params }: PageProps<"/mes-recet
         </ul>
       </section>
       <section>
-        <h2 className="font-titre text-xl font-semibold">Étapes</h2>
+        <h2 className="font-titre text-xl font-extrabold">Étapes</h2>
         <ol className="mt-3 flex flex-col gap-4">
           {recette.etapes.map((etape, n) => (
             <li key={n} className="flex gap-4">

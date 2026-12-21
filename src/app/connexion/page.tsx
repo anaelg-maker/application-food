@@ -11,7 +11,7 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
   return (
     <div className="mx-auto flex max-w-sm flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-semibold">Se connecter</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Se connecter</h1>
         <p className="mt-1 text-gris">Content de te revoir.</p>
       </div>
       <AvertissementSupabase />
@@ -21,7 +21,7 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
         </p>
       )}
       {typeof suite === "string" && suite.startsWith("/recettes/") && (
-        <p className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+        <p className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
           Connecte-toi pour ajouter cette recette à ta semaine.
         </p>
       )}

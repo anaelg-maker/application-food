@@ -73,7 +73,7 @@ export default async function PagePlacard() {
   if (!profil) {
     return (
       <div className="mx-auto flex max-w-sm flex-col items-center gap-4 py-12 text-center">
-        <h1 className="font-titre text-3xl font-semibold">Mon placard</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Mon placard</h1>
         <p className="text-gris">
           {supabaseEstConfigure
             ? "Crée un compte pour noter ce que tu as chez toi : on ne te le fera pas racheter."
@@ -109,7 +109,7 @@ export default async function PagePlacard() {
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-semibold">Mon placard</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Mon placard</h1>
         <p className="mt-1 text-gris">
           Ce que tu as déjà chez toi sort de ta liste de courses. Indique les quantités si tu veux : ce que tu cuisines
           s&apos;en déduit tout seul. Quand tu n&apos;en as plus, il revient dans tes prochaines courses.
@@ -174,7 +174,7 @@ export default async function PagePlacard() {
       ) : (
         groupes.map((g) => (
           <section key={g.rayon} className="rounded-carte border border-trait bg-carte p-4">
-            <h2 className="font-titre text-lg font-semibold">{LIBELLES_RAYONS[g.rayon] ?? "Divers"}</h2>
+            <h2 className="font-titre text-lg font-extrabold">{LIBELLES_RAYONS[g.rayon] ?? "Divers"}</h2>
             <ul className="mt-2 divide-y divide-trait">
               {g.articles.map((a) => (
                 <li key={a.nom} className="relative flex min-h-12 flex-wrap items-center gap-x-1 gap-y-1 py-1">

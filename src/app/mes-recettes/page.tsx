@@ -14,7 +14,7 @@ export default async function PageMesRecettes() {
   if (!profil) {
     return (
       <div className="mx-auto flex max-w-sm flex-col items-center gap-4 py-12 text-center">
-        <h1 className="font-titre text-3xl font-semibold">Mes recettes</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Mes recettes</h1>
         <p className="text-gris">Crée un compte pour ajouter tes propres recettes, depuis un lien ou une photo.</p>
         <Link
           href="/inscription"
@@ -30,7 +30,7 @@ export default async function PageMesRecettes() {
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-semibold">Mes recettes</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Mes recettes</h1>
         <p className="mt-1 text-gris">Une vidéo TikTok, un site de recettes, une page de livre en photo : l&apos;IA la met au propre.</p>
       </div>
       <ImportRecette actif={iaDisponible()} />

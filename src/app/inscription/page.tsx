@@ -10,7 +10,7 @@ export default function PageInscription() {
   return (
     <div className="mx-auto flex max-w-sm flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-semibold">Créer un compte</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Créer un compte</h1>
         <p className="mt-1 text-gris">Gratuit, en 30 secondes. Tu choisiras ton régime et ton budget juste après.</p>
       </div>
       <AvertissementSupabase />

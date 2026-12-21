@@ -7,9 +7,9 @@ export const metadata: Metadata = { title: "Confidentialité" };
 // Les passages entre crochets sont à compléter.
 export default function PageConfidentialite() {
   return (
-    <article className="mx-auto flex max-w-2xl flex-col gap-6 [&_h2]:font-titre [&_h2]:text-xl [&_h2]:font-semibold [&_li]:ml-5 [&_li]:list-disc [&_p]:text-encre/90">
+    <article className="mx-auto flex max-w-2xl flex-col gap-6 [&_h2]:font-titre [&_h2]:text-xl [&_h2]:font-extrabold [&_li]:ml-5 [&_li]:list-disc [&_p]:text-encre/90">
       <header>
-        <h1 className="font-titre text-3xl font-semibold">Tes données et ta vie privée</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Tes données et ta vie privée</h1>
         <p className="mt-2 text-gris">Dernière mise à jour : 20 décembre 2026</p>
       </header>
 

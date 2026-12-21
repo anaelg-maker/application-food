@@ -78,7 +78,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         <p className="text-sm font-medium tracking-wide text-terracotta uppercase">
           Cuisine {libelleOrigine(recette.origine).toLowerCase()}
         </p>
-        <h1 className="font-titre text-3xl leading-tight font-semibold md:text-4xl">{recette.titre}</h1>
+        <h1 className="font-titre text-3xl leading-tight font-extrabold md:text-4xl">{recette.titre}</h1>
         {recette.credit_source && (
           <p className="-mt-1 text-sm text-gris">
             Inspirée de{" "}
@@ -114,7 +114,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         {recette.regimes.length > 0 && (
           <ul className="flex flex-wrap gap-2 text-xs" aria-label="Régimes compatibles">
             {recette.regimes.map((r) => (
-              <li key={r} className="rounded-full bg-sauge-clair px-2.5 py-1 font-medium text-sauge-fonce">
+              <li key={r} className="rounded-full bg-pousse-clair px-2.5 py-1 font-medium text-pousse-fonce">
                 {REGIMES[r]}
               </li>
             ))}
@@ -124,7 +124,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         <form action={(dansLaSemaine ? retirerDeLaSemaine : ajouterALaSemaine).bind(null, recette.slug)}>
           {dansLaSemaine ? (
             <div className="flex flex-wrap items-center gap-3">
-              <span className="inline-flex min-h-12 items-center gap-2 rounded-full bg-sauge-clair px-5 font-semibold text-sauge-fonce">
+              <span className="inline-flex min-h-12 items-center gap-2 rounded-full bg-pousse-clair px-5 font-semibold text-pousse-fonce">
                 <IconeCoche />
                 Dans ma semaine
               </span>
@@ -164,7 +164,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
             ].map(([libelle, valeur, unite]) => (
               <div key={libelle as string}>
                 <dt className="text-xs text-gris">{libelle}</dt>
-                <dd className="font-titre text-xl font-semibold">
+                <dd className="font-titre text-xl font-extrabold">
                   {valeur == null ? "–" : `${Number(valeur).toLocaleString("fr-FR")}`}
                   <span className="ml-0.5 font-sans text-xs font-normal text-gris">{unite}</span>
                 </dd>
@@ -179,7 +179,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
       )}
 
       {remplacements.length > 0 && (
-        <p role="status" className="rounded-xl bg-sauge-clair px-4 py-3 text-sm text-sauge-fonce">
+        <p role="status" className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
           <strong>Version adaptée à ton régime</strong> :{" "}
           {remplacements.map((r) => `${r.remplace.toLowerCase()} remplacé par ${r.par.toLowerCase()}`).join(", ")}.
         </p>
@@ -200,7 +200,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
       )}
 
       <section className="rounded-carte border border-trait bg-carte p-5">
-        <h2 className="font-titre text-xl font-semibold">
+        <h2 className="font-titre text-xl font-extrabold">
           Ingrédients <span className="font-sans text-base font-normal text-gris">pour {recette.portions} pers.</span>
         </h2>
         <ul className="mt-3 divide-y divide-trait">
@@ -223,7 +223,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
       </section>
 
       <section>
-        <h2 className="font-titre text-xl font-semibold">Étapes</h2>
+        <h2 className="font-titre text-xl font-extrabold">Étapes</h2>
         <ol className="mt-3 flex flex-col gap-4">
           {recette.etapes.map((etape, n) => (
             <li key={n} className="flex gap-4">
@@ -237,7 +237,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
       </section>
 
       <section className="rounded-carte border border-trait bg-carte p-5">
-        <h2 className="font-titre text-xl font-semibold">Ton avis</h2>
+        <h2 className="font-titre text-xl font-extrabold">Ton avis</h2>
         {!estFaite ? (
           <div className="mt-2 flex flex-col gap-3">
             <p className="text-gris">

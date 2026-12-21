@@ -14,7 +14,7 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
   if (!profil) {
     return (
       <div className="mx-auto flex max-w-sm flex-col items-center gap-4 py-12 text-center">
-        <h1 className="font-titre text-3xl font-semibold">Ton profil</h1>
+        <h1 className="font-titre text-3xl font-extrabold">Ton profil</h1>
         <p className="text-gris">
           Crée un compte pour voir les recettes adaptées à ton régime et à ton budget.
         </p>
@@ -34,7 +34,7 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
   return (
     <div className="mx-auto flex max-w-lg flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-semibold">
+        <h1 className="font-titre text-3xl font-extrabold">
           {bienvenue ? `Bienvenue${profil.prenom ? `, ${profil.prenom}` : ""} !` : "Mon profil"}
         </h1>
         <p className="mt-1 text-gris">

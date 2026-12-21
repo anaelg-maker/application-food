@@ -7,6 +7,7 @@ import { DIFFICULTES, REGIMES, TYPES_REPAS, type Difficulte, type TypeRepas } fr
 import { profilConnecte } from "@/lib/profil";
 import { chercherRecettes, origineDisponibles } from "@/lib/recettes";
 import { mesFavoris, notesMoyennes } from "@/lib/avis";
+import { langueActuelle, traducteur } from "@/i18n/serveur";
 
 const nombreOuRien = (valeur?: string) => {
   const n = Number(valeur);
@@ -19,15 +20,20 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
   const difficulte = lire("difficulte");
   const compteSupprime = lire("compte") === "supprime";
 
-  const [profil, origines] = await Promise.all([profilConnecte(), origineDisponibles()]);
+  const [profil, origines, t, langue] = await Promise.all([
+    profilConnecte(),
+    origineDisponibles(),
+    traducteur(),
+    langueActuelle(),
+  ]);
   // Le régime et l'objectif du profil filtrent le feed automatiquement.
   const restrictions = profil?.regimes ?? [];
   const objectif = profil?.objectif ?? null;
   const adaptations = [
-    ...restrictions.map((r) => REGIMES[r]),
-    ...(objectif ? [REGIMES[objectif]] : []),
-    ...(profil?.allergies ?? []).map((a) => `sans ${ALLERGENES[a].toLowerCase()}`),
-    ...(profil?.aliments_evites ?? []).map((a) => `sans ${a.toLowerCase()}`),
+    ...restrictions.map((r) => t(REGIMES[r])),
+    ...(objectif ? [t(REGIMES[objectif])] : []),
+    ...(profil?.allergies ?? []).map((a) => t("sans {aliment}", { aliment: t(ALLERGENES[a]).toLowerCase() })),
+    ...(profil?.aliments_evites ?? []).map((a) => t("sans {aliment}", { aliment: a.toLowerCase() })),
   ];
 
   const voirFavoris = lire("favoris") === "1" && profil != null;
@@ -51,13 +57,13 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
     <div className="flex flex-col gap-6">
       <section className="flex flex-col gap-1">
         <h1 className="font-titre text-3xl font-extrabold md:text-4xl">
-          {profil?.prenom ? `Qu'est-ce qu'on mange, ${profil.prenom} ?` : "Qu'est-ce qu'on mange ?"}
+          {profil?.prenom ? t("Qu'est-ce qu'on mange, {prenom} ?", { prenom: profil.prenom }) : t("Qu'est-ce qu'on mange ?")}
         </h1>
         <p className="text-gris">
-          Des recettes simples, rapides et économiques.{" "}
+          {t("Des recettes simples, rapides et économiques.")}{" "}
           {profil && (
             <Link href="/mes-recettes" className="font-medium whitespace-nowrap text-sauge underline underline-offset-4">
-              + Ajouter ma recette
+              {t("+ Ajouter ma recette")}
             </Link>
           )}
         </p>
@@ -65,7 +71,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
 
       {compteSupprime && (
         <p role="status" className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
-          Ton compte et tes données ont bien été supprimés.
+          {t("Ton compte et tes données ont bien été supprimés.")}
         </p>
       )}
 
@@ -75,9 +81,9 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
 
       {adaptations.length > 0 && (
         <p className="text-sm text-gris">
-          Adapté à ton profil : {adaptations.join(", ")}.{" "}
+          {t("Adapté à ton profil : {liste}.", { liste: adaptations.join(", ") })}{" "}
           <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
-            Modifier
+            {t("Modifier")}
           </Link>
         </p>
       )}
@@ -86,25 +92,25 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
         <div className="rounded-carte border border-dashed border-trait p-8 text-center">
           {voirFavoris && favoris.length === 0 ? (
             <>
-              <p className="font-titre text-xl">Pas encore de favori.</p>
-              <p className="mt-1 text-gris">Ouvre une recette et appuie sur « Favori » pour la retrouver ici.</p>
+              <p className="font-titre text-xl">{t("Pas encore de favori.")}</p>
+              <p className="mt-1 text-gris">{t("Ouvre une recette et appuie sur « Favori » pour la retrouver ici.")}</p>
             </>
           ) : (
             <>
-              <p className="font-titre text-xl">Aucune recette ne correspond.</p>
-              <p className="mt-1 text-gris">Essaie d&apos;enlever un filtre ou de chercher un autre mot.</p>
+              <p className="font-titre text-xl">{t("Aucune recette ne correspond.")}</p>
+              <p className="mt-1 text-gris">{t("Essaie d'enlever un filtre ou de chercher un autre mot.")}</p>
             </>
           )}
         </div>
       ) : (
         <>
           <p className="text-sm text-gris" aria-live="polite">
-            {recettes.length} recette{recettes.length > 1 ? "s" : ""}
+            {recettes.length > 1 ? t("{n} recettes", { n: recettes.length }) : t("{n} recette", { n: recettes.length })}
           </p>
           <ul className="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-3">
             {recettes.map((r) => (
               <li key={r.slug} className="flex">
-                <CarteRecette recette={r} note={moyennes[r.slug]} favori={favoris.includes(r.slug)} />
+                <CarteRecette recette={r} note={moyennes[r.slug]} favori={favoris.includes(r.slug)} t={t} langue={langue} />
               </li>
             ))}
           </ul>

@@ -1,19 +1,20 @@
+import { tt } from "@/i18n/langues";
 // Les 14 allergènes à déclaration obligatoire en Europe (règlement INCO).
 export const ALLERGENES = {
-  gluten: "Gluten",
-  crustaces: "Crustacés",
-  oeufs: "Œufs",
-  poissons: "Poissons",
-  arachides: "Arachides (cacahuètes)",
-  soja: "Soja",
-  lait: "Lait (lactose)",
-  fruits_a_coque: "Fruits à coque",
-  celeri: "Céleri",
-  moutarde: "Moutarde",
-  sesame: "Sésame",
-  sulfites: "Sulfites",
-  lupin: "Lupin",
-  mollusques: "Mollusques",
+  gluten: tt("Gluten"),
+  crustaces: tt("Crustacés"),
+  oeufs: tt("Œufs"),
+  poissons: tt("Poissons"),
+  arachides: tt("Arachides (cacahuètes)"),
+  soja: tt("Soja"),
+  lait: tt("Lait (lactose)"),
+  fruits_a_coque: tt("Fruits à coque"),
+  celeri: tt("Céleri"),
+  moutarde: tt("Moutarde"),
+  sesame: tt("Sésame"),
+  sulfites: tt("Sulfites"),
+  lupin: tt("Lupin"),
+  mollusques: tt("Mollusques"),
 } as const;
 
 export type Allergene = keyof typeof ALLERGENES;

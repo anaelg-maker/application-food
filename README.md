@@ -76,3 +76,16 @@ Les régimes halal et casher révèlent une conviction religieuse, et « sans gl
 ## Mettre en ligne (plus tard)
 
 Le plus simple est [Vercel](https://vercel.com), gratuit pour un projet perso : on relie le dépôt GitHub, on ajoute les deux variables de `.env.local`, et c'est en ligne.
+
+## Langues (traduction)
+
+L'appli existe en français, anglais, espagnol, allemand, italien et portugais (liste dans `src/i18n/langues.ts`).
+La langue suit celle du téléphone ; on peut la changer dans le Profil (gardée dans un cookie et dans `profils.langue`).
+
+- Dans le code, tout texte affiché s'écrit en français dans `t("...")` (pages) ou `tt("...")` (listes de libellés).
+- Après avoir ajouté des textes ou des recettes, lancer `GEMINI_API_KEY=... npm run traduire` :
+  seul ce qui manque est traduit par Gemini (quelques centimes). `npm run traduire -- --verifier` liste ce qui manque.
+- Traductions : `src/i18n/messages/<langue>.json` (interface, ingrédients, unités) et
+  `data/traductions/recettes.<langue>.json` (titre, description, étapes). On peut les corriger à la main.
+- Pour ajouter une langue : l'ajouter dans `src/i18n/langues.ts` et dans les imports de `src/i18n/serveur.ts`
+  et `src/i18n/recettes.ts`, puis lancer `npm run traduire`.

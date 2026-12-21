@@ -1,5 +1,7 @@
 "use server";
 
+import { LANGUES } from "@/i18n/langues";
+import { langueActuelle } from "@/i18n/serveur";
 import { revalidatePath } from "next/cache";
 import { redirect } from "next/navigation";
 import { extraireRecette, iaDisponible, lirePage, type SourceImport } from "@/lib/import-recette";
@@ -57,7 +59,8 @@ export async function importerRecette(_avant: EtatImport, form: FormData): Promi
 
   let recette;
   try {
-    recette = await extraireRecette(source);
+    const langue = await langueActuelle();
+    recette = await extraireRecette(source, LANGUES[langue].nom);
   } catch (e) {
     console.error("Extraction IA impossible :", e);
     return { erreur: "L'IA n'a pas réussi à lire la recette. Réessaie dans un instant." };

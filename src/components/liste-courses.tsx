@@ -3,6 +3,7 @@
 import { useEffect, useState, useTransition } from "react";
 import { rangerAuPlacard } from "@/app/placard/actions";
 import { formaterQuantite, type RayonCourses } from "@/lib/courses";
+import { useLangue, useT } from "@/i18n/client";
 
 // Liste cochable. Les cases cochées sont gardées sur cet appareil, pour la semaine en cours.
 export function ListeCourses({
@@ -18,6 +19,9 @@ export function ListeCourses({
   const [cochees, setCochees] = useState<Set<string>>(new Set());
   const [message, setMessage] = useState("");
   const [rangementEnCours, demarrerRangement] = useTransition();
+  const t = useT();
+  const { locale } = useLangue();
+  const quantite = (q: number | null, u: string | null) => formaterQuantite(q, u, t, locale);
 
   useEffect(() => {
     try {
@@ -52,8 +56,10 @@ export function ListeCourses({
       const n = await rangerAuPlacard(aRanger.map((a) => ({ nom: a.nom, quantite: a.quantite, unite: a.unite })));
       setMessage(
         n > 0
-          ? `${n} article${n > 1 ? "s" : ""} d'épicerie rangé${n > 1 ? "s" : ""} dans ton placard.`
-          : "Ces articles étaient déjà dans ton placard.",
+          ? n > 1
+            ? t("{n} articles d'épicerie rangés dans ton placard.", { n })
+            : t("{n} article d'épicerie rangé dans ton placard.", { n })
+          : t("Ces articles étaient déjà dans ton placard."),
       );
     });
 
@@ -65,7 +71,7 @@ export function ListeCourses({
       .map((r) => {
         const lignes = r.articles
           .filter((a) => !cochees.has(a.cle))
-          .map((a) => `- ${a.nom}${a.quantite !== null || a.unite ? ` : ${formaterQuantite(a.quantite, a.unite)}` : ""}`);
+          .map((a) => `- ${t(a.nom)}${a.quantite !== null || a.unite ? ` : ${quantite(a.quantite, a.unite)}` : ""}`);
         return lignes.length ? `${r.libelle}\n${lignes.join("\n")}` : "";
       })
       .filter(Boolean)
@@ -73,16 +79,16 @@ export function ListeCourses({
 
   const copier = async () => {
     try {
-      await navigator.clipboard.writeText(`Liste de courses\n\n${texte()}`);
-      setMessage("Liste copiée. Colle-la où tu veux (notes, message…).");
+      await navigator.clipboard.writeText(`${t("Liste de courses")}\n\n${texte()}`);
+      setMessage(t("Liste copiée. Colle-la où tu veux (notes, message…)."));
     } catch {
-      setMessage("Impossible de copier. Essaie le bouton Partager.");
+      setMessage(t("Impossible de copier. Essaie le bouton Partager."));
     }
   };
 
   const partager = async () => {
     try {
-      await navigator.share({ title: "Liste de courses", text: `Liste de courses\n\n${texte()}` });
+      await navigator.share({ title: t("Liste de courses"), text: `${t("Liste de courses")}\n\n${texte()}` });
     } catch {
       // Partage annulé ou indisponible : rien à faire.
     }
@@ -93,8 +99,8 @@ export function ListeCourses({
     if (!drive) return;
     const onglet = window.open(drive.url, "_blank", "noopener");
     navigator.clipboard
-      ?.writeText(`Liste de courses\n\n${texte()}`)
-      .then(() => setMessage(`Liste copiée. Retrouve-la dans ton presse-papiers sur ${drive.nom}.`))
+      ?.writeText(`${t("Liste de courses")}\n\n${texte()}`)
+      .then(() => setMessage(t("Liste copiée. Retrouve-la dans ton presse-papiers sur {drive}.", { drive: drive.nom })))
       .catch(() => {});
     if (!onglet) window.location.href = drive.url;
   };
@@ -108,16 +114,20 @@ export function ListeCourses({
             onClick={ouvrirDrive}
             className="min-h-12 rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce"
           >
-            Commander sur {drive.nom} ↗
+            {t("Commander sur {drive} ↗", { drive: drive.nom })}
           </button>
           <p className="text-center text-xs text-gris">
-            Ta liste est copiée en même temps. Le panier rempli automatiquement arrivera plus tard.
+            {t("Ta liste est copiée en même temps. Le panier rempli automatiquement arrivera plus tard.")}
           </p>
         </div>
       )}
       <div className="flex flex-wrap items-center justify-between gap-3">
         <p className="text-sm text-gris" aria-live="polite">
-          {restants === 0 ? "Tout est dans le panier !" : `${restants} article${restants > 1 ? "s" : ""} sur ${total} à acheter`}
+          {restants === 0
+            ? t("Tout est dans le panier !")
+            : restants > 1
+              ? t("{n} articles sur {total} à acheter", { n: restants, total })
+              : t("{n} article sur {total} à acheter", { n: restants, total })}
         </p>
         <div className="flex gap-2">
           <button
@@ -125,7 +135,7 @@ export function ListeCourses({
             onClick={copier}
             className="min-h-11 rounded-full border border-trait bg-carte px-4 text-sm font-medium hover:border-sauge"
           >
-            Copier
+            {t("Copier")}
           </button>
           {typeof navigator !== "undefined" && "share" in navigator && (
             <button
@@ -133,7 +143,7 @@ export function ListeCourses({
               onClick={partager}
               className="min-h-11 rounded-full bg-sauge px-4 text-sm font-medium text-white hover:bg-sauge-fonce"
             >
-              Partager
+              {t("Partager")}
             </button>
           )}
         </div>
@@ -160,16 +170,18 @@ export function ListeCourses({
                       className="size-5 shrink-0 accent-sauge"
                     />
                     <span className={`flex-1 ${coche ? "text-gris line-through" : ""}`}>
-                      {a.nom}
+                      {t(a.nom)}
                       {a.recettes.length > 1 && (
-                        <span className="block text-xs text-gris">Pour {a.recettes.length} recettes</span>
+                        <span className="block text-xs text-gris">{t("Pour {n} recettes", { n: a.recettes.length })}</span>
                       )}
                       {a.dejaAuPlacard && (
-                        <span className="block text-xs text-sauge-fonce">Tu en as déjà {a.dejaAuPlacard} au placard</span>
+                        <span className="block text-xs text-sauge-fonce">
+                          {t("Tu en as déjà {quantite} au placard", { quantite: a.dejaAuPlacard })}
+                        </span>
                       )}
                     </span>
                     <span className={`shrink-0 text-sm ${coche ? "text-gris line-through" : "text-gris"}`}>
-                      {formaterQuantite(a.quantite, a.unite)}
+                      {quantite(a.quantite, a.unite)}
                     </span>
                   </label>
                 </li>
@@ -186,12 +198,14 @@ export function ListeCourses({
           disabled={aRanger.length === 0 || rangementEnCours}
           className="min-h-12 w-full rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce disabled:opacity-50 sm:w-auto"
         >
-          {rangementEnCours ? "Rangement…" : "J'ai fait mes courses"}
+          {rangementEnCours ? t("Rangement…") : t("J'ai fait mes courses")}
         </button>
         <p className="text-sm text-gris">
           {aRanger.length > 0
-            ? `Range au placard ${aRanger.length} article${aRanger.length > 1 ? "s" : ""} d'épicerie coché${aRanger.length > 1 ? "s" : ""}. Le frais n'y va pas : il sera mangé dans la semaine.`
-            : "Coche ce que tu as acheté : l'épicerie (riz, épices, conserves…) ira dans ton placard."}
+            ? aRanger.length > 1
+              ? t("Range au placard {n} articles d'épicerie cochés. Le frais n'y va pas : il sera mangé dans la semaine.", { n: aRanger.length })
+              : t("Range au placard {n} article d'épicerie coché. Le frais n'y va pas : il sera mangé dans la semaine.", { n: aRanger.length })
+            : t("Coche ce que tu as acheté : l'épicerie (riz, épices, conserves…) ira dans ton placard.")}
         </p>
       </div>
     </div>

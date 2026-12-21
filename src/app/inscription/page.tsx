@@ -1,17 +1,18 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { inscrire } from "@/app/compte/actions";
 import { AvertissementSupabase } from "@/components/avertissement-supabase";
 import { Champ, Formulaire } from "@/components/formulaire";
+import { titreTraduit, traducteur } from "@/i18n/serveur";
 
-export const metadata: Metadata = { title: "Créer un compte" };
+export const generateMetadata = titreTraduit("Créer un compte");
 
-export default function PageInscription() {
+export default async function PageInscription() {
+  const t = await traducteur();
   return (
     <div className="mx-auto flex max-w-sm flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-extrabold">Créer un compte</h1>
-        <p className="mt-1 text-gris">Gratuit, en 30 secondes. Tu choisiras ton régime et ton budget juste après.</p>
+        <h1 className="font-titre text-3xl font-extrabold">{t("Créer un compte")}</h1>
+        <p className="mt-1 text-gris">{t("Gratuit, en 30 secondes. Tu choisiras ton régime et ton budget juste après.")}</p>
       </div>
       <AvertissementSupabase />
       <Formulaire action={inscrire} boutonTexte="Créer mon compte">
@@ -28,15 +29,15 @@ export default function PageInscription() {
         />
       </Formulaire>
       <p className="text-center text-xs text-gris">
-        Tes données restent privées.{" "}
+        {t("Tes données restent privées.")}{" "}
         <Link href="/confidentialite" className="underline underline-offset-4">
-          Notre politique de confidentialité
+          {t("Notre politique de confidentialité")}
         </Link>
       </p>
       <p className="text-center text-sm text-gris">
-        Déjà un compte ?{" "}
+        {t("Déjà un compte ?")}{" "}
         <Link href="/connexion" className="font-medium text-sauge underline underline-offset-4">
-          Se connecter
+          {t("Se connecter")}
         </Link>
       </p>
     </div>

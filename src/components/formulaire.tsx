@@ -2,6 +2,7 @@
 
 import { useActionState } from "react";
 import type { EtatFormulaire } from "@/app/compte/actions";
+import { useT } from "@/i18n/client";
 
 type Action = (etat: EtatFormulaire, form: FormData) => Promise<EtatFormulaire>;
 
@@ -18,17 +19,18 @@ export function Formulaire({
   children: React.ReactNode;
 }) {
   const [etat, envoyer, enCours] = useActionState(action, {});
+  const t = useT();
   return (
     <form action={envoyer} className="flex flex-col gap-5">
       {children}
       {etat.erreur && (
         <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm text-terracotta">
-          {etat.erreur}
+          {t(etat.erreur)}
         </p>
       )}
       {etat.message && (
         <p role="status" className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
-          {etat.message}
+          {t(etat.message)}
         </p>
       )}
       <button
@@ -38,7 +40,7 @@ export function Formulaire({
           danger ? "bg-terracotta hover:brightness-90" : "bg-sauge hover:bg-sauge-fonce"
         }`}
       >
-        {enCours ? "Un instant…" : boutonTexte}
+        {enCours ? t("Un instant…") : t(boutonTexte)}
       </button>
     </form>
   );
@@ -50,20 +52,22 @@ export function Champ({
   ...props
 }: React.InputHTMLAttributes<HTMLInputElement> & { label: string; aide?: string; name: string }) {
   const id = `champ-${props.name}`;
+  const t = useT();
   return (
     <div className="flex flex-col gap-1.5">
       <label htmlFor={id} className="text-sm font-medium">
-        {label}
+        {t(label)}
       </label>
       <input
         id={id}
         {...props}
+        placeholder={props.placeholder && t(props.placeholder)}
         aria-describedby={aide ? `${id}-aide` : undefined}
         className="h-12 rounded-xl border border-trait bg-carte px-4 text-base focus:border-sauge"
       />
       {aide && (
         <p id={`${id}-aide`} className="text-sm text-gris">
-          {aide}
+          {t(aide)}
         </p>
       )}
     </div>

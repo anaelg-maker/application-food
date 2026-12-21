@@ -1,0 +1,1319 @@
+{
+ "aloo-gobi": {
+  "titre": "Aloo gobi",
+  "description": "Un curry indio seco y económico de patatas y coliflor con especias.",
+  "etapes": [
+   "Calienta el aceite con las semillas de comino durante un minuto.",
+   "Añade la cebolla en dados, el ajo y la guindilla picados, y sofríe durante 2 minutos.",
+   "Añade la sal y todas las especias, y remueve un minuto.",
+   "Añade las patatas en cubos y un vaso de agua, y deja cocer 5 minutos.",
+   "Añade la coliflor en ramitos y los tomates en dados, y deja cocer hasta que las patatas estén tiernas, removiendo poco. Añade un poco más de agua si se seca.",
+   "Espolvorea con cilantro, rocía con limón y sirve con arroz o pan."
+  ]
+ },
+ "arepas-reina-pepiada": {
+  "titre": "Arepas reina pepiada",
+  "description": "Arepas venezolanas de maíz rellenas de pollo desmenuzado, aguacate y lima.",
+  "etapes": [
+   "Para el relleno, mezcla el pollo desmenuzado, los aguacates machacados, la mayonesa, el jugo de lima, el cilantro, sal y pimienta. Reserva en la nevera.",
+   "Mezcla la harina de maíz con sal y añade poco a poco 30 cl de agua tibia mientras amasas.",
+   "Deja reposar 10 minutos. La masa debe quedar húmeda pero firme, sin agrietarse cuando la aplastes.",
+   "Forma 4 arepas gruesas y cocínalas en la sartén de 5 a 7 minutos por cada lado.",
+   "Ábrelas por la mitad y rellénalas generosamente."
+  ]
+ },
+ "avocado-toast-saumon-oeuf": {
+  "titre": "Avocado toast con salmón y huevo mollet",
+  "description": "Tostadas de aguacate chafado con limón y pimentón, con salmón ahumado, huevo mollet y queso parmesano.",
+  "etapes": [
+   "Cocina los huevos 6 minutos en agua hirviendo, pásalos por agua fría y pélalos.",
+   "Chafa los aguacates con sal, pimienta, pimentón y zumo de limón.",
+   "Tuesta el pan y unta el aguacate encima.",
+   "Añade un chorrito de aceite, una loncha de salmón, el huevo cortado por la mitad y unas virutas de parmesano."
+  ]
+ },
+ "baghrir": {
+  "titre": "Baghrir",
+  "description": "Los crepes marroquíes de mil agujeros, ligeros y esponjosos, hechos en batidora y cocinados por un solo lado.",
+  "etapes": [
+   "En la batidora, pon la sémola, la harina, el azúcar, una pizca de sal, la levadura en polvo y la levadura de panadería.",
+   "Añade 4 vasos de agua templada (usando el mismo vaso) y bate durante 5 minutos a máxima velocidad.",
+   "Deja reposar hasta que la masa haga burbujas.",
+   "Vierte un cucharón en una sartén antiadherente caliente y cocina por un solo lado, sin dar la vuelta, hasta que la superficie esté llena de agujeros y seca.",
+   "Sirve con mantequilla derretida y miel."
+  ]
+ },
+ "banana-bread-gourmand": {
+  "titre": "Banana bread delicioso",
+  "description": "El banana bread definitivo sin báscula: plátanos, compota, chocolate, nueces de pecán y crema de cacahuete.",
+  "etapes": [
+   "Precalienta el horno a 210 °C con ventilador.",
+   "Chafa 3 plátanos y añade los huevos, el petit-suisse, la compota y la leche. Guarda el tarro de compota para medir.",
+   "Añade 3 tarros de harina, la levadura, el chocolate y las nueces, y mezcla.",
+   "Vierte en un molde para bizcocho, añade la crema de cacahuete haciendo formas, el último plátano cortado por la mitad y el azúcar de coco.",
+   "Hornea durante unos 45 minutos."
+  ]
+ },
+ "banana-bread-proteine": {
+  "titre": "Banana bread proteico",
+  "description": "Un banana bread rico en proteínas con skyr, huevos y chocolate negro, para la merienda o el desayuno.",
+  "etapes": [
+   "Precalienta el horno a 200 °C.",
+   "Chafa los plátanos y añade los huevos y el skyr.",
+   "Añade la harina, los copos, la levadura, el edulcorante y la leche, y mezcla bien.",
+   "Añade el chocolate en trozos.",
+   "Vierte en un molde para bizcocho y hornea de 35 a 40 minutos."
+  ]
+ },
+ "barres-proteinees-sans-cuisson": {
+  "titre": "Barritas proteicas sin cocción",
+  "description": "Cuatro ingredientes, nada de cocción: barritas de avena, crema de cacahuete, miel y proteína en polvo (whey).",
+  "etapes": [
+   "Mezcla los copos y la proteína en un bol grande.",
+   "Calienta un poco la crema de cacahuete con la miel entre 15 y 20 segundos en el microondas.",
+   "Viértelo sobre la mezcla seca y remueve bien.",
+   "Presiona la masa en un molde cubierto con papel de hornear.",
+   "Deja reposar de 1 a 2 horas en el frigorífico y luego corta en 10 barritas."
+  ]
+ },
+ "bibimbap-cuiseur-riz": {
+  "titre": "Bibimbap en arrocera",
+  "description": "El bibimbap coreano sin complicarte la vida: el arroz, las verduras y la ternera marinada se cocinan juntos, con un huevo y salsa gochujang.",
+  "etapes": [
+   "Lava el arroz y ponlo en la arrocera con el agua indicada.",
+   "Marina la ternera con el ajo picado, la salsa de soja, media cucharada de azúcar, un chorrito de aceite de sésamo y pimienta.",
+   "Corta las verduras en tiras finas y colócalas con la ternera sobre el arroz, sin mezclar.",
+   "Inicia la cocción normal del arroz.",
+   "Mezcla la salsa: gochujang, una cucharadita de aceite de sésamo, una de azúcar y una de vinagre.",
+   "Cocina los huevos a la plancha, remueve suavemente el arroz y sirve cada bol con un huevo y la salsa."
+  ]
+ },
+ "bissap": {
+  "titre": "Bissap (jugo de hibisco)",
+  "description": "La bebida roja de flor de hibisco, aromática con menta, piña y agua de azahar. Para preparar el día anterior.",
+  "etapes": [
+   "Enjuaga las flores de hibisco con agua fría.",
+   "Haz hervir 3 litros de agua, añade las flores y la menta, y deja hervir 30 minutos.",
+   "Cuela, añade el azúcar y mezcla para disolverlo.",
+   "Añade la vainilla, el agua de azahar y el jugo de piña.",
+   "Embotella y deja en el frigorífico toda la noche: se bebe bien frío."
+  ]
+ },
+ "bo-bun-maison": {
+  "titre": "Bo bun casero",
+  "description": "El bol vietnamita: fideos de arroz, hortalizas crudas, hierbas frescas, ternera salteada con citronela y chalotas fritas.",
+  "etapes": [
+   "Corta la ternera en tiras finas y marínala con la citronela, el ajo y la cebolla picados, sal, pimienta, cúrcuma, salsa de pescado, salsa de ostras y 2 cucharadas de aceite.",
+   "Cocina los fideos según el paquete, enjuágalos y escúrrelos.",
+   "Corta la zanahoria, la lechuga y el pepino, y pica las hierbas.",
+   "Fríe las chalotas laminadas en el aceite restante hasta que estén doradas y escúrrelas.",
+   "Saltea la ternera 2 minutos en el aceite de las chalotas.",
+   "En cada bol, pon los fideos, las verduras crudas, las hierbas, la ternera, las chalotas y los cacahuetes. Cada uno añade salsa para nems."
+  ]
+ },
+ "bolognaise-proteinee-legere": {
+  "titre": "Boloñesa proteica ligera",
+  "description": "Una boloñesa de ternera magra y yogur griego sobre espaguetis proteicos: 455 kcal por ración.",
+  "etapes": [
+   "Dora la cebolla finamente picada en una sartén caliente.",
+   "Añade la carne, salpimenta, dórala y resérvala.",
+   "En la misma sartén, pon el ajo, el tomate concentrado, los tomates, el caldo y las hierbas, y deja cocinar a fuego lento durante 10 minutos.",
+   "Vuelve a incorporar la carne y deja espesar mientras se cocina la pasta.",
+   "Fuera del fuego, añade el yogur griego para darle cremosidad a la salsa.",
+   "Mezcla con la pasta y sirve con el queso parmesano y el perejil."
+  ]
+ },
+ "bowl-falafels-houmous": {
+  "titre": "Bowl de faláfel y hummus",
+  "description": "Un bol colorido con faláfel casero cocinado sin freír, un hummus cremoso y muchas verduras crudas.",
+  "etapes": [
+   "El día anterior, pon en remojo los garbanzos secos durante 24 horas en agua fría.",
+   "Tritúralos escurridos con la cebolla, 2 dientes de ajo, la maicena, el pimentón, la cúrcuma, un poco de comino, sal, el perejil y un chorrito de agua tibia. Deja reposar 30 minutos en el frigorífico.",
+   "Para el hummus, tritura los garbanzos en conserva con un diente de ajo, el tahini, el resto del comino, sal, el zumo de limón y un poco de agua.",
+   "Forma bolitas y cocínalas 12 minutos a 200 °C en la freidora de aire, dales la vuelta y cuenta 6 minutos más (o 25 minutos en el horno).",
+   "Monta los boles con la rúcula, las verduras crudas, el aguacate, el mango, el faláfel y el hummus."
+  ]
+ },
+ "brochettes-tofu-courgette-tsukune": {
+  "titre": "Brochetas de tofu y calabacín estilo tsukune",
+  "description": "Brochetas vegetales inspiradas en los tsukune japoneses, doradas y glaseadas con salsa de soja dulce.",
+  "etapes": [
+   "Desmenuza el tofu con los dedos y ralla encima el calabacín, el jengibre y el ajo.",
+   "Añade la maicena y mezcla bien. Con las manos mojadas, forma 6 cilindros alrededor de los palillos.",
+   "Dóralos a fuego fuerte en el aceite por todos los lados y luego resérvalos.",
+   "En la misma sartén a fuego medio, pon el azúcar y cubre con la salsa de soja. Espera 30 segundos a que el azúcar se disuelva.",
+   "Vuelve a poner las brochetas, cúbrelas bien con la salsa y sírvelas sobre arroz con pimienta y sésamo."
+  ]
+ },
+ "burrito-facon-chipotle": {
+  "titre": "Burrito estilo Chipotle",
+  "description": "El burrito generoso casero: carne desmechada, arroz, alubias, guacamole, pico de gallo y queso.",
+  "etapes": [
+   "Sofríe la carne en el aceite con la cebolla y el ajo, luego añade las especias, el azúcar, el laurel, el kétchup, el tomate triturado y agua hasta cubrir.",
+   "Tapa y deja cocinar a fuego lento 40 minutes para el pollo, 1 h 30 a 2 h para la ternera, y desmecha la carne.",
+   "Mientras tanto, cocina el arroz.",
+   "Para el pico de gallo, mezcla los tomates, una chalota y el jalapeño en dados pequeños, con un chorrito de aceite, sal y zumo de limón.",
+   "Para el guacamole, machaca los aguacates con el resto de la lima, la otra chalota picada, el cilantro, sal y pimienta.",
+   "Rellena cada tortilla con arroz, carne, alubias, lechuga, queso, crema agria y las dos salsas, y enrolla bien apretado."
+  ]
+ },
+ "butter-chicken-express": {
+  "titre": "Butter chicken exprés",
+  "description": "Una versión rápida del butter chicken, lista en un cuarto de hora, con queso batido para aportarle cremosidad.",
+  "etapes": [
+   "Empieza a cocinar el arroz. Corta el pollo en trozos.",
+   "Derrite la mantequilla en una sartén y sofríe el ajo picado.",
+   "Añade el pollo y déjalo dorar unos minutos por cada lado, luego espolvorea todas las especias y mezcla.",
+   "Vierte el tomate triturado, luego el queso batido, y remueve hasta obtener una salsa fina.",
+   "Añade el cilantro picado, la miel y la nata, mezcla una última vez y sirve con el arroz."
+  ]
+ },
+ "butter-chicken-proteine": {
+  "titre": "Butter chicken alto en proteínas",
+  "description": "Un butter chicken ligero y rico en proteínas, perfecto para preparar tus comidas de la semana.",
+  "etapes": [
+   "Corta el pollo en cubos y marínalo con el yogur, 1 cucharada de garam masala, 1 cucharada de pimentón, la cayena, sal y 3 dientes de ajo picados.",
+   "Dora el pollo en la sartén hasta que esté cocinado y luego resérvalo.",
+   "En la misma sartén, sofríe la cebolla picada durante 5 minutos en la mitad de la mantequilla, y añade el resto del ajo.",
+   "Añade los tomates y los anacardos y deja cocinar 15 minutos, luego añade el comino, el cilantro, el resto del pimentón y del garam masala.",
+   "Tritura la salsa con el resto de la mantequilla y la leche hasta que quede suave.",
+   "Vuelve a poner el pollo en la salsa, deja cocinar unos minutos a fuego lento y sirve."
+  ]
+ },
+ "carbonara-lardons-volaille": {
+  "titre": "Carbonara con bacon de ave",
+  "description": "La verdadera carbonara sin nata, en versión sin cerdo con bacon de ave.",
+  "etapes": [
+   "Cuece los espaguetis al dente.",
+   "Dora el bacon en una sartén bien caliente, sin aceite. Retíralo y reserva la grasa.",
+   "En un bol, bate las yemas con el queso parmesano rallado y abundante pimienta.",
+   "Añade la grasa del bacon y un poco de agua de cocción, y bate hasta obtener una crema.",
+   "Vierte los espaguetis bien calientes en el bol, añade el bacon y mezcla. Prueba y añade sal solo si hace falta."
+  ]
+ },
+ "carbonara-traditionnelle": {
+  "titre": "Carbonara tradicional",
+  "description": "La receta romana: panceta, yemas de huevo, pecorino y parmesano, sin una sola gota de nata.",
+  "etapes": [
+   "Cuece los linguine en agua con poca sal; el queso y la panceta ya son salados.",
+   "Corta la panceta en dados y dórala en la sartén a fuego medio, sin grasa.",
+   "Bate las yemas con el pecorino y el parmesano rallados y la pimienta, añadiendo un poco de agua de cocción.",
+   "Fuera del fuego, vierte la pasta escurrida en la sartén con la panceta, luego la crema de huevo, y mezcla rápidamente para que la salsa nape la pasta sin cuajarse en tortilla.",
+   "Sirve al momento con un toque de pimienta."
+  ]
+ },
+ "chai-latte-maison": {
+  "titre": "Chai latte casero",
+  "description": "Una bebida de avena infusionada con canela, cardamomo y clavo, suavizada con miel.",
+  "etapes": [
+   "Pon la leche de avena en un cazo con las ramas de canela, el cardamomo, los clavos de olor y la miel.",
+   "Deja infusionar unos diez minutos a fuego medio, sin dejar que hierva.",
+   "Vierte en una taza colándolo con un colador pequeño para retirar las especias.",
+   "Si quieres, añade un poco de leche espumada y espolvorea con canela."
+  ]
+ },
+ "chakchouka-une-poele": {
+  "titre": "Shakshuka en una sola sartén",
+  "description": "Huevos cocinados en una salsa de tomate y pimiento bien especiada, con yogur fresco y queso feta por encima.",
+  "etapes": [
+   "Sofríe la cebolla picada durante 5 minutos en aceite a fuego medio.",
+   "Cuando tome color, añade el pimiento en tiras y las especias, vierte el vino blanco y deja cocinar a fuego lento de 5 a 8 minutos.",
+   "Añade los tomates, un poco de agua, el orégano, el laurel, el azúcar, la sal y la pimienta, y deja cocinar a fuego lento durante 15 minutos.",
+   "Haz dos huecos en la salsa y casca un huevo en cada uno.",
+   "Deja cocinar a fuego lento hasta que la clara esté cuajada y la yema siga líquida.",
+   "Decora con yogur griego, feta desmenuzado y perejil, y sirve con pan tostado."
+  ]
+ },
+ "cheese-naan-poulet": {
+  "titre": "Naan de queso con pollo",
+  "description": "Panecillos a la sartén rellenos de pollo a la crema y queso fundente.",
+  "etapes": [
+   "Corta el pollo en dados pequeños y sazónalo con la sal, la pimienta, el pimentón, el curry, el ajo y el aceite.",
+   "Cocínalo en la sartén, luego añade la nata y el queso rallado y mezcla.",
+   "Corta la masa de pizza en 6 trozos. Pon sobre cada uno una loncha de cheddar, un poco de pollo a la crema y mozzarella.",
+   "Cierra cada trozo pellizcando bien los bordes y luego aplástalo con la mano.",
+   "Cocina los naans en la sartén unos 2 minutos por cada lado, hasta que estén dorados."
+  ]
+ },
+ "chia-parfait-framboise-proteine": {
+  "titre": "Parfait de chía y frambuesa proteico",
+  "description": "Vasitos de chía pudding con frambuesas y yogur griego, con unos 25 g de proteína por ración.",
+  "etapes": [
+   "Tritura 130 g de frambuesas con la leche, el jarabe y la vainilla.",
+   "Vierte en un tarro, añade las semillas de chía y mezcla.",
+   "Deja reposar en la nevera durante 2 horas o toda la noche.",
+   "Monta los vasitos alternando el chía pudding, el yogur griego y las frambuesas."
+  ]
+ },
+ "chia-pudding-mangue-banane": {
+  "titre": "Chia pudding de mango y plátano",
+  "description": "Un pudding de semillas de chía con leche y crema de cacahuete, acompañado de mango, plátano, coco y pistachos.",
+  "etapes": [
+   "Mezcla la leche, las semillas de chía, la miel y la crema de cacahuete.",
+   "Deja reposar en la nevera al menos 2 horas, o toda la noche.",
+   "Decora con trozos de mango y plátano, coco rallado y pistachos picados."
+  ]
+ },
+ "chicken-adobo": {
+  "titre": "Chicken adobo",
+  "description": "El plato filipino: muslos de pollo guisados en salsa de soja, vinagre, ajo y laurel.",
+  "etapes": [
+   "Retira la grasa del pollo y márcalo por todos los lados.",
+   "Añade la cebolla picada, el ajo y la pimienta, y deja que se ablanden.",
+   "Vierte la salsa de soja, el vinagre, el azúcar, el laurel y el agua justa para cubrir.",
+   "Tapa y deja cocinar a fuego lento 15 minutos, luego destapa y deja reducir unos 10 minutos.",
+   "Prueba, ajusta de sal y sirve con arroz y cebolleta."
+  ]
+ },
+ "chili-con-carne-leger": {
+  "titre": "Chili con carne ligero",
+  "description": "Un chili con carne magra, alubias rojas y pimiento, con unas 230 kcal por ración.",
+  "etapes": [
+   "Corta la cebolla, el pimiento y el chile en dados. Ponte guantes para el chile.",
+   "Sofríe las verduras 5 minutos en una cucharada de aceite a fuego medio.",
+   "Sazona con sal, pimienta, ajo, pimentón y cayena.",
+   "Mueve las verduras hacia un lado, añade el resto del aceite, dora la carne y mézclalo todo.",
+   "Añade el tomate concentrado y la passata y deja cocer a fuego lento 15 minutes.",
+   "Añade las alubias unos minutos antes de terminar. Sirve con arroz o nachos."
+  ]
+ },
+ "chorba-beida": {
+  "titre": "Chorba beida",
+  "description": "La sopa blanca argelina del Ramadán, con cordero, pollo y albóndigas, ligada con yema de huevo y limón.",
+  "etapes": [
+   "Forma bolitas pequeñas con la carne picada sazonada.",
+   "Dora el cordero, las albóndigas y el pollo en trozos en el aceite, con sal y pimienta.",
+   "Añade la cebolla y el ajo triturados, luego el perejil picado y el ras el hanout.",
+   "Vierte medio vaso de agua hirviendo, añade el apio, tapa unos minutos, cubre con agua y deja cocinar a fuego lento durante 30 minutos.",
+   "Añade los fideos (no demasiados, que se hinchan) y el chile, y deja cocinar de 10 a 15 minutos.",
+   "Fuera del fuego, mezcla la yema de huevo con el jugo de limón y un poco de caldo, viértelo en la sopa y añade el cilantro."
+  ]
+ },
+ "chorba-frik": {
+  "titre": "Chorba frik",
+  "description": "La sopa tunecina de Ramadán con cebada partida y carne, sazonada con harissa y ras el hanout.",
+  "etapes": [
+   "Sofríe la cebolla finamente picada y la carne en trozos en el aceite.",
+   "Añade la sal, la pimienta y las especias, luego el tomate concentrado y la harissa.",
+   "Vierte 75 cl de agua caliente, añade el laurel y deja cocinar unos 45 minutos, hasta que la carne esté tierna.",
+   "Añade la cebada en forma de lluvia removiendo y deja cocinar 15 minutos.",
+   "Al final, añade el perejil y el ajo picados."
+  ]
+ },
+ "chorba-mfawra": {
+  "titre": "Chorba mfawra",
+  "description": "Una chorba tunecina ligera al vapor, con verduras, pasta corta, harissa y menta.",
+  "etapes": [
+   "Pica la cebolla y el perejil, corta las zanahorias en dados pequeños y las espinacas en tiras.",
+   "En un bol grande, mezcla las verduras, los guisantes y la pasta cruda con el tomate concentrado, la harissa, las especias, sal y el aceite.",
+   "Pon todo en la cesta de una cuscusera o vaporera y cocina al vapor durante 30 minutos, removiendo a mitad de cocción.",
+   "Sirve caliente, con un chorrito de aceite y un poco de limón si te gusta."
+  ]
+ },
+ "chou-fleur-roti-epices": {
+  "titre": "Coliflor asada con especias",
+  "description": "Coliflor asada al horno con salsa de soja, cúrcuma y curry, que da ganas de comerla más a menudo.",
+  "etapes": [
+   "Precalienta el horno a 200 °C.",
+   "Corta la coliflor en ramilletes pequeños.",
+   "Mézclalos con el aceite, la salsa de soja, las especias, sal y pimienta.",
+   "Extiéndelos en una bandeja de horno cubierta con papel vegetal, sin amontonar.",
+   "Asa durante 20 minutos y sirve con arroz basmati."
+  ]
+ },
+ "churros-sans-oeufs": {
+  "titre": "Churros sin huevo",
+  "description": "Churros caseros con solo harina, agua, azúcar y sal, fritos y rebozados en azúcar.",
+  "etapes": [
+   "Lleva a ebullición 40 cl de agua con una pizca de sal y una cucharada de azúcar.",
+   "Vierte la harina de golpe y mezcla sin parar, luego termina fuera del fuego. Hace falta fuerza: un robot de cocina ayuda.",
+   "Pon la masa en una manga pastelera con boquilla rizada resistente.",
+   "Haz caer las tiras de masa en el aceite bien caliente, dóralos y escúrrelos.",
+   "Rebózalos en azúcar."
+  ]
+ },
+ "citronnade-algerienne": {
+  "titre": "Limonada argelina",
+  "description": "La limonada cremosa con leche y agua de azahar, muy refrescante, que se bebe mucho en Argelia.",
+  "etapes": [
+   "Corta los 4 limones en trozos, pelando 2 de ellos.",
+   "Bátelos con 1,5 litros de agua y un cubito de hielo.",
+   "Cuela para retirar la pulpa y las semillas.",
+   "Vuelve a poner en la batidora con la leche, el agua de azahar, el azúcar, el azúcar vainillado y la menta, y bate de nuevo.",
+   "Sirve muy fría con cubitos de hielo."
+  ]
+ },
+ "citronnade-menthe": {
+  "titre": "Limonada con menta",
+  "description": "Una limonada casera muy aromática gracias a la piel rallada mezclada con el azúcar y la menta.",
+  "etapes": [
+   "Saca la ralladura de los limones tomando solo la parte amarilla, no la piel blanca que es amarga.",
+   "Frota la ralladura entre tus manos con el azúcar y unas hojas de menta para liberar los aromas.",
+   "Pon este azúcar en una jarra y exprime el jugo de los limones encima.",
+   "Añade cubitos de hielo, unas rodajas de lima y el resto de la menta, y completa con 1,2 litros de agua.",
+   "Remueve, prueba y ajusta el azúcar."
+  ]
+ },
+ "colombo-poulet": {
+  "titre": "Colombo de pollo",
+  "description": "El plato antillano de pollo marinado con especias colombo, con berenjenas y patatas en una salsa bien espesa.",
+  "etapes": [
+   "Haz marinar el pollo con el jugo de un limón y medio, el massalé, el polvo de colombo, el ajo, los chiles, una cucharada de sal y un chorrito de aceite, idealmente desde el día anterior o al menos durante 2 horas.",
+   "Calienta el aceite en una cazuela y dora el pollo. Puedes añadir una cebolla.",
+   "Añade un poco de agua y deja cocinar 20 minutos, agregando más agua si se seca.",
+   "Añade las berenjenas en trozos cuando el pollo esté cocinado, y deja cocinar 15 minutos.",
+   "Añade las patatas en cubos y deja cocinar otros 15 minutos.",
+   "Riega con el jugo del medio limón restante y sirve con arroz."
+  ]
+ },
+ "cookies-beurre-cacahuete": {
+  "titre": "Galletas saludables de crema de cacahuete",
+  "description": "Galletas tiernas sin mantequilla ni huevos, con compota, crema de cacahuete, avena y chocolate negro.",
+  "etapes": [
+   "Precalienta el horno a 200 °C.",
+   "Mezcla la compota, el azúcar y la crema de cacahuete.",
+   "Añade los copos de avena (enteros o triturados en polvo) y la levadura, luego el chocolate en trozos.",
+   "Forma bolas y aplástalas sobre una bandeja cubierta con papel de hornear.",
+   "Hornea de 6 a 7 minutos: se endurecerán al enfriarse."
+  ]
+ },
+ "crepes-faciles": {
+  "titre": "Crêpes fáciles",
+  "description": "Una masa de crêpes sencilla para unas quince crêpes, perfecta para la merienda.",
+  "etapes": [
+   "Mezcla la harina tamizada, una pizca de sal, el azúcar y el azúcar avainillado.",
+   "Vierte la mitad de la leche batiendo, luego los huevos y después el resto de la leche.",
+   "Añade la mantequilla derretida. Si puedes, deja reposar la masa toda la noche.",
+   "Cocina las crêpes una a una en una sartén caliente ligeramente engrasada con mantequilla."
+  ]
+ },
+ "croque-monsieur-maison": {
+  "titre": "Croque-monsieur casero",
+  "description": "El croque más delicioso al horno: pan de pueblo, jamón, bechamel de queso comté y mozzarella gratinada.",
+  "etapes": [
+   "Derrite la mantequilla, añade la harina y luego la leche batiendo, hasta que la bechamel espese. Añade sal, nuez moscada y un puñado de queso comté.",
+   "Tuesta rápidamente las rebanadas de pan.",
+   "Sobre una rebanada, extiende un poco de bechamel, queso comté, 2 lonchas de jamón, más queso comté y cierra.",
+   "Cubre la parte superior con bechamel, mozzarella y queso comté.",
+   "Mete al horno unos minutos y luego bajo el gratinador hasta que esté bien dorado."
+  ]
+ },
+ "crumble-pommes-miel": {
+  "titre": "Crumble de manzana y miel",
+  "description": "Manzanas salteadas con miel y canela bajo un crumble de almendra, en raciones pequeñas al horno o en freidora de aire.",
+  "etapes": [
+   "Corta las manzanas en trozos pequeños. Saltéalas 10 minutos en una sartén con 10 g de mantequilla, la miel y la canela.",
+   "En un bol, mezcla la harina, la almendra molida y el azúcar moreno.",
+   "Añade la mantequilla con sal en dados y frota con las yemas de los dedos hasta obtener una textura de arena gruesa.",
+   "Reparte las manzanas en 3 ramequines y cubre con el crumble.",
+   "Cocina 15 minutos a 180 °C en la freidora de aire, o de 20 a 25 minutos en el horno, hasta que esté bien dorado."
+  ]
+ },
+ "curry-brocoli-pois-chiches": {
+  "titre": "Curry de brócoli y garbanzos",
+  "description": "Un curry vegetariano con leche de coco listo en 30 minutos, que se conserva muy bien para el día siguiente.",
+  "etapes": [
+   "Sofríe la cebolla picada y el ajo en el aceite.",
+   "Añade las especias y déjalas tostar un minuto. Puedes sustituirlas por una cucharada de pasta de curry.",
+   "Añade los floretes de brócoli, los garbanzos y la leche de coco.",
+   "Deja cocinar a fuego lento durante 20 minutos, hasta que el brócoli esté tierno.",
+   "Rectifica la sazón y sirve con un chorrito de lima y cilantro, acompañado de arroz o un pan naan."
+  ]
+ },
+ "dahl-lentilles-corail": {
+  "titre": "Dahl de lentejas rojas",
+  "description": "Un plato indio completo y reconfortante, a base de lentejas rojas, tomates y leche de coco.",
+  "etapes": [
+   "Pica la cebolla y lava las lentejas con agua fría.",
+   "Sofríe la cebolla en aceite con el ajo, las especias y una pizca de sal. Si solo tienes cúrcuma, es suficiente.",
+   "Añade las lentejas, la leche de coco, los tomates, 25 cl de agua y la pastilla de caldo desmenuzada.",
+   "Deja cocinar a fuego lento durante 20 minutos removiendo de vez en cuando, hasta que el dahl espese.",
+   "Sirve con arroz, pan o un naan. ¡Está aún mejor recalentado al día siguiente!"
+  ]
+ },
+ "edamame-croustillants": {
+  "titre": "Edamame crujientes",
+  "description": "Edamame sazonados y asados en la freidora de aire, un snack salado, crujiente y rico en proteínas.",
+  "etapes": [
+   "Mezcla los edamame con todos los condimentos en un bol.",
+   "Cocina de 10 a 15 minutos a 180 °C en la freidora de aire hasta que estén crujientes (o unos 20 minutos en el horno)."
+  ]
+ },
+ "effiloche-pleurotes": {
+  "titre": "Setas ostra deshilachadas",
+  "description": "Setas ostra marinadas y asadas que imitan la carne deshebrada, perfectas para meter en un wrap o un bocadillo.",
+  "etapes": [
+   "Precalienta el horno a 180 °C.",
+   "Deshilacha las setas ostra a mano.",
+   "Mezcla el aceite, la salsa de soja, el sirope, 2 cucharadas de agua y las especias.",
+   "Impregna bien las setas ostra con esta marinada y extiéndelas en una bandeja.",
+   "Hornea durante unos 20 minutos removiendo a los 10 minutos, hasta que estén crujientes por encima."
+  ]
+ },
+ "energy-balls-avoine-dattes": {
+  "titre": "Energy balls de avena y dátiles",
+  "description": "Bocados energéticos sin cocción con avena, dátiles y cacao, ideales para el deporte o el senderismo.",
+  "etapes": [
+   "Tritura todos los ingredientes juntos, o los sólidos uno a uno si tu batidora es pequeña.",
+   "Ajusta con la leche hasta que la masa quede compacta.",
+   "Haz unas veinte bolitas (una porción son dos bolas).",
+   "Guárdalas una semana en el frigorífico o un mes en el congelador."
+  ]
+ },
+ "fatteh-libanais": {
+  "titre": "Fatteh libanés",
+  "description": "Un plato libanés muy sencillo: garbanzos, pan pita crujiente, salsa de tahini y aceite al pimentón.",
+  "etapes": [
+   "Precalienta el horno a 200 °C. Corta los panes pita en trozos, mézclalos con 2 cucharadas de aceite y tuéstalos unos diez minutos.",
+   "Calienta el resto del aceite y viértelo sobre el pimentón y los piñones. Deja infusionar al menos 10 minutos.",
+   "Mezcla el yogur con el tahini, el ajo rallado, el jugo de medio limón y una pizca de sal.",
+   "En una fuente, machaca ligeramente los garbanzos con un tenedor.",
+   "Cubre con el pan tostado, luego la salsa, y termina con el aceite al pimentón."
+  ]
+ },
+ "fondant-patate-douce-chocolat": {
+  "titre": "Fondant de boniato y chocolate",
+  "description": "Un fondant sin harina ni huevos, solo boniato y chocolate negro triturados, que cuaja en frío.",
+  "etapes": [
+   "Pela el boniato, córtalo en trozos y cocínalo en agua o al vapor hasta que esté muy tierno.",
+   "Derrite el chocolate al baño María.",
+   "Tritura el boniato con el chocolate derretido y un poco de jarabe de agave si lo quieres más dulce.",
+   "Cubre un molde pequeño con film transparente dejando que sobresalga y vierte la preparación.",
+   "Deja cuajar 4 h en la nevera, desmolda y espolvorea con coco rallado."
+  ]
+ },
+ "gateau-yaourt-marbre": {
+  "titre": "Bizcocho de yogur marmolado",
+  "description": "El bizcocho de yogur de nuestra infancia, en versión marmolada de vainilla y chocolate, usando el vaso para medir.",
+  "etapes": [
+   "Precalienta el horno a 180 °C y engrasa un molde con mantequilla.",
+   "Mezcla el yogur, el azúcar, el azúcar avainillado y los huevos; luego añade la harina, la levadura y el aceite, midiendo con el vaso de yogur.",
+   "Divide la masa en dos partes y añade el cacao a una de ellas.",
+   "Vierte las dos masas alternándolas en el molde y dibuja espirales con un cuchillo.",
+   "Hornea unos 35 minutos, hasta que al pinchar con la hoja del cuchillo salga limpia."
+  ]
+ },
+ "gnocchis-courgettes-haricots": {
+  "titre": "Gnocchis con calabacín y alubias",
+  "description": "Unos gnocchis más saciantes gracias a las alubias y a una crema de calabacín con albahaca y limón.",
+  "etapes": [
+   "Calienta el aceite con el ajo y cocina el calabacín en dados, con un poco de agua si hace falta.",
+   "Toma dos tercios del calabacín y tritúralos con 50 g de alubias, la albahaca, el ajo y un poco de agua fría para obtener una crema fina.",
+   "Cuece los gnocchis.",
+   "Mezclalos con el resto del calabacín y de las alubias, la crema y la ralladura de limón."
+  ]
+ },
+ "gnocchis-gratines-legumes": {
+  "titre": "Gnocchis gratinados con verduras",
+  "description": "Un plato al horno lleno de verduras asadas, gnocchis, salsa de tomate y pesto, gratinado con mozzarella.",
+  "etapes": [
+   "Precalienta el horno a 200 °C. Corta la calabaza y el calabacín en dados pequeños de un centímetro y pica la cebolla.",
+   "Ponlos en una fuente grande con el aceite, sal y pimienta, y asa durante 30 minutos removiendo de vez en cuando.",
+   "Saca la fuente y añade los gnocchis, la salsa de tomate y albahaca troceada.",
+   "Añade el pesto a toques y espolvorea la mozzarella.",
+   "Vuelve a meter al horno 15 minutos hasta que esté gratinado."
+  ]
+ },
+ "gratin-pates-courgettes-feta": {
+  "titre": "Gratinado exprés de pasta, calabacín y feta",
+  "description": "Todo en crudo en una sola fuente y directo al horno: la pasta se cocina en la nata y queda crujiente por encima.",
+  "etapes": [
+   "Precalienta el horno a 180 °C con calor giratorio y unta con aceite una fuente grande.",
+   "Corta los calabacines en dados, pica la cebolla, corta las aceitunas y los tomates secos, y pica la menta.",
+   "Pon todo en la fuente con la pasta cruda, el pimentón, la sal, la pimienta, la nata y el caldo.",
+   "Mezcla, alisa la superficie y desmenuza el queso feta.",
+   "Hornea durante 40 minutos, hasta que la parte superior esté bien dorada. Sirve con una ensalada verde."
+  ]
+ },
+ "gratin-romanesco-marrons": {
+  "titre": "Gratinado de brócoli romanesco con castañas",
+  "description": "Un gratinado vegetariano de invierno: brócoli romanesco y castañas en bechamel, gratinados con queso.",
+  "etapes": [
+   "Precalienta el horno a 200 °C. Separa el romanesco en ramilletes y cocínalos durante 8 minutos en agua hirviendo con sal.",
+   "Derrite la mantequilla, añade la harina y luego la leche poco a poco batiendo hasta que la bechamel espese. Añade sal, pimienta y nuez moscada.",
+   "Pon el romanesco y las castañas desmenuzadas en una fuente, cubre con la bechamel y espolvorea con queso.",
+   "Gratina durante 20 minutos en el horno."
+  ]
+ },
+ "gyros-poulet-four": {
+  "titre": "Gyros de pollo al horno",
+  "description": "Pollo marinado con yogur y orégano, cocinado bien compacto en un molde y luego cortado finamente, para rellenar un pan pita.",
+  "etapes": [
+   "El día anterior, mezcla el yogur, el aceite, el vinagre, el jugo de lima, el orégano, la sal, el pimentón, pimienta y el ajo picado.",
+   "Corta el pollo en tiras finas a lo largo, mézclalo con la salsa en una bolsa y déjalo una noche en el frigorífico.",
+   "Al día siguiente, prensa el pollo en un molde para bizcocho cubierto con papel de hornear.",
+   "Cocina durante 1 h 15 a 180 °C.",
+   "Desmolda, espolvorea con pimentón y orégano y corta finamente con un cuchillo.",
+   "Calienta los panes pita en la sartén y rellénalos con verduras crudas, pollo y salsa blanca."
+  ]
+ },
+ "harira": {
+  "titre": "Harira",
+  "description": "La sopa marroquí del Ramadán, con cordero, lentejas, garbanzos y hierbas frescas.",
+  "etapes": [
+   "Dora el cordero en cubos en el aceite, luego añade la cebolla picada hasta que esté traslúcida, y el apio picado.",
+   "Añade el concentrado de tomate y deja sofreír unos minutos, luego la mitad de las hierbas picadas y los tomates triturados.",
+   "Añade las lentejas lavadas, las especias, sal, pimienta y los garbanzos, y cubre con 2 litros de agua caliente.",
+   "Deja cocinar a fuego lento de 1 h 30 a 2 h, hasta que la carne esté tierna.",
+   "Disuelve la harina en agua fría y viértela removiendo para espesar. Añade los fideos y deja cocinar 10 minutos.",
+   "Añade el resto de las hierbas y sirve bien caliente con limón."
+  ]
+ },
+ "horchata": {
+  "titre": "Horchata",
+  "description": "La bebida mexicana de arroz y canela, suave y cremosa, para preparar el día anterior. Deliciosa también con un expreso.",
+  "etapes": [
+   "Pon el arroz y las ramas de canela en un recipiente grande con 1 litro de agua, cubre y deja en remojo en la nevera toda la noche.",
+   "Al día siguiente, tritúralo todo hasta que quede muy fino y luego cuela.",
+   "Añade la leche condensada y la leche evaporada, y mezcla.",
+   "Sirve sobre cubitos de hielo con una pizca de canela, y un expreso por encima si te gusta."
+  ]
+ },
+ "houmous-maison": {
+  "titre": "Hummus casero",
+  "description": "Un hummus muy cremoso al estilo restaurante libanés, con tahini, limón y un toque de yogur griego.",
+  "etapes": [
+   "Escurre y aclara bien los garbanzos. Quítales la piel si tienes tiempo, quedará más fino.",
+   "Tritúralos con el tahini, el zumo de limón, el ajo, el aceite, la sal, la pimienta y el comino.",
+   "Añade el yogur griego al final y vuelve a batir hasta que quede muy cremoso.",
+   "Sirve con perejil, un chorrito de aceite y verduras o pan."
+  ]
+ },
+ "lablabi": {
+  "titre": "Lablabi",
+  "description": "La sopa tunecina de garbanzos con comino, harissa y ajo, que se sirve sobre pan.",
+  "etapes": [
+   "Cocina los garbanzos en abundante agua (15 minutos si son de bote, 1 h 30 min si son secos).",
+   "Sazona el caldo con sal, el comino, la harissa y el ajo rallado.",
+   "Pon trozos de pan en cada cuenco.",
+   "Vierte los garbanzos y su caldo por encima, y termina con un buen chorro de aceite de oliva y un poco de limón."
+  ]
+ },
+ "lassi-mangue": {
+  "titre": "Lassi de mango",
+  "description": "La bebida india fresca y cremosa: mango, yogur, leche y un poco de miel batidos con cubitos de hielo.",
+  "etapes": [
+   "Corta el mango en dados y saca la pulpa.",
+   "Ponla en la batidora con el yogur, la leche, la miel, el zumo de media lima y unos cubitos de hielo.",
+   "Tritura de 30 a 45 segundos hasta que quede bien fino y homogéneo.",
+   "Pon cubitos de hielo y unas hojas de menta frotadas en los vasos, vierte el lassi y mezcla."
+  ]
+ },
+ "loubia-vege": {
+  "titre": "Loubia vegetariana",
+  "description": "El guiso de alubias blancas del Magreb, con tomate, pimentón y comino, rico en proteínas y muy económico.",
+  "etapes": [
+   "Pon las alubias a remojar toda la noche y luego escúrrelas.",
+   "Sofríe la cebolla picada y el ajo en un buen chorro de aceite.",
+   "Añade la pulpa de tomate, el tomate concentrado, el pimentón, la cúrcuma, sal y pimienta.",
+   "Añade las alubias y cubre con agua.",
+   "Cocina 30 minutos en la olla exprés, o alrededor de 1 h 30 min en cazuela, hasta que estén tiernas.",
+   "Añade el comino al final y espolvorea con hierbas."
+  ]
+ },
+ "lubya-haricots-rouges": {
+  "titre": "Lubya, estofado afgano de alubias rojas",
+  "description": "Un reconfortante estofado afgano de alubias rojas con tomate, comino y cilantro.",
+  "etapes": [
+   "Sofríe la cebolla picada en el aceite, luego el ajo finamente picado.",
+   "Añade el comino y el cilantro, después el tomate concentrado, y remueve durante un minuto.",
+   "Añade los tomates cherry y los tomates pelados, sal y pimienta.",
+   "Añade las alubias y vierte el caldo justo hasta cubrirlas.",
+   "Deja cocinar a fuego lento durante 15 minutos. Sirve con pan o arroz, y un poco de yogur (vegetal para una versión vegana)."
+  ]
+ },
+ "mafe-allege": {
+  "titre": "Mafé ligero",
+  "description": "El mafé senegalés con pollo, boniatos y cacahuete, en una versión más ligera y rica en proteínas.",
+  "etapes": [
+   "Dora los contramuslos de 3 a 4 minutos por cada lado en una sartén honda muy caliente y resérvalos.",
+   "Mezcla la mantequilla de cacahuete en polvo con un poco de agua para hacer una pasta.",
+   "Sofríe la cebolla, el ajo y el jengibre picados, y añade la pulpa de tomate rascando el fondo.",
+   "Añade el tomate concentrado, la pasta de cacahuete, el caldo desmenuzado y un poco de picante si te gusta.",
+   "Añade el boniato en cubos y las espinacas, y deja cocer a fuego lento hasta que esté a media cocción.",
+   "Vuelve a incorporar el pollo, tapa y deja cocer a fuego lento hasta que todo esté tierno. Sirve con un poco de arroz."
+  ]
+ },
+ "mango-sticky-rice": {
+  "titre": "Mango sticky rice en arrocera",
+  "description": "El postre tailandés con arroz pegajoso y leche de coco, servido con mango fresco. La arrocera hace casi todo el trabajo.",
+  "etapes": [
+   "Enjuaga el arroz glutinoso varias veces y cocínalo en la arrocera con 30 cl de agua.",
+   "Calienta la crema de coco con el azúcar y una pizca generosa de sal, sin dejar que hierva.",
+   "Vierte la mitad de esta salsa sobre el arroz cocido, mezcla y deja reposar para que la absorba.",
+   "Añade la maicena disuelta en una cucharada de agua al resto de la salsa y deja espesar 1 o 2 minutos.",
+   "Pela y corta los mangos en rodajas. Sirve el arroz con el mango, cubre con la salsa y espolvorea con sésamo."
+  ]
+ },
+ "mercimek-corbasi": {
+  "titre": "Sopa turca de lentejas rojas",
+  "description": "La mercimek çorbası, una sopa turca cremosa de lentejas rojas, lista en 30 minutos.",
+  "etapes": [
+   "Sofríe la cebolla picada en 2 cucharadas de aceite, luego añade el concentrado de tomate, el ajo y el comino.",
+   "Añade las lentejas lavadas, la zanahoria y la patata en dados.",
+   "Cubre con un litro de agua, añade el cubo de caldo y la sal, y deja cocinar a fuego lento 15 minutos.",
+   "Tritura hasta que quede bien cremosa.",
+   "Calienta el resto del aceite con el pimentón y viértelo sobre la sopa. Sirve con un buen chorro de limón."
+  ]
+ },
+ "mercimek-kofte": {
+  "titre": "Mercimek köfte",
+  "description": "Bocados turcos de lentejas rojas y burgul, sazonados con comino y hierbas, para comer fríos envueltos en una hoja de lechuga.",
+  "etapes": [
+   "Cocina las lentejas en el doble de su volumen de agua unos 15 minutos, hasta que absorban el agua.",
+   "Fuera del fuego, añade el burgul, mezcla, tapa y deja reposar 15 minutos.",
+   "Sofríe la parte blanca de las cebollas picadas en el aceite con el tomate concentrado.",
+   "Mezcla todo con las lentejas, el perejil, la parte verde de las cebollas picadas, el comino y la sal.",
+   "Una vez templado, forma pequeños bocados alargados apretando con la mano. Sírvelos en hojas de lechuga."
+  ]
+ },
+ "mochi-mangue-feuille-riz": {
+  "titre": "Mochi de mango exprés",
+  "description": "El truco de los mochis con papel de arroz: un bocado tierno relleno de crema y mango, en 5 minutos más un paso por el congelador.",
+  "etapes": [
+   "Corta el mango en dados pequeños.",
+   "Sumerge una oblea de arroz unos segundos en agua templada para ablandarla y colócala plana.",
+   "Pon en el centro un poco de nata montada y unos dados de mango.",
+   "Dobla la oblea por encima metiendo los lados hacia dentro y corta el exceso de papel.",
+   "Coloca 15 minutos en el congelador, hasta que esté firme. Espolvorea con un poco de maicena o azúcar glas si quieres."
+  ]
+ },
+ "mousse-chocolat-2-ingredients": {
+  "titre": "Mousse de chocolate con 2 ingredientes",
+  "description": "Solo chocolate negro y claras de huevo: una mousse esponjosa, sin azúcar añadido, lista en 30 minutos.",
+  "etapes": [
+   "Derrite el chocolate en un cazo a fuego muy lento, sin calentar nunca demasiado.",
+   "Mientras tanto, monta las claras a punto de nieve bien firme con la batidora eléctrica: deben parecer espuma de afeitar.",
+   "Mezcla primero una pequeña parte de las claras con el chocolate derretido para aligerarlo.",
+   "Añade el resto de las claras e incorpóralas suavemente, envolviendo la mezcla, sin bajar la espuma.",
+   "Vierte en vasos o ramequines y pon en la nevera: estará lista en unos treinta minutos."
+  ]
+ },
+ "msemen": {
+  "titre": "Msemen",
+  "description": "Los crepes hojaldrados marroquíes de sémola, doblados en cuadrado y dorados en la sartén.",
+  "etapes": [
+   "Mezcla la harina, 250 g de sémola, el azúcar y la sal, y ve añadiendo unos 35 cl de agua poco a poco mientras amasas hasta obtener una masa suave y no pegajosa.",
+   "Deja reposar la masa 15 minutos en una bolsa, luego forma bolas de unos 130 g en una bandeja engrasada y déjalas reposar de 20 a 30 minutos cubiertas con film.",
+   "Mezcla el resto de la sémola con la levadura en polvo.",
+   "Sobre una superficie engrasada, estira cada bola muy fina, pincela con mantequilla derretida, espolvorea sémola y dobla en forma de cuadrado.",
+   "Aplasta ligeramente y cocina en una sartén caliente unos minutos por cada lado hasta que estén dorados."
+  ]
+ },
+ "muffin-anglais-oeuf-avocat": {
+  "titre": "Muffin inglés con huevo y aguacate",
+  "description": "Un muffin inglés tostado con queso crema, pimientos asados, aguacate y huevo frito, perfecto para un brunch.",
+  "etapes": [
+   "Corta el aguacate en láminas finas.",
+   "Cocina el huevo frito con un poco de aceite, sal y pimienta.",
+   "Corta el muffin por la mitad y tuéstalo.",
+   "Extiende el queso crema en ambas partes y añade los pimientos, el aguacate y el huevo."
+  ]
+ },
+ "muffins-sales-carotte-courgette": {
+  "titre": "Muffins salados de zanahoria y calabacín",
+  "description": "Seis pequeños muffins ligeros con solo cuatro ingredientes, ideales para aprovechar verduras.",
+  "etapes": [
+   "Precalienta el horno a 180 °C.",
+   "Ralla la zanahoria y el calabacín.",
+   "Mézclalos con el parmesano, los huevos, el perejil, sal y pimienta.",
+   "Reparte en 6 moldes para muffins.",
+   "Hornea durante 40 minutos, deja templar y desmolda."
+  ]
+ },
+ "nasi-goreng-poulet": {
+  "titre": "Nasi goreng de pollo",
+  "description": "El arroz salteado indonesio con pollo y salsa de soja dulce, servido con un huevo frito.",
+  "etapes": [
+   "En un wok muy caliente con aceite, sofríe la cebolla de 1 a 2 minutos y luego el pollo en trozos pequeños.",
+   "Añade las dos salsas de soja y cocina hasta que el pollo esté casi hecho.",
+   "Añade las verduras congeladas y el ajo picado, y deja cocinar un minuto.",
+   "Empuja todo hacia un lado, remueve un huevo en el wok y luego mezcla.",
+   "Añade el arroz y remueve bien.",
+   "Haz un huevo frito por persona y sírvelo encima, con el tomate y el pepino."
+  ]
+ },
+ "nouilles-sautees-pak-choi": {
+  "titre": "Fideos salteados con pak choi",
+  "description": "Un plato chino exprés con un paquete de fideos, pak choi y una salsa de soja muy aromática.",
+  "etapes": [
+   "Lava el pak choi y córtalo en trozos de un centímetro y medio. Pica la media cebolla y pica el ajo.",
+   "En un bol, mezcla las dos salsas de soja, la salsa de ostras, 4 cucharadas de agua, el aceite de sésamo y pimienta.",
+   "Cuece los fideos según las instrucciones del paquete, escúrrelos y pásalos rápidamente por agua fría.",
+   "En una sartén caliente con aceite, saltea el ajo y la cebolla durante 20 segundos, y luego el pak choi de 3 a 4 minutos.",
+   "Añade los fideos y la salsa, y remueve sin parar hasta que se absorba la salsa. Espolvorea con cebolleta."
+  ]
+ },
+ "nuggets-pois-chiches": {
+  "titre": "Nuggets de garbanzos",
+  "description": "Unos nuggets vegetarianos al horno con solo cinco ingredientes y pan del día anterior para el pan rallado.",
+  "etapes": [
+   "Precalienta el horno a 180 °C.",
+   "Tritura los garbanzos con el huevo, las especias, sal y la harina.",
+   "Tritura el pan duro para hacer pan rallado.",
+   "Forma pequeños nuggets y pásalos por el pan rallado.",
+   "Hornéalos de 10 a 15 minutos dándoles la vuelta a mitad de cocción."
+  ]
+ },
+ "oeufs-four-epinards-cottage": {
+  "titre": "Huevos al horno con espinacas y queso cottage",
+  "description": "Un desayuno para preparar para la semana: huevos, queso cottage, espinacas y pimiento cocinados al horno.",
+  "etapes": [
+   "Precalienta el horno a 180 °C y engrasa una fuente con aceite.",
+   "Pica las espinacas, las cebolletas y el pimiento.",
+   "Mezclalos en la fuente con el queso cottage, los huevos, sal y pimienta.",
+   "Espolvorea con queso feta y hornea de 20 a 25 minutos.",
+   "Corta en 4 porciones: se conserva varios días en la nevera."
+  ]
+ },
+ "one-pot-pasta-courgette-citron": {
+  "titre": "One pot pasta de calabacín, limón y yogurt",
+  "description": "Pasta cocinada con los calabacines en una sola sartén y una salsa fresca de yogurt y limón.",
+  "etapes": [
+   "En una sartén con aceite, dora el ajo laminado y los calabacines en dados con la ralladura de limón.",
+   "Añade la pasta, el caldo en polvo y 50 cl de agua.",
+   "Tapa y deja cocinar removiendo de vez en cuando, hasta que la pasta esté cocida.",
+   "Añade la albahaca, el zumo de limón y el yogurt, mezcla, salpimenta y sirve."
+  ]
+ },
+ "one-pot-pasta-tomate-mozza": {
+  "titre": "One pot pasta con tomate y mozzarella",
+  "description": "Todo se cocina en la misma sartén: la pasta absorbe la salsa de tomate y queda súper cremosa gracias a la mozzarella.",
+  "etapes": [
+   "Pica finamente la cebolla y dórala durante 5 minutos en aceite.",
+   "Añade los tomates cherry, la sal, la pimienta, las hierbas y el ajo, y deja cocinar 4 minutos.",
+   "Añade el tomate concentrado, la nata y la pasta cruda, y vierte solo el agua suficiente para cubrirlos.",
+   "Deja cocinar unos diez minutos removiendo, hasta que la pasta esté hecha y se haya absorbido el agua.",
+   "Añade una buena parte de la mozzarella, deja que se funda 2 minutos y mezcla. Sirve con el resto de la mozzarella, un chorrito de aceite y albahaca."
+  ]
+ },
+ "onigiri-thon-mayo": {
+  "titre": "Onigiri de atún y mayonesa",
+  "description": "Las bolitas de arroz japonesas rellenas de atún y mayonesa al wasabi, para llevar a todas partes.",
+  "etapes": [
+   "Lava el arroz 3 o 4 veces.",
+   "Ponlo en una cazuela, cúbrelo con agua superando un falange de altura y cocínalo 15 minutos a fuego lento sin destapar. Deja templar.",
+   "Mezcla el atún desmenuzado con la mayonesa y el wasabi.",
+   "Con las manos húmedas y saladas, coge una bola de arroz, haz un hueco en el centro, añade el relleno y cierra dándole forma de triángulo.",
+   "Envuelve con una tira de alga nori justo antes de comer."
+  ]
+ },
+ "orecchiette-cremeuses-legumes": {
+  "titre": "Orecchiette cremosas con verduras",
+  "description": "Pasta corta en una salsa cremosa y especiada, con tomates, pimiento, champiñones y espinacas.",
+  "etapes": [
+   "Cocina las orecchiette en agua con sal y guarda un vaso del agua de cocción.",
+   "En una sartén grande, derrite la mantequilla y sofríe el ajo y la cebolla picados.",
+   "Añade los tomates cherry cortados por la mitad, los tomates secos, el pimiento y el calabacín en tiras, y luego los champiñones laminados.",
+   "Desmenuza la pastilla de caldo, añade todas las especias, sal y pimienta, y mezcla bien.",
+   "Vierte el agua de cocción, la nata y la salsa Alfredo, luego el queso rallado, y deja espesar unos minutos.",
+   "Añade las espinacas y deja que se reduzcan, luego mezcla con la pasta y sirve."
+  ]
+ },
+ "overnight-oats-prise-de-masse": {
+  "titre": "Overnight oats para ganar masa muscular",
+  "description": "Un desayuno delicioso para preparar la víspera: avena, skyr con proteína whey de vainilla, chocolate negro y crema para untar, 620 kcal.",
+  "etapes": [
+   "Pon los copos de avena en un recipiente pequeño y vierte la leche para empaparlos.",
+   "Mezcla el skyr con la proteína whey y extiéndelo sobre la avena.",
+   "Derrite el chocolate 30 segundos en el microondas con unas gotas de leche y viértelo por encima.",
+   "Añade la crema para untar y deja una noche en el frigorífico."
+  ]
+ },
+ "overnight-oats-proteines": {
+  "titre": "Overnight oats proteicos",
+  "description": "Copos de avena que se hidratan toda la noche con chía, yogur griego y leche, decorados con frutos rojos y piña.",
+  "etapes": [
+   "En un tarro, mezcla los copos de avena, las semillas de chía, la proteína whey, el yogur y la leche.",
+   "Cierra y deja una noche en el frigorífico.",
+   "Por la mañana, decora con frambuesas, arándanos (puedes hacer una pequeña compota con ellos) y piña."
+  ]
+ },
+ "oyakodon": {
+  "titre": "Oyakodon",
+  "description": "El reconfortante bol japonés: pollo y cebolla cocinados a fuego lento en un caldo de soja, con tortilla jugosa sobre arroz.",
+  "etapes": [
+   "Empieza a cocinar el arroz.",
+   "Corta el pollo en trozos y la cebolla en tiras gruesas.",
+   "En una sartén pequeña, vierte 30 cl de agua, la salsa de soja, 10 cl de caldo y el dashi; luego añade el pollo y la cebolla.",
+   "Deja cocer a fuego lento unos diez minutos, hasta que el pollo esté hecho.",
+   "Bate ligeramente los huevos, viértelos sobre el pollo y tapa durante un minuto: deben quedar jugosos.",
+   "Desliza todo sobre el arroz y espolvorea con cebollino."
+  ]
+ },
+ "pad-thai-poulet": {
+  "titre": "Pad thai de pollo",
+  "description": "Fideos de arroz salteados con pollo, zanahorias y brotes de soja, con cacahuetes y cilantro.",
+  "etapes": [
+   "Remoja o cocina los fideos de arroz según el paquete y escúrrelos.",
+   "Corta el pollo en tiras, la zanahoria en bastones, y pica la cebolla y el ajo.",
+   "Saltea el pollo en el aceite de sésamo con el ajo y la cebolla, luego añade la zanahoria.",
+   "Añade los fideos, la salsa de soja, el azúcar, sal y pimienta, y saltea durante 2 minutos.",
+   "Añade los brotes de soja y la cebolleta al final de la cocción.",
+   "Sirve con los cacahuetes picados, el cilantro y un poco de salsa picante."
+  ]
+ },
+ "pad-thai-tofu": {
+  "titre": "Pad thai con tofu",
+  "description": "Un pad thai fácil con verduras y tofu, con huevos, cacahuetes y lima.",
+  "etapes": [
+   "Pon a remojar o cuece los fideos según las instrucciones del paquete.",
+   "Mezcla la salsa: salsa de pescado, azúcar moreno, salsa de soja, vinagre, tomate concentrado, ajo en polvo y guindilla.",
+   "Dora el tofu cortado en dados en el aceite y resérvalo.",
+   "Saltea el ajo, la chalota, la zanahoria y el calabacín cortados en bastones, y luego revuelve los huevos en el wok.",
+   "Añade los fideos, la salsa y el tofu, y mezcla.",
+   "Sirve con la cebolleta, los brotes de soja, los cacahuetes y la lima."
+  ]
+ },
+ "palak-paneer-express": {
+  "titre": "Palak paneer exprés",
+  "description": "Una versión rápida del plato indio de espinacas, con La Vaca que ríe en lugar de paneer.",
+  "etapes": [
+   "Pica la cebolla y sofríela con el ajo en el aceite y la mantequilla.",
+   "Añade las especias y deja que se tuesten unos minutos.",
+   "Añade el tomate triturado y las espinacas, y deja que se reduzcan.",
+   "Añade los quesitos en trozos y remueve hasta que quede cremoso. Sirve con arroz."
+  ]
+ },
+ "pancakes-avoine-sans-banane": {
+  "titre": "Pancakes de avena sin plátano",
+  "description": "Unos pancakes esponjosos batidos con skyr, avena y huevo, con chispas de chocolate.",
+  "etapes": [
+   "Tritura el skyr, los copos de avena, el huevo, la levadura, el sirope de arce y un poco de vainilla si quieres.",
+   "Añade las chispas de chocolate.",
+   "Cocina pequeños pancakes en una sartén ligeramente engrasada, dándoles la vuelta cuando aparezcan burbujas.",
+   "Divide las cantidades por la mitad si quieres un desayuno más ligero."
+  ]
+ },
+ "pancakes-banane-avoine": {
+  "titre": "Pancakes de plátano y avena",
+  "description": "Pancakes con solo tres ingredientes, sin harina ni azúcar añadido.",
+  "etapes": [
+   "Chafa el plátano en un bol.",
+   "Añade los huevos y los copos de avena, y mezcla.",
+   "Cocina pequeños pancakes en la sartén con un poco de aceite, de uno a dos minutos por cada lado.",
+   "Decora con frutas, chocolate o crema de cacahuete."
+  ]
+ },
+ "panna-cotta": {
+  "titre": "Panna cotta",
+  "description": "La crema italiana cuajada con gelatina, para acompañar con frutos rojos, chocolate derretido o un toque de café.",
+  "etapes": [
+   "Ablanda la gelatina en un bol con agua fría.",
+   "En un cazo, calienta la nata con el azúcar y el azúcar vainillado removiendo.",
+   "Justo antes de romper a hervir, retira del fuego. Escurre la gelatina y añádela mezclando bien.",
+   "Vierte en vasos y deja cuajar en la nevera al menos 4 h.",
+   "Al servir, decora con fresas cortadas mezcladas con un poco de azúcar y zumo de limón (o chocolate derretido, o café).",
+   "La gelatina es de origen animal (a menudo de cerdo): existe el agar-agar para una versión vegetariana."
+  ]
+ },
+ "pasta-e-fagioli": {
+  "titre": "Pasta e fagioli",
+  "description": "El reconfortante plato italiano de pasta y alubias cocinadas juntas con verduras, salvia y romero.",
+  "etapes": [
+   "Calienta el aceite con el diente de ajo entero, la salvia y el romero durante 30 segundos.",
+   "Añade la zanahoria, la cebolla y el apio en dados pequeños y sofríe de 5 a 8 minutos.",
+   "Añade el tomate concentrado, luego tres cuartas partes de las alubias, la patata en dados y caldo hasta cubrir.",
+   "Tapa y deja cocinar 10 minutos, luego añade la pasta y un poco de agua si hace falta.",
+   "Mientras tanto, tritura el resto de las alubias y añádelas para espesar. Deja cocinar el tiempo que pida la pasta y sirve con un chorrito de aceite."
+  ]
+ },
+ "pasteis-de-nata": {
+  "titre": "Pastéis de nata",
+  "description": "Los pequeños pastelitos de nata portugueses con hojaldre crujiente y crema a la canela, para disfrutar templados.",
+  "etapes": [
+   "Enrolla la masa sobre sí misma para formar un cilindro y luego córtalo en 12 rodajas de unos 1,5 cm.",
+   "Aplasta cada rodaja con los dedos para hacer un disco y colócalo en un molde para muffins engrasado con mantequilla, subiendo por los bordes.",
+   "En un cazo, mezcla en frío la leche, el azúcar y la harina, luego añade la rama de canela.",
+   "Calienta removiendo sin parar hasta que la crema espese.",
+   "Deja templar un poco, retira la canela y añade las yemas batiendo bien.",
+   "Rellena los moldes y hornea de 15 a 20 minutos a 200 °C, hasta que la parte superior esté bien dorada.",
+   "Desmolda y deja enfriar 10 minutos: están mejor templados."
+  ]
+ },
+ "pates-cremeuses-pesto-tomates-cerises": {
+  "titre": "Pasta cremosa con pesto y tomates cherry",
+  "description": "Una salsa de nata y pesto con un toque picante, acompañando tomates cherry que explotan en la boca.",
+  "etapes": [
+   "Cocina la pasta en agua con sal y guarda medio vaso del agua de cocción.",
+   "Mientras tanto, calienta el aceite en una sartén y sofríe los tomates cherry enteros con el ajo picado durante 5 a 7 minutos, hasta que se abra la piel.",
+   "Baja el fuego, añade el pesto, la nata, la guindilla, el ajo y la cebolla en polvo y la pimienta, y deja cocinar a fuego lento de 3 a 4 minutos.",
+   "Añade la pasta y un poco del agua de cocción para impregnarla bien.",
+   "Sazona con sal si hace falta y sirve con el parmesano rallado y la albahaca."
+  ]
+ },
+ "pates-pesto-burrata": {
+  "titre": "Pasta con pesto y burrata",
+  "description": "La receta para las noches de pereza: pasta bañada en pesto cremoso, con una burrata entera encima.",
+  "etapes": [
+   "Cocina la pasta y guarda un poco del agua de cocción.",
+   "En una sartén, calienta el pesto con un poco del agua de cocción.",
+   "Añade la nata y mezcla para obtener una salsa fina.",
+   "Pon la pasta escurrida en la salsa y remueve bien.",
+   "Sirve en los platos, coloca una burrata sobre cada uno, con un chorrito de aceite de oliva y parmesano."
+  ]
+ },
+ "pates-poivron-speck-fromage-frais": {
+  "titre": "Pasta con pimiento, speck y queso fresco",
+  "description": "Un plato italiano a buen precio: speck crujiente, pimiento tierno y una cremosa salsa de queso fresco.",
+  "etapes": [
+   "Corta el speck en tiras y dóralo en la sartén hasta que quede crujiente, luego resérvalo.",
+   "Corta el pimiento en trozos pequeños y sofríelo en la misma sartén.",
+   "Cocina la pasta, escurriéndola un poco antes del final, y guarda un cucharón del agua de cocción.",
+   "Termina de cocinar la pasta en la sartén con el pimiento y el agua de cocción.",
+   "Apaga el fuego, añade el queso fresco y mezcla para obtener una salsa cremosa. Espolvorea con el speck y sirve."
+  ]
+ },
+ "pates-proteinees-cremeuses": {
+  "titre": "Pasta proteica cremosa",
+  "description": "Un meal prep para ganar masa muscular: pasta, carne picada magra de ternera, salsa de tomate y skyr para lograr una salsa cremosa, 800 kcal.",
+  "etapes": [
+   "Cocina la pasta.",
+   "En una sartén con aceite, cocina la carne desmenuzándola, con sal y pimienta.",
+   "Añade el tomate triturado, la nata y el parmesano.",
+   "Añade la pasta y mezcla.",
+   "Apaga el fuego, añade el skyr y remueve hasta obtener una salsa cremosa."
+  ]
+ },
+ "pinsa-pesto-mortadelle-mozzarella": {
+  "titre": "Pinsa de pesto, mortadela y mozzarella",
+  "description": "Una pinsa romana crujiente cubierta de pesto, mozzarella fundida y finas lonchas de mortadela.",
+  "etapes": [
+   "Precalienta el horno a 230 °C.",
+   "Extiende el pesto sobre la base de pinsa.",
+   "Hornéala de 8 a 10 minutos, hasta que los bordes estén dorados.",
+   "Al sacar del horno, añade la mozzarella troceada y las lonchas de mortadela, y sirve de inmediato."
+  ]
+ },
+ "poke-bowl-poulet-mangue": {
+  "titre": "Poke bowl de pollo y mango",
+  "description": "Un bol fresco y ligero: pollo marinado, arroz, mango, aguacate y pepino, con una salsita de soja y lima.",
+  "etapes": [
+   "Corta el pollo en dados y marínalo en fresco con un poco de salsa de soja dulce, zumo de limón, sésamo y pimienta.",
+   "Pon a cocer el arroz.",
+   "Corta el pepino, la cebolla morada, el aguacate y el mango en dados pequeños. Pica los cacahuetes.",
+   "Cocina el pollo en la sartén durante unos minutos.",
+   "Mezcla la salsa: una cucharadita de cada (salsa de soja, zumo de lima y aceite de sésamo).",
+   "En cada bol, pon el arroz, las verduras crudas, el mango, el aguacate y el pollo en el centro, y después los cacahuetes y la salsa."
+  ]
+ },
+ "pomme-facon-crumble-leger": {
+  "titre": "Manzana estilo crumble (250 kcal)",
+  "description": "Un crumble exprés para una persona, con avena y compota, sin mantequilla, listo en 20 minutos.",
+  "etapes": [
+   "Pela la manzana, córtala en trozos pequeños en una fuente pequeña apta para horno y añade la canela.",
+   "En un bol, mezcla los copos de avena, la compota, la almendra molida y el sirope de arce, con un poco de vainilla si quieres.",
+   "Extiende esta mezcla sobre las manzanas.",
+   "Hornea de 15 a 20 minutos a 180 °C, en el horno o en la freidora de aire. Ten cuidado, está muy caliente al salir."
+  ]
+ },
+ "porridge-prise-de-masse": {
+  "titre": "Porridge para ganar masa muscular",
+  "description": "Un bol de copos de avena con plátano y whey, acompañado de kiwi, muesli, chocolate y mantequilla de cacahuete.",
+  "etapes": [
+   "En un cazo, pon los copos de avena, el plátano chafado, la whey y agua.",
+   "Calienta a fuego medio removiendo, y añade agua hasta obtener la textura que te guste.",
+   "Vierte en un bol y añade el kiwi en rodajas, el muesli y una onza de chocolate.",
+   "Derrite la mantequilla de cacahuete con la otra onza de chocolate durante 20 segundos en el microondas, vierte sobre el porridge y termina con un hilo de miel."
+  ]
+ },
+ "poulet-curry-moutarde-pour-un": {
+  "titre": "Pollo al curry y mostaza para 1",
+  "description": "Una comida individual ligera y rápida: pollo cocinado a fuego lento en una salsa de curry, mostaza y queso fresco, sobre pasta.",
+  "etapes": [
+   "Pon a cocer la pasta o usa pasta ya cocida (se conserva de 3 a 5 días en la nevera).",
+   "Corta el pollo en trozos y pica la cebolla.",
+   "En una sartén, pon el pollo, la cebolla, el aceite, el curry, la miel y la mostaza, y cocina 6 minutos a fuego fuerte removiendo.",
+   "Añade 8 cl de agua fría y el queso fresco, y deja cocinar a fuego lento durante 7 minutos.",
+   "Vierte sobre la pasta. Añade al lado las verduras que quieras."
+  ]
+ },
+ "poulet-tikka-masala": {
+  "titre": "Pollo tikka masala",
+  "description": "Pollo marinado en yogur y especias, cocinado a fuego lento en una cremosa salsa de tomate y anacardos.",
+  "etapes": [
+   "Corta el pollo en trozos. Mezcla el yogur con la mitad de las especias, sal, pimienta, el concentrado de tomate, el ajo picado y un chorrito de zumo de limón.",
+   "Cubre el pollo con esta marinada y déjalo en la nevera durante una hora.",
+   "Dora el pollo a fuego fuerte de 10 a 15 minutos y luego resérvalo.",
+   "En la misma sartén, derrite la mantequilla y sofríe la cebolla picada. Añade los tomates, el resto de las especias, los anacardos y un poco de zumo de limón, y cocina durante 10 minutos.",
+   "Tritura la salsa con un vaso de agua para que quede fina.",
+   "Vuelve a poner el pollo en la salsa, vierte la nata, calienta unos minutos y espolvorea con perejil."
+  ]
+ },
+ "poulet-yassa": {
+  "titre": "Pollo yassa",
+  "description": "El plato senegalés: pollo marinado con limón y mostaza, cocinado a fuego lento con una montaña de cebollas tiernas y aceitunas.",
+  "etapes": [
+   "Tritura el perejil, el ajo, el jengibre, la albahaca y la cebolleta para hacer un marinado verde.",
+   "Sazona el pollo con aceite, sal, pimienta, jugo de limón y 2 cucharadas del marinado verde. Deja en la nevera al menos 4 horas.",
+   "Corta las cebollas en juliana y mézclalas con la mostaza, el resto del marinado y 4 cucharadas de jugo de limón.",
+   "Dora el pollo en el aceite caliente y resérvalo.",
+   "Pocha las cebollas en la misma cazuela, vuelve a poner el pollo y las aceitunas, y deja cocinar a fuego lento tapado unos 40 minutos regando el pollo.",
+   "Sirve con arroz blanco."
+  ]
+ },
+ "risotto-champignons-fromage": {
+  "titre": "Risotto de champiñones y queso",
+  "description": "Un risotto sencillo y económico con champiñones, queso emmental y nata.",
+  "etapes": [
+   "Calienta el caldo en un cazo.",
+   "Lamina los champiñones y pica el ajo, y sofríelos en el aceite.",
+   "Añade el arroz y remueve hasta que se vuelva translúcido.",
+   "Vierte el caldo cacito a cacito, removiendo y esperando a que se absorba antes de añadir más, unos 18 minutos. Añade la cúrcuma por el camino.",
+   "Fuera del fuego, añade el emmental y la nata, mezcla y sirve."
+  ]
+ },
+ "risotto-express-champignons-epinards": {
+  "titre": "Risotto exprés de champiñones y espinacas",
+  "description": "Un falso risotto rápido con arroz basmati, champiñones y espinacas, súper cremoso gracias a un poco de queso crema.",
+  "etapes": [
+   "Prepara el caldo con la pastilla y un litro de agua caliente.",
+   "Sofríe la cebolla y el ajo picados en el aceite, y luego añade los champiñones laminados.",
+   "Cuando se hayan reducido, añade las espinacas poco a poco removiendo.",
+   "Añade el arroz, salpimenta y vierte el caldo cacillo a cacillo cubriendo entre cada adición, hasta que el arroz esté tierno.",
+   "Añade el queso crema para darle cremosidad y sirve."
+  ]
+ },
+ "riz-au-lait-amande": {
+  "titre": "Arroz con leche de almendra",
+  "description": "Un arroz con leche cremoso a la vainilla, hecho con leche de almendra: perfecto sin lactosa.",
+  "etapes": [
+   "Vierte la leche de almendra en un cazo con el azúcar. Abre la vaina de vainilla a la mitad, raspa las semillas y añádelas junto con la vaina.",
+   "Lleva a fuego lento hasta que empiece a borbotear y añade el arroz.",
+   "Deja cocinar de 30 a 40 minutos a fuego muy suave, removiendo a menudo para que el arroz no se pegue.",
+   "Cuando la textura sea bien cremosa, vierte en un bol y retira la vaina.",
+   "Para darle un toque aún más delicioso (si toleras la lactosa), añade una cucharada de nata fresca cuando el arroz esté templado."
+  ]
+ },
+ "riz-cantonais": {
+  "titre": "Arroz cantonés",
+  "description": "El clásico del restaurante chino, hecho en casa en 15 minutos: arroz, huevos revueltos, guisantes y dados de jamón.",
+  "etapes": [
+   "Cocina el arroz si no tienes arroz del día anterior.",
+   "En una sartén bien caliente y engrasada, cocina los huevos revolviéndolos sin cuajarlos demasiado, y resérvalos.",
+   "Sofríe los dados de jamón, luego los guisantes con la cebolla picada en daditos, hasta que la cebolla esté transparente.",
+   "Añade el arroz, luego los huevos, y mezcla bien para integrar todo.",
+   "Añade un chorrito de aceite y un toque de vinagre de arroz. No hace falta salsa de soja en la receta original."
+  ]
+ },
+ "riz-poulet-miel-soja": {
+  "titre": "Arroz con pollo, miel y soja",
+  "description": "Un plato sencillo para ganar masa muscular: pollo con cebolletas glaseado en miel, soja y vinagre, servido con arroz.",
+  "etapes": [
+   "Pon a cocer el arroz.",
+   "Corta el pollo en trozos, pica las cebolletas y pica el ajo.",
+   "Dora el pollo en el aceite y luego añade el ajo y la parte blanca de las cebolletas.",
+   "Vierte la miel, la salsa de soja y el vinagre, y deja reducir hasta que el pollo quede bien glaseado.",
+   "Sirve sobre el arroz con la parte verde de las cebolletas. Para tener más o menos calorías, ajusta la cantidad de arroz."
+  ]
+ },
+ "riz-saute-kimchi": {
+  "titre": "Arroz salteado con kimchi",
+  "description": "El kimchi bokkeumbap coreano: arroz salteado con kimchi y panceta de cerdo, servido con un huevo frito.",
+  "etapes": [
+   "Corta el puerro en tiras finas, el kimchi en trozos pequeños y el cerdo en tiras.",
+   "Saltea el puerro en aceite con el ajo y una cucharada de chile.",
+   "Cuando huela bien, vierte la salsa de soja y déjala hervir un segundo.",
+   "Añade el cerdo, el kimchi, el azúcar, la salsa de pescado y el resto del chile, y saltea durante 10 minutos a fuego medio-alto.",
+   "Añade el arroz y un poco del jugo de kimchi, y mezcla bien a fuego lento.",
+   "Sirve con un huevo frito y sésamo."
+  ]
+ },
+ "rouleaux-printemps-crevettes-mangue": {
+  "titre": "Rollitos de primavera de gambas y mango",
+  "description": "Rollitos frescos con hortalizas crudas, gambas y mango, con una salsa de cacahuete, soja y lima.",
+  "etapes": [
+   "Corta la zanahoria, la col y el mango en tiras finas. Pela las gambas y córtalas por la mitad a lo largo.",
+   "Sumerge los fideos de arroz 3 minutos en agua hirviendo y luego enjuágalos con agua fría.",
+   "Sumerge una oblea de arroz 10 segundos en agua y colócala sobre un paño húmedo.",
+   "En la mitad más cercana a ti, pon la lechuga, las verduras crudas, el mango y los fideos. En la otra mitad, pon la menta y tres medias gambas.",
+   "Enrolla una vez apretando bien, dobla los lados hacia dentro y termina de enrollar. Repite el proceso con los demás.",
+   "Mezcla los ingredientes de la salsa y sírvela con los rollitos."
+  ]
+ },
+ "salade-pates-grecque-proteinee": {
+  "titre": "Ensalada de pasta a la griega proteica",
+  "description": "Una ensalada griega más saciante con pasta de lentejas rojas y garbanzos, ideal para la semana.",
+  "etapes": [
+   "Cocina la pasta según el paquete y déjala enfriar.",
+   "Corta el pepino, los tomates y la cebolla, deshuesa las aceitunas y ponlo todo en una ensaladera.",
+   "Añade el queso feta en dados, los garbanzos y la pasta.",
+   "Mezcla la mostaza, la miel, el aceite, el vinagre, el zumo de medio limón, el orégano, sal y pimienta.",
+   "Vierte sobre la ensalada y mezcla."
+  ]
+ },
+ "salade-pates-sauce-verte-yaourt": {
+  "titre": "Ensalada de pasta con salsa verde de yogur",
+  "description": "Una gran ensalada de pasta con verduras crudas y garbanzos, con una salsa de hierbas y yogur en lugar de mayonesa.",
+  "etapes": [
+   "Cocina la pasta, enjuágala con agua fría y escúrrela.",
+   "Corta los tomates, el pepino, el pimiento y la cebolla.",
+   "Tritura las hierbas, el ajo rallado, el yogur, el aceite, el jugo de lima, sal y pimienta hasta obtener una crema verde.",
+   "Mezcla la pasta, las verduras, los garbanzos y la salsa. Se conserva varios días en el frigorífico."
+  ]
+ },
+ "saumon-teriyaki": {
+  "titre": "Salmón teriyaki",
+  "description": "Dados de salmón glaseados en una salsa agridulce, servidos con arroz y aguacate.",
+  "etapes": [
+   "Pon a cocer el arroz. Corta el salmón en cubos.",
+   "Saltéalos de 4 a 5 minutos en una sartén caliente con el aceite y luego resérvalos.",
+   "En la misma sartén, vierte la salsa de soja, el azúcar, la miel, 15 cl de agua, el ajo y el jengibre rallados, y luego la maicena disuelta en un poco de agua.",
+   "Deja cocinar a fuego lento hasta que la salsa espese y quede melosa.",
+   "Vuelve a poner el salmón de 2 a 3 minutos para cubrirlo bien, añade el sésamo y sirve con el arroz, el aguacate y el cebollino."
+  ]
+ },
+ "shaker-prise-de-masse": {
+  "titre": "Batido para ganar masa muscular",
+  "description": "Un batido completo listo en 5 minutos: avena, plátano, frutos rojos, skyr y mantequilla de cacahuete.",
+  "etapes": [
+   "Vierte la leche en la batidora.",
+   "Añade los copos de avena, el skyr, la whey y la mantequilla de cacahuete.",
+   "Añade el plátano y los frutos rojos.",
+   "Tritura hasta que quede bien fino, sujetando la tapa, y bébetelo al momento."
+  ]
+ },
+ "shakshuka-express-cottage": {
+  "titre": "Shakshuka exprés con queso cottage",
+  "description": "Una versión rápida de la shakshuka con tomates pochados, queso cottage para aportar proteínas y huevos con la yema líquida.",
+  "etapes": [
+   "Cocina los tomates en el aceite con sal, pimienta y guindilla, hasta que estén bien tiernos.",
+   "Añade cucharadas de queso cottage en la sartén.",
+   "Casca los huevos encima y tapa hasta que estén cocinados a tu gusto.",
+   "Tuesta el pan, frótalo con el ajo y sirve la shakshuka encima."
+  ]
+ },
+ "smoothie-proteine-banane-avoine": {
+  "titre": "Smoothie proteico de plátano, avena y cacahuete",
+  "description": "Un smoothie completo para la ganancia de masa muscular: plátano, avena, crema de cacahuete y whey.",
+  "etapes": [
+   "Pon todos los ingredientes en la batidora.",
+   "Bate hasta que quede bien fino y añade un poco de leche si está demasiado espeso.",
+   "Bébelo de inmediato."
+  ]
+ },
+ "smoothie-proteine-chocolat-banane": {
+  "titre": "Smoothie proteico de chocolate y plátano (25 g)",
+  "description": "Un smoothie con unos 25 g de proteína con yogur griego, para tomar después del deporte. Dos variantes extras: fresa o mango.",
+  "etapes": [
+   "El día anterior o 15 minutos antes, deja hidratar las semillas de chía en un poco de leche de soja.",
+   "Pon todos los ingredientes en la batidora y bate hasta que quede suave.",
+   "Variante de fresa: sustituye el plátano, la crema de cacahuete y el cacao por un puñado de fresas, una cucharada de queso cottage y una cucharada de crema de anacardos.",
+   "Variante de mango: sustituye el yogur por 200 g de tofu sedoso, y añade un puñado de mango congelado, un puñado de espinacas y una cucharada de crema de avellanas."
+  ]
+ },
+ "taboule-libanais": {
+  "titre": "Tabulé libanés",
+  "description": "El auténtico tabulé: mucho perejil y menta, un poco de bulgur, tomates y limón.",
+  "etapes": [
+   "Enjuaga el bulgur y déjalo hidratar 15 minutos en un poco de agua fría o zumo de limón.",
+   "Lava el perejil, quita los tallos y pica las hojas lo más fino posible. Haz lo mismo con la menta.",
+   "Pica la cebolla y corta los tomates en dados muy pequeños.",
+   "Pon todo en un bol con el bulgur escurrido y el zumo de limón.",
+   "Añade el aceite, la sal, la pimienta y el sumaque, mezcla y prueba para ajustar. Un poco de ralladura de limón al final queda perfecto."
+  ]
+ },
+ "tajine-kefta-oeufs": {
+  "titre": "Tajine de kefta con huevos",
+  "description": "Albóndigas de carne especiadas guisadas en salsa de tomate, con huevos cocinados directamente dentro.",
+  "etapes": [
+   "Mezcla la carne con una cebolla picada, la mitad del ajo, una cucharadita de cada especia, sal, pimienta, un poco de perejil y cilantro, y un chorrito de aceite.",
+   "Forma albóndigas del tamaño de una pelota de ping-pong.",
+   "En el tajine o en una sartén honda, dora la otra cebolla picada en el aceite con la pulpa de los tomates rallados.",
+   "Añade el resto de las especias, el ajo y una parte de las hierbas.",
+   "Coloca las albóndigas en la salsa, añade agua hasta cubrirlas y deja cocinar unos 15 minutos.",
+   "Casca los huevos entre las albóndigas, tapa hasta que estén cuajados y espolvorea con cilantro."
+  ]
+ },
+ "tajine-legumes-pruneaux": {
+  "titre": "Tajín de verduras con ciruelas pasas",
+  "description": "Un tajín vegetariano agridulce con un montón de verduras, ciruelas pasas y una mezcla de especias marroquíes.",
+  "etapes": [
+   "Mezcla el ajo rallado, todas las especias, la sal, la pimienta, las hierbas picadas y el aceite.",
+   "Sofríe las cebollas cortadas en juliana en el tajín o en una cazuela con la mantequilla y esta mezcla.",
+   "Coloca las verduras cortadas en trozos grandes por encima: patatas y zanahorias en el fondo, luego hinojo, pimiento, calabacín y tomates.",
+   "Añade un vaso de agua, tapa y deja cocinar suavemente unos 45 minutos.",
+   "Añade los guisantes y las ciruelas pasas y continúa la cocción 15 minutos. Sirve con pan, cuscús o arroz."
+  ]
+ },
+ "the-a-la-menthe": {
+  "titre": "Té a la menta",
+  "description": "El té verde a la menta al estilo del Magreb, con su espuma al servirlo desde alto.",
+  "etapes": [
+   "Hirve 1 litro de agua. Pon el té en una tetera, vierte el equivalente a un vaso de agua hirviendo y deja infusionar 3 minutos.",
+   "Vierte este primer vaso en un vaso y guárdalo: es la esencia del té.",
+   "Vuelve a verter un vaso de agua hirviendo sobre el té, remueve y tira ese agua: esto aclara el té y le quita la amargura.",
+   "Pon el primer vaso de nuevo en la tetera, completa con agua hirviendo sin llenar hasta arriba y pon al fuego hasta que empiece a subir.",
+   "Apaga, añade el azúcar y vuelve a llevar a ebullición una vez más.",
+   "Añade la menta frotada entre tus manos, tapa y deja infusionar unos minutos. Sirve desde alto para hacer espuma."
+  ]
+ },
+ "the-glace-menthe-citron": {
+  "titre": "Té helado de menta y limón sin azúcar",
+  "description": "Un té helado casero infusionado en frío con menta y limón, sin azúcar añadido.",
+  "etapes": [
+   "Pon las hojas de menta y las rodajas de limón en una jarra o una botella.",
+   "Llena con 1 litro de agua fría, añade la bolsita de té y remueve.",
+   "Deja infusionar en la nevera al menos 2 h y luego retira la bolsita.",
+   "Sirve con cubitos de hielo. Si lo quieres un poco dulce, añade un chorrito de jarabe de arce o de agave."
+  ]
+ },
+ "tiramisu-classique": {
+  "titre": "Tiramisú clásico",
+  "description": "El gran clásico italiano: bizcochos empapados en café y crema ligera de mascarpone, para preparar el día anterior.",
+  "etapes": [
+   "Separa las claras de las yemas. Bate las yemas con el azúcar vainillado hasta que queden espumosas.",
+   "Añade el mascarpone y mezcla hasta obtener una crema suave.",
+   "Monta las claras a punto de nieve añadiendo el azúcar poco a poco, y luego incorpóralas con cuidado a la crema.",
+   "Vierte el café en un plato hondo. Pasa los bizcochos uno a uno por el café, rápidamente, y cubre el fondo de un molde.",
+   "Extiende la mitad de la crema, haz otra capa de bizcochos y termina con el resto de la crema.",
+   "Cubre y deja en la nevera al menos 4 h, idealmente toda la noche. Espolvorea cacao justo antes de servir.",
+   "Los huevos quedan crudos: usa huevos muy frescos y evítalos para mujeres embarazadas."
+  ]
+ },
+ "tofu-beurre-cacahuete": {
+  "titre": "Tofu con crema de cacahuete",
+  "description": "Cubos de tofu crujientes al horno, cubiertos con una deliciosa salsa de coco y cacahuete.",
+  "etapes": [
+   "Precalienta el horno a 200 °C. Presiona el tofu con un paño y córtalo en cubos.",
+   "Agita los cubos en un recipiente con la maicena para cubrirlos bien.",
+   "Colócalos sobre papel de horno, pincélalos con aceite y hornea durante 30 minutos.",
+   "Mezcla la leche de coco, la crema de cacahuete, la salsa de soja, el jugo de limón, el sirope, el ajo y el jengibre.",
+   "Calienta la salsa en la sartén, añade el tofu, mezcla para envolverlo bien y sirve con arroz."
+  ]
+ },
+ "tofu-caramelise-soja-erable": {
+  "titre": "Tofu caramelizado con soja y arce",
+  "description": "Cubos de tofu crujientes, caramelizados en una salsa de soja, jarabe de arce, ajo y jengibre.",
+  "etapes": [
+   "Corta el tofu en cubos pequeños y cúbrelos con harina y pimentón.",
+   "Dóralos durante unos 10 minutos en el aceite hasta que estén crujientes y reserva.",
+   "Mezcla la salsa de soja, el jarabe de arce, el aceite de sésamo, el ajo y el jengibre rallados.",
+   "Vierte la salsa en la sartén con el tofu y deja caramelizar de 3 a 4 minutos.",
+   "Sirve con sésamo, cilantro, limón y arroz."
+  ]
+ },
+ "tortilla-de-patata": {
+  "titre": "Tortilla de patatas",
+  "description": "La tortilla española de patatas y cebolla, perfecta con una ensalada.",
+  "etapes": [
+   "Pela las patatas y córtalas en láminas finas, de unos 2 mm. Pica la cebolla.",
+   "Sofríe la cebolla en abundante aceite, añade las patatas y déjalas dorar; luego tapa entre 5 y 10 minutos para terminar la cocción.",
+   "Cháfalas de forma basta con una cuchara.",
+   "Bate los huevos con sal y pimienta en un bol grande y añade las patatas.",
+   "Vierte todo en la sartén engrasada y cocina durante unos minutos a fuego medio.",
+   "Cuando los bordes estén cuajados, da la vuelta a la tortilla con ayuda de un plato, deja cocinar unos minutos más y sirve."
+  ]
+ },
+ "tortilla-patatas-micro-ondes": {
+  "titre": "Tortilla de patatas ligera",
+  "description": "Una tortilla española con solo 3 cucharadas de aceite de oliva y las patatas cocinadas al microondas.",
+  "etapes": [
+   "Pela las patatas y córtalas en láminas finas y regulares; pica la chalota.",
+   "Mezclalas en un recipiente con sal y 2 cucharadas de aceite, y mételas 8 minutos al microondas a máxima potencia.",
+   "Remueve y vuelve a meter 8 minutos, hasta que estén tiernas.",
+   "Bate los huevos con sal, añade las patatas y mezcla.",
+   "Calienta la última cucharada de aceite en una sartén de 20 cm, vierte la mezcla y cocina a fuego medio; luego dale la vuelta con un plato y termina de cocinar."
+  ]
+ }
+}

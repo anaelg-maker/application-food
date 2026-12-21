@@ -1,3 +1,4 @@
+import { tt } from "@/i18n/langues";
 import type { ArticlePlacard } from "./placard";
 import { soustraire } from "./quantites";
 import type { RecetteDeLaSemaine } from "./semaine";
@@ -17,11 +18,11 @@ export type RayonCourses = { rayon: string; libelle: string; articles: ArticleCo
 
 // Ordre de passage dans un magasin classique.
 export const RAYONS: [string, string][] = [
-  ["fruits_legumes", "Fruits et légumes"],
-  ["boucherie", "Boucherie, poisson"],
-  ["frais", "Frais"],
-  ["epicerie", "Épicerie"],
-  ["surgeles", "Surgelés"],
+  ["fruits_legumes", tt("Fruits et légumes")],
+  ["boucherie", tt("Boucherie, poisson")],
+  ["frais", tt("Frais")],
+  ["epicerie", tt("Épicerie")],
+  ["surgeles", tt("Surgelés")],
 ];
 
 export const ORDRE_RAYONS = RAYONS.map(([r]) => r);
@@ -48,6 +49,7 @@ function arrondir(quantite: number, unite: string | null) {
 export function listeDeCourses(
   semaine: RecetteDeLaSemaine[],
   placard: ArticlePlacard[] = [],
+  formater: (quantite: number | null, unite: string | null) => string = formaterQuantite,
 ): { rayons: RayonCourses[]; auPlacard: ArticleCourses[] } {
   const stock = new Map(placard.map((p) => [normaliser(p.nom), p]));
   const articles = new Map<string, ArticleCourses>();
@@ -93,12 +95,12 @@ export function listeDeCourses(
         ? null
         : soustraire({ quantite: a.quantite, unite: a.unite }, { quantite: p.quantite, unite: p.unite });
     if (reste === null || reste <= 0) auPlacard.push(a);
-    else tous.push({ ...a, quantite: arrondir(reste, a.unite), dejaAuPlacard: formaterQuantite(p.quantite, p.unite) });
+    else tous.push({ ...a, quantite: arrondir(reste, a.unite), dejaAuPlacard: formater(p.quantite, p.unite) });
   }
   auPlacard.sort((a, b) => a.nom.localeCompare(b.nom, "fr"));
 
   const connus = new Set(RAYONS.map(([r]) => r));
-  const rayons = [...RAYONS, ["autre", "Divers"] as [string, string]]
+  const rayons = [...RAYONS, ["autre", tt("Divers")] as [string, string]]
     .map(([rayon, libelle]) => ({
       rayon,
       libelle,
@@ -110,10 +112,16 @@ export function listeDeCourses(
   return { rayons, auPlacard };
 }
 
-export function formaterQuantite(quantite: number | null, unite: string | null) {
-  if (quantite === null) return unite ?? "";
-  const nombre = quantite.toLocaleString("fr-FR");
+// t : traduit l'unité (c. à soupe → tbsp…), au pluriel quand il le faut (« 2 gousses »).
+export function formaterQuantite(
+  quantite: number | null,
+  unite: string | null,
+  t: (texte: string) => string = (texte) => texte,
+  locale = "fr-FR",
+) {
+  if (quantite === null) return unite ? t(unite) : "";
+  const nombre = quantite.toLocaleString(locale);
   if (!unite || unite === "pièce") return nombre;
-  const pluriel = quantite > 1 && ["gousse", "pincée", "poignée", "cube"].includes(unite) ? "s" : "";
-  return `${nombre} ${unite}${pluriel}`;
+  const pluriel = quantite > 1 && ["gousse", "pincée", "poignée", "cube"].includes(unite);
+  return `${nombre} ${t(pluriel ? `${unite}s` : unite)}`;
 }

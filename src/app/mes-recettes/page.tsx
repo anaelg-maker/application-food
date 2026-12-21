@@ -1,26 +1,26 @@
-import type { Metadata } from "next";
 import Link from "next/link";
 import { ImportRecette } from "@/components/import-recette";
 import { iaDisponible } from "@/lib/import-recette";
 import { formaterDuree } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
 import { mesRecettesPerso } from "@/lib/recettes-perso";
+import { titreTraduit, traducteur } from "@/i18n/serveur";
 
 export const dynamic = "force-dynamic";
-export const metadata: Metadata = { title: "Mes recettes" };
+export const generateMetadata = titreTraduit("Mes recettes");
 
 export default async function PageMesRecettes() {
-  const profil = await profilConnecte();
+  const [profil, t] = await Promise.all([profilConnecte(), traducteur()]);
   if (!profil) {
     return (
       <div className="mx-auto flex max-w-sm flex-col items-center gap-4 py-12 text-center">
-        <h1 className="font-titre text-3xl font-extrabold">Mes recettes</h1>
-        <p className="text-gris">Crée un compte pour ajouter tes propres recettes, depuis un lien ou une photo.</p>
+        <h1 className="font-titre text-3xl font-extrabold">{t("Mes recettes")}</h1>
+        <p className="text-gris">{t("Crée un compte pour ajouter tes propres recettes, depuis un lien ou une photo.")}</p>
         <Link
           href="/inscription"
           className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce"
         >
-          Créer un compte
+          {t("Créer un compte")}
         </Link>
       </div>
     );
@@ -30,8 +30,10 @@ export default async function PageMesRecettes() {
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
       <div>
-        <h1 className="font-titre text-3xl font-extrabold">Mes recettes</h1>
-        <p className="mt-1 text-gris">Une vidéo TikTok, un site de recettes, une page de livre en photo : l&apos;IA la met au propre.</p>
+        <h1 className="font-titre text-3xl font-extrabold">{t("Mes recettes")}</h1>
+        <p className="mt-1 text-gris">
+          {t("Une vidéo TikTok, un site de recettes, une page de livre en photo : l'IA la met au propre.")}
+        </p>
       </div>
       <ImportRecette actif={iaDisponible()} />
       {recettes.length > 0 && (

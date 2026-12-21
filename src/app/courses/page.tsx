@@ -1,5 +1,8 @@
 import Link from "next/link";
 import { ListeCourses } from "@/components/liste-courses";
+import { MesDepenses } from "@/components/mes-depenses";
+import { mesDepenses } from "@/lib/depenses";
+import { iaDisponible } from "@/lib/import-recette";
 import { listeDeCourses } from "@/lib/courses";
 import { driveDuMagasin } from "@/lib/drives";
 import { monPlacard } from "@/lib/placard";
@@ -39,7 +42,7 @@ export default async function PageCourses() {
     );
   }
 
-  const [semaine, placard] = await Promise.all([maSemaine(profil.id), monPlacard(profil.id)]);
+  const [semaine, placard, depenses] = await Promise.all([maSemaine(profil.id), monPlacard(profil.id), mesDepenses(profil.id)]);
   const locale = localeDe(langue);
   const liste = listeDeCourses(semaine, placard, (q, u) => formaterQuantite(q, u, t, locale));
   const auPlacard = liste.auPlacard;
@@ -121,6 +124,8 @@ export default async function PageCourses() {
           drive={drive && drive.url ? { nom: drive.nom, url: drive.url } : null}
         />
       )}
+
+      <MesDepenses bilan={depenses} budget={profil.budget_hebdo_euros} iaActive={iaDisponible()} />
 
       {auPlacard.length > 0 && (
         <section className="rounded-carte bg-creme-fonce/60 p-4">

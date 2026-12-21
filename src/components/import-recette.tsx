@@ -5,7 +5,7 @@ import { importerRecette, type EtatImport } from "@/app/mes-recettes/actions";
 import { useT } from "@/i18n/client";
 
 // Réduit la photo dans le navigateur (1600 px, JPEG) : envoi plus rapide et moins cher.
-async function reduirePhoto(fichier: File): Promise<File> {
+export async function reduirePhoto(fichier: File): Promise<File> {
   try {
     const image = await createImageBitmap(fichier);
     const echelle = Math.min(1, 1600 / Math.max(image.width, image.height));

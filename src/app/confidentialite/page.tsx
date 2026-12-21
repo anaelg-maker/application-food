@@ -38,6 +38,12 @@ const DONNEES = [
     tt("(lien ou photo) : le contenu est envoyé à notre fournisseur d'IA (Anthropic) pour être mis au format, puis gardé dans ton compte, visible par toi seul."),
   ],
   [
+    tt("Tes dépenses de courses"),
+    tt(
+      " (montant, date, magasin) : pour suivre ton budget. Si tu prends ton ticket en photo, elle est envoyée à notre fournisseur d'IA (Anthropic) pour lire le total, puis elle n'est pas gardée.",
+    ),
+  ],
+  [
     tt("Le code de notifications de ton téléphone"),
     tt(
       ", seulement si tu actives les rappels dans l'appli : pour t'envoyer un rappel par semaine, via Google (Android) ou Apple (iPhone). Le bouton « Arrêter les rappels » l'efface.",

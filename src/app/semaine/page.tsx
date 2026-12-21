@@ -2,7 +2,9 @@ import Link from "next/link";
 import { changerPortions, retirerDeLaSemaine } from "@/app/semaine/actions";
 import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { IconeHorloge } from "@/components/icones";
-import { formaterDuree, formaterPrix } from "@/lib/libelles";
+import { JaugeDepenses } from "@/components/mes-depenses";
+import { mesDepenses, type BilanDepenses } from "@/lib/depenses";
+import { formaterDuree } from "@/lib/libelles";
 import { profilConnecte } from "@/lib/profil";
 import { lundiDeLaSemaine, maSemaine } from "@/lib/semaine";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
@@ -19,21 +21,22 @@ const formaterJour = (iso: string, locale: string) =>
 
 // Pas de prix estimé : une même recette coûte plus ou moins cher selon les produits choisis.
 // Le vrai total viendra des prix du magasin, quand le drive sera prêt.
-function RappelBudget({ budget, t, locale }: { budget: number | null; t: Traducteur; locale: string }) {
+function RappelBudget({ budget, bilan, t }: { budget: number | null; bilan: BilanDepenses; t: Traducteur }) {
   return (
-    <div className="rounded-carte border border-trait bg-carte p-5">
-      {budget ? (
-        <p className="font-titre text-xl font-extrabold">{t("Ton budget : {prix} par semaine", { prix: formaterPrix(budget, locale) })}</p>
-      ) : (
-        <p className="text-sm">
-          <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
-            {t("Indique ton budget")}
-          </Link>{" "}
-          {t("pour que tes courses le respectent.")}
-        </p>
-      )}
-      <p className="mt-1 text-sm text-gris">
-        {t("Le prix réel s'affichera avec les tarifs de ton magasin, quand ton drive sera prêt.")}
+    <div className="flex flex-col gap-2 rounded-carte border border-trait bg-carte p-5">
+      <JaugeDepenses bilan={bilan} budget={budget} />
+      <p className="text-sm">
+        {!budget && (
+          <>
+            <Link href="/profil" className="font-medium text-sauge underline underline-offset-4">
+              {t("Indique ton budget")}
+            </Link>{" "}
+            {t("pour que tes courses le respectent.")}{" "}
+          </>
+        )}
+        <Link href="/courses" className="font-medium text-sauge underline underline-offset-4">
+          {t("Ajouter un ticket de caisse")}
+        </Link>
       </p>
     </div>
   );
@@ -64,7 +67,7 @@ export default async function PageSemaine() {
     );
   }
 
-  const semaine = await maSemaine(profil.id);
+  const [semaine, depenses] = await Promise.all([maSemaine(profil.id), mesDepenses(profil.id)]);
 
   return (
     <div className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -73,7 +76,7 @@ export default async function PageSemaine() {
         <p className="mt-1 text-gris">{t("Semaine du {jour}", { jour: formaterJour(lundiDeLaSemaine(), locale) })}</p>
       </div>
 
-      <RappelBudget budget={profil.budget_hebdo_euros} t={t} locale={locale} />
+      <RappelBudget budget={profil.budget_hebdo_euros} bilan={depenses} t={t} />
 
       {semaine.length === 0 ? (
         <div className="rounded-carte border border-dashed border-trait p-8 text-center">

@@ -1,9 +1,4 @@
-<!-- Logo PROVISOIRE (en attendant le vrai logo). Pour le changer : remplacer ce fichier
-     par le nouveau logo (carré, 1024 x 1024 conseillé), puis lancer `npm run icones`. -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
-  <rect width="1024" height="1024" rx="0" fill="#e0301e"/>
-  <circle cx="840" cy="190" r="150" fill="#ffb800"/>
-  <circle cx="170" cy="880" r="140" fill="#4cc24a"/>
-  <text x="512" y="640" text-anchor="middle" font-family="Arial Black, Arial, sans-serif"
-        font-weight="900" font-size="520" fill="#fff5e6">Y</text>
-</svg>
+<!-- Logo « bol fumant » (version A crème, choisi par anaël le 21/12), en carré plein :
+     les téléphones arrondissent eux-mêmes les coins. Même dessin que src/components/logo.tsx
+     et src/app/icon.svg. Pour le changer : remplacer ce fichier, puis lancer `npm run icones`. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="#FFF5E6"/><path d="M37 40 C33 34 41 30 37 23" stroke="#4CC24A" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M50 40 C46 33 54 29 50 20" stroke="#8BD33C" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M63 40 C59 34 67 30 63 23" stroke="#4CC24A" stroke-width="5" stroke-linecap="round" fill="none"/><path d="M18 50 H82 A32 30 0 0 1 18 50 Z" fill="#FF8A00"/><rect x="14" y="45" width="72" height="9" rx="4.5" fill="#E0301E"/><path d="M38 63 Q50 73 62 63" stroke="#FFF5E6" stroke-width="5" stroke-linecap="round" fill="none"/></svg>

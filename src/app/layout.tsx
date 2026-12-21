@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
 import { IconeProfil } from "@/components/icones";
+import { Logo } from "@/components/logo";
 import { NavigationBas, NavigationHaut } from "@/components/navigation";
 import { OuvertureNotification } from "@/components/rappels-notifications";
 import { ServiceWorker } from "@/components/service-worker";
@@ -16,11 +17,8 @@ export const metadata: Metadata = {
   description: DESCRIPTION_APPLI,
   applicationName: NOM_APPLI,
   // Installé sur l'écran d'accueil d'un iPhone : plein écran, nom et icône de l'appli.
+  // Icônes : src/app/icon.svg, favicon.ico et apple-icon.png (voir marque/README.md).
   appleWebApp: { capable: true, title: NOM_APPLI, statusBarStyle: "default" },
-  icons: {
-    icon: [{ url: "/icones/favicon-48.png", sizes: "48x48", type: "image/png" }],
-    apple: [{ url: "/icones/apple-touch-icon.png", sizes: "180x180" }],
-  },
 };
 
 export const viewport: Viewport = {
@@ -42,8 +40,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </div>
         <header className="sticky top-0 z-20 border-b border-trait bg-creme/95 pt-[env(safe-area-inset-top)] backdrop-blur">
           <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-2">
-            <Link href="/" className="font-titre text-2xl font-extrabold tracking-tight text-tomate">
-              {NOM_APPLI}
+            <Link href="/" aria-label={`${NOM_APPLI}, accueil`} className="shrink-0">
+              <Logo />
             </Link>
             <NavigationHaut />
             <Link

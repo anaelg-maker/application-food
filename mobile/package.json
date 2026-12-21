@@ -5,7 +5,7 @@
   "description": "Applis Android et iOS : une enveloppe Capacitor autour du site en ligne.",
   "scripts": {
     "sync": "cap sync",
-    "icones": "capacitor-assets generate --android --ios --iconBackgroundColor '#e0301e' --splashBackgroundColor '#fff5e6' --splashBackgroundColorDark '#2a1f14'",
+    "icones": "capacitor-assets generate --android --ios --iconBackgroundColor '#fff5e6' --splashBackgroundColor '#fff5e6' --splashBackgroundColorDark '#2a1f14'",
     "android": "cap open android",
     "ios": "cap open ios"
   },

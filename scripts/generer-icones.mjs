@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 import sharp from "sharp";
 
 const FOND = "#fff5e6"; // crème (src/lib/appli.ts)
-const FOND_ICONE = "#e0301e"; // fond des icônes Android adaptatives : la couleur du logo
+const FOND_ICONE = FOND; // fond des icônes Android adaptatives : le crème du logo
 const logo = await readFile(new URL("../marque/logo.svg", import.meta.url));
 
 const carre = (taille) => sharp(logo, { density: 300 }).resize(taille, taille).png().toBuffer();
@@ -27,9 +27,9 @@ await mkdir(new URL("../mobile/assets/", import.meta.url), { recursive: true });
 // Site (onglet du navigateur, écran d'accueil du téléphone).
 await ecrire(await carre(192), "public/icones/icone-192.png");
 await ecrire(await carre(512), "public/icones/icone-512.png");
-await ecrire(await centre(512, 0.8, FOND), "public/icones/icone-masquable-512.png");
-await ecrire(await carre(180), "public/icones/apple-touch-icon.png");
-await ecrire(await carre(48), "public/icones/favicon-48.png");
+await ecrire(await centre(512, 0.8, FOND), "public/icones/icone-maskable-512.png");
+await ecrire(await carre(180), "src/app/apple-icon.png");
+// L'icône de l'onglet du navigateur est src/app/icon.svg (même dessin) et src/app/favicon.ico.
 
 // Applis Android / iOS (lues par `npx capacitor-assets generate` dans mobile/).
 await ecrire(await carre(1024), "mobile/assets/icon-only.png");

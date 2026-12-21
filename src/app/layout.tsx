@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { Inter, Plus_Jakarta_Sans } from "next/font/google";
 import Link from "next/link";
 import { IconeProfil } from "@/components/icones";
+import { Logo } from "@/components/logo";
 import { NavigationBas, NavigationHaut } from "@/components/navigation";
 import { NOM_APPLI } from "@/lib/appli";
 import "./globals.css";
@@ -12,6 +13,7 @@ const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin
 export const metadata: Metadata = {
   title: { default: NOM_APPLI, template: `%s · ${NOM_APPLI}` },
   description: "Des recettes faciles et pas chères, et les courses qui vont avec.",
+  appleWebApp: { capable: true, title: NOM_APPLI, statusBarStyle: "default" },
 };
 
 export const viewport: Viewport = {
@@ -30,8 +32,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         </div>
         <header className="sticky top-0 z-20 border-b border-trait bg-creme/95 backdrop-blur">
           <div className="mx-auto flex max-w-5xl items-center justify-between gap-4 px-4 py-2">
-            <Link href="/" className="font-titre text-2xl font-extrabold tracking-tight text-tomate">
-              {NOM_APPLI}
+            <Link href="/" aria-label={`${NOM_APPLI}, accueil`} className="shrink-0">
+              <Logo />
             </Link>
             <NavigationHaut />
             <Link

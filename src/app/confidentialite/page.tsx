@@ -108,7 +108,7 @@ export default async function PageConfidentialite() {
           <li>{t("Supprimer ton compte et toutes tes données : en bas de ton profil.")}</li>
           <li>
             {t(
-              "Pour toute autre demande (copie de tes données, question) : [À compléter : adresse e-mail de contact]. Tu peux aussi saisir la CNIL (cnil.fr).",
+              "Pour toute autre demande (copie de tes données, question) : écris-nous à contact@yummizy.com. Tu peux aussi saisir la CNIL (cnil.fr).",
             )}
           </li>
         </ul>
@@ -116,7 +116,7 @@ export default async function PageConfidentialite() {
 
       <section className="flex flex-col gap-2">
         <h2>{t("Responsable")}</h2>
-        <p>{t("[À compléter : nom ou société responsable de l'application, et adresse de contact.]")}</p>
+        <p>{t("Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.")}</p>
       </section>
     </article>
   );

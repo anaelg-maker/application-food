@@ -56,7 +56,6 @@ export function ImportRecette({ actif }: { actif: boolean }) {
           type="file"
           name="photo-brute"
           accept="image/*"
-          capture="environment"
           disabled={!actif || enCours}
           className="sr-only"
           onChange={async (e) => {

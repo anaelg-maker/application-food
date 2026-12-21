@@ -59,11 +59,10 @@ export function MesDepenses({ bilan, budget, iaActive }: { bilan: BilanDepenses;
           <label
             className={`flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-sauge px-5 text-center font-semibold text-white hover:bg-sauge-fonce ${enCours ? "pointer-events-none opacity-60" : ""}`}
           >
-            {enCours && lecture ? t("L'IA lit ton ticket… (environ 10 s)") : t("📸 Prendre en photo mon ticket")}
+            {enCours && lecture ? t("L'IA lit ton ticket… (environ 10 s)") : t("📸 Photo de mon ticket")}
             <input
               type="file"
               accept="image/*"
-              capture="environment"
               className="sr-only"
               onChange={async (e) => {
                 const f = e.currentTarget.files?.[0];

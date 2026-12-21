@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { gestesParEtape } from "@/lib/gestes";
+import { VoirGeste } from "@/components/voir-geste";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { IconeCoche, IconeCoeur, IconeEtoile, IconeHorloge, IconeRetour, IconeToque } from "@/components/icones";
@@ -43,6 +45,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
   const dansLaSemaine = semaine.some((s) => s.recette.slug === recette.slug);
   const allergenes = allergenesDeLaRecette(recette.ingredients);
   const alerte = allergenes.filter((a) => profil?.allergies.includes(a));
+  const gestes = gestesParEtape(recette.etapes);
 
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -230,7 +233,12 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
               <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-sauge font-semibold text-white">
                 {n + 1}
               </span>
-              <p className="pt-1">{etape}</p>
+              <div className="min-w-0 pt-1">
+                <p>{etape}</p>
+                {gestes[n].map((g) => (
+                  <VoirGeste key={g.id} geste={{ id: g.id, titre: g.titre, conseils: g.conseils, youtube: g.youtube, fichier: g.fichier }} />
+                ))}
+              </div>
             </li>
           ))}
         </ol>

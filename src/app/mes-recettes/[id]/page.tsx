@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { gestesParEtape } from "@/lib/gestes";
+import { VoirGeste } from "@/components/voir-geste";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { supprimerRecettePerso } from "@/app/mes-recettes/actions";
@@ -19,6 +21,7 @@ export default async function PageRecettePerso({ params }: PageProps<"/mes-recet
   const recette = (await mesRecettesPerso(profil.id)).find((r) => r.id === id);
   if (!recette) notFound();
 
+  const gestes = gestesParEtape(recette.etapes);
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-6">
       <Link href="/mes-recettes" className="inline-flex min-h-11 items-center gap-1 self-start text-sm font-medium text-gris hover:text-encre">
@@ -69,7 +72,12 @@ export default async function PageRecettePerso({ params }: PageProps<"/mes-recet
           {recette.etapes.map((etape, n) => (
             <li key={n} className="flex gap-4">
               <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-sauge font-semibold text-white">{n + 1}</span>
-              <p className="pt-1">{etape}</p>
+              <div className="min-w-0 pt-1">
+                <p>{etape}</p>
+                {gestes[n].map((g) => (
+                  <VoirGeste key={g.id} geste={{ id: g.id, titre: g.titre, conseils: g.conseils, youtube: g.youtube, fichier: g.fichier }} />
+                ))}
+              </div>
             </li>
           ))}
         </ol>

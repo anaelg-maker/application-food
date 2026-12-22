@@ -11,7 +11,8 @@
     "cout_par_portion_euros": 2.1,
     "regimes": [
       "halal",
-      "sans_gluten"
+      "sans_gluten",
+      "casher"
     ],
     "credit_source": "@unesoeur_quicuisine",
     "credit_source_url": "https://www.tiktok.com/@unesoeur_quicuisine/video/7478668704406883606",
@@ -124,7 +125,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/poulet-tikka-masala.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Yaourt nature",
+        "par": "Yaourt végétal nature",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "cheese-naan-poulet",
@@ -227,7 +237,8 @@
     "cout_par_portion_euros": 2.3,
     "regimes": [
       "halal",
-      "sans_gluten"
+      "sans_gluten",
+      "casher"
     ],
     "credit_source": "@totocuistot",
     "credit_source_url": "https://www.tiktok.com/@totocuistot/video/7444613708073930006",
@@ -331,7 +342,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/butter-chicken-express.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Fromage blanc",
+        "par": "Yaourt végétal nature",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "pates-poivron-speck-fromage-frais",
@@ -776,7 +796,8 @@
     "portions": 2,
     "cout_par_portion_euros": 1.5,
     "regimes": [
-      "halal"
+      "halal",
+      "casher"
     ],
     "credit_source": "@ammey.food",
     "credit_source_url": "https://www.tiktok.com/@ammey.food/video/7505808690453368086",
@@ -823,7 +844,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/carbonara-lardons-volaille.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Parmesan",
+        "par": "Levure maltée",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "carbonara-traditionnelle",
@@ -1013,7 +1043,8 @@
     "cout_par_portion_euros": 1.8,
     "regimes": [
       "vegetarien",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@lerizjaune",
     "credit_source_url": "https://www.tiktok.com/@lerizjaune/video/7314723481189502241",
@@ -1092,7 +1123,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/nouilles-sautees-pak-choi.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Sauce huître",
+        "par": "Sauce hoisin",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "one-pot-pasta-tomate-mozza",
@@ -1387,7 +1427,8 @@
         "remplace": "Vin blanc",
         "par": "Bouillon de légumes",
         "regimes": [
-          "halal"
+          "halal",
+          "casher"
         ]
       }
     ]
@@ -1606,7 +1647,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "leger"
+      "leger",
+      "casher"
     ],
     "credit_source": "@chloefitnutrition",
     "credit_source_url": "https://www.tiktok.com/@chloefitnutrition/video/7407523140084960545",
@@ -1714,7 +1756,8 @@
     "cout_par_portion_euros": 2.2,
     "regimes": [
       "halal",
-      "leger"
+      "leger",
+      "casher"
     ],
     "credit_source": "@sossopost",
     "credit_source_url": "https://www.tiktok.com/@sossopost/video/7197827922915265797",
@@ -1787,7 +1830,16 @@
     "macros_estimees": true,
     "image_url": "/recettes/poulet-curry-moutarde-pour-un.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Fromage frais",
+        "par": "Crème végétale (soja ou avoine)",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "porridge-prise-de-masse",
@@ -1967,7 +2019,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@stefanechop",
     "credit_source_url": "https://www.tiktok.com/@stefanechop/video/7295848843696983329",
@@ -2051,7 +2104,8 @@
     "regimes": [
       "halal",
       "sans_gluten",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@stealth_health_life",
     "credit_source_url": "https://www.tiktok.com/@stealth_health_life/video/7148199831423487274",
@@ -2155,7 +2209,16 @@
     "macros_estimees": false,
     "image_url": "/recettes/butter-chicken-proteine.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Yaourt grec",
+        "par": "Yaourt végétal nature",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "bibimbap-cuiseur-riz",
@@ -2170,7 +2233,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@mamalindacooks",
     "credit_source_url": "https://www.tiktok.com/@mamalindacooks/video/7505554064604745003",
@@ -2909,7 +2973,8 @@
     "cout_par_portion_euros": 2.4,
     "regimes": [
       "halal",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@akazado",
     "credit_source_url": "https://www.tiktok.com/@akazado/video/7332187034129321249",
@@ -3020,7 +3085,8 @@
     "regimes": [
       "halal",
       "sans_gluten",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@bint.medellin",
     "credit_source_url": "https://www.tiktok.com/@bint.medellin/video/7440559589231234336",
@@ -3328,7 +3394,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "leger"
+      "leger",
+      "casher"
     ],
     "credit_source": "@swiss_fit.cook",
     "credit_source_url": "https://www.tiktok.com/@swiss_fit.cook/video/7423049150750674208",
@@ -3562,7 +3629,8 @@
       "halal",
       "sans_gluten",
       "sans_lactose",
-      "leger"
+      "leger",
+      "casher"
     ],
     "credit_source": "@adamdonnellyfitness",
     "credit_source_url": "https://www.tiktok.com/@adamdonnellyfitness/video/7426782788386409761",
@@ -3666,7 +3734,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "leger"
+      "leger",
+      "casher"
     ],
     "credit_source": "@cooking.with.morgane",
     "credit_source_url": "https://www.tiktok.com/@cooking.with.morgane/video/7395597625979931937",
@@ -3803,7 +3872,30 @@
     "macros_estimees": true,
     "image_url": "/recettes/bo-bun-maison.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Sauce de poisson",
+        "par": "Sauce soja",
+        "regimes": [
+          "casher"
+        ]
+      },
+      {
+        "remplace": "Sauce huître",
+        "par": "Sauce hoisin",
+        "regimes": [
+          "casher"
+        ]
+      },
+      {
+        "remplace": "Sauce nem",
+        "par": "Sauce aigre-douce",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "burrito-facon-chipotle",
@@ -3817,7 +3909,8 @@
     "cout_par_portion_euros": 3.3,
     "regimes": [
       "halal",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@hungrymarine",
     "credit_source_url": "https://www.tiktok.com/@hungrymarine/video/7298797420249484576",
@@ -3967,7 +4060,16 @@
     "macros_estimees": true,
     "image_url": "/recettes/burrito-facon-chipotle.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Fromage râpé",
+        "par": "Fromage végétal râpé",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "colombo-poulet",
@@ -3983,7 +4085,8 @@
       "halal",
       "sans_gluten",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@cuisineavec_parvaflos",
     "credit_source_url": "https://www.tiktok.com/@cuisineavec_parvaflos/video/7323670109527100704",
@@ -4082,7 +4185,8 @@
     "cout_par_portion_euros": 1.9,
     "regimes": [
       "halal",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@nosugarhealthy, inspirée de @hungry.happens",
     "credit_source_url": "https://www.tiktok.com/@nosugarhealthy/video/7229387884472716571",
@@ -4165,7 +4269,16 @@
     "macros_estimees": true,
     "image_url": "/recettes/gyros-poulet-four.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Yaourt grec",
+        "par": "Yaourt végétal nature",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "harira",
@@ -4180,7 +4293,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@cookwithbash",
     "credit_source_url": "https://www.tiktok.com/@cookwithbash/video/7481720602986876182",
@@ -5015,7 +5129,8 @@
     "cout_par_portion_euros": 2.2,
     "regimes": [
       "halal",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@happycook.fr",
     "credit_source_url": "https://www.tiktok.com/@happycook.fr/video/7240399658269363483",
@@ -5084,7 +5199,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/oyakodon.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Dashi",
+        "par": "Bouillon de légumes",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "gratin-pates-courgettes-feta",
@@ -5277,7 +5401,8 @@
     "cout_par_portion_euros": 2.0,
     "regimes": [
       "halal",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@jasminseats",
     "credit_source_url": "https://www.tiktok.com/@jasminseats/video/7339820441046961426",
@@ -5936,7 +6061,8 @@
     "cout_par_portion_euros": 2.4,
     "regimes": [
       "halal",
-      "leger"
+      "leger",
+      "casher"
     ],
     "credit_source": "@hunt4shredz",
     "credit_source_url": "https://www.tiktok.com/@hunt4shredz/video/7623469835804003597",
@@ -6028,7 +6154,23 @@
     "macros_estimees": false,
     "image_url": "/recettes/bolognaise-proteinee-legere.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Yaourt grec",
+        "par": "Yaourt végétal nature",
+        "regimes": [
+          "casher"
+        ]
+      },
+      {
+        "remplace": "Parmesan",
+        "par": "Levure maltée",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "overnight-oats-proteines",
@@ -6202,7 +6344,8 @@
     "cout_par_portion_euros": 2.5,
     "regimes": [
       "halal",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@matthieu_fitjf",
     "credit_source_url": "https://www.tiktok.com/@matthieu_fitjf/video/7427433485691800864",
@@ -6266,7 +6409,23 @@
     "macros_estimees": false,
     "image_url": "/recettes/pates-proteinees-cremeuses.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Skyr",
+        "par": "Yaourt végétal nature",
+        "regimes": [
+          "casher"
+        ]
+      },
+      {
+        "remplace": "Parmesan",
+        "par": "Levure maltée",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "chicken-adobo",
@@ -6281,7 +6440,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@feedmi",
     "credit_source_url": "https://www.tiktok.com/@feedmi/video/7250651053752962350",
@@ -6382,7 +6542,8 @@
       "halal",
       "sans_gluten",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@xavskitchen",
     "credit_source_url": "https://www.tiktok.com/@xavskitchen/video/7647097303844637974",
@@ -6456,7 +6617,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@dar.amrani",
     "credit_source_url": "https://www.tiktok.com/@dar.amrani/video/7487250456100490518",
@@ -6581,7 +6743,8 @@
       "halal",
       "sans_gluten",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@cookby.rubi",
     "credit_source_url": "https://www.tiktok.com/@cookby.rubi/video/7275415892282985761",
@@ -8800,7 +8963,8 @@
     "cout_par_portion_euros": 2.0,
     "regimes": [
       "vegetarien",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@dash.of.honey",
     "credit_source_url": "https://www.tiktok.com/@dash.of.honey/video/7402349104937979141",
@@ -8932,7 +9096,17 @@
     "type_repas": "plat",
     "image_url": "/recettes/pad-thai-tofu.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Sauce de poisson",
+        "par": "Sauce soja",
+        "regimes": [
+          "vegetarien",
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "tortilla-patatas-micro-ondes",
@@ -9094,7 +9268,8 @@
     "regimes": [
       "halal",
       "sans_lactose",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@ikrcook",
     "credit_source_url": "https://www.tiktok.com/@ikrcook/video/7348403717676289312",
@@ -10024,7 +10199,9 @@
     "portions": 6,
     "cout_par_portion_euros": 0.8,
     "regimes": [
-      "sans_gluten"
+      "sans_gluten",
+      "halal",
+      "casher"
     ],
     "credit_source": "@fattoincasadabenedetta",
     "credit_source_url": "https://www.tiktok.com/@fattoincasadabenedetta/video/7367972003841576224",
@@ -10081,7 +10258,17 @@
     "type_repas": "dessert",
     "image_url": "/recettes/panna-cotta.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Gélatine en feuilles",
+        "par": "Agar-agar (2 g suffisent)",
+        "regimes": [
+          "halal",
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "mochi-mangue-feuille-riz",
@@ -10694,7 +10881,8 @@
     "regimes": [
       "vegetarien",
       "halal",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@tiboinshape",
     "credit_source_url": "https://www.tiktok.com/@tiboinshape/video/7354389388333239584",
@@ -10845,7 +11033,8 @@
     "cout_par_portion_euros": 2.2,
     "regimes": [
       "halal",
-      "sans_gluten"
+      "sans_gluten",
+      "casher"
     ],
     "credit_source": "@lesgourmandisesdeloubna",
     "credit_source_url": "https://www.tiktok.com/@lesgourmandisesdeloubna/video/7303212582096145696",
@@ -11097,7 +11286,10 @@
     "temps_cuisson_min": 40,
     "portions": 6,
     "cout_par_portion_euros": 3.5,
-    "regimes": [],
+    "regimes": [
+      "halal",
+      "casher"
+    ],
     "credit_source": "@matribu.etmoi",
     "credit_source_url": "https://www.tiktok.com/@matribu.etmoi/video/7318010684082572576",
     "ingredients": [

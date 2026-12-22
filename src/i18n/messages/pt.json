@@ -964,7 +964,7 @@
  "seulement les jaunes": "apenas as gemas",
  "Seuls les ingrédients et les étapes sont repris, réécrits par l'IA. La recette reste visible par toi seul.": "Apenas os ingredientes e as etapas são aproveitados, reescritos pela IA. A receita permanece visível apenas para ti.",
  "Si elle colle trop, ajoute un peu de farine, mais par petites pincées.": "Se colar demasiado, adiciona um pouco de farinha, mas em pequenas pitadas.",
- "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams.": "Se existir uma conta com este e-mail, vais receber um link para escolher uma nova palavra-passe. Lembra-te de espreitar o spam.",
+ "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Se existir uma conta com este e-mail, vais receber um link para escolher uma nova palavra-passe. Não o vês? Vê na pasta de spam (lixo eletrónico): às vezes vai parar lá.",
  "Sirop d'agave": "Xarope de agave",
  "Sirop d'érable": "Xarope de ácer",
  "Skyr": "Skyr",
@@ -1121,5 +1121,6 @@
  "Yaourt grec": "Iogurte grego",
  "Yaourt nature": "Iogurte natural",
  "Yaourt végétal nature": "Iogurte vegetal natural",
- "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "O Yummizy está em fase de testes. Para qualquer dúvida sobre os teus dados: contact@yummizy.com."
+ "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "O Yummizy está em fase de testes. Para qualquer dúvida sobre os teus dados: contact@yummizy.com.",
+ "C'est presque fini : clique sur le lien qu'on vient de t'envoyer par e-mail pour activer ton compte. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Quase pronto: clica no link que acabámos de te enviar por e-mail para ativar a tua conta. Não o vês? Vê na pasta de spam (lixo eletrónico): às vezes vai parar lá."
 }

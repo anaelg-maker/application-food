@@ -964,7 +964,7 @@
  "seulement les jaunes": "nur das Eigelb",
  "Seuls les ingrédients et les étapes sont repris, réécrits par l'IA. La recette reste visible par toi seul.": "Nur Zutaten und Schritte werden übernommen und von der KI umformuliert. Das Rezept bleibt nur für dich sichtbar.",
  "Si elle colle trop, ajoute un peu de farine, mais par petites pincées.": "Wenn er zu sehr klebt, gib etwas Mehl dazu, aber nur prise weise.",
- "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams.": "Wenn ein Konto mit dieser E-Mail-Adresse existiert, erhältst du einen Link, um ein neues Passwort zu wählen. Denk daran, auch im Spam-Ordner nachzusehen.",
+ "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Wenn ein Konto mit dieser E-Mail existiert, bekommst du einen Link, um ein neues Passwort zu wählen. Du siehst ihn nicht? Schau in deinem Spam-Ordner nach: Dort landet er manchmal.",
  "Sirop d'agave": "Agavendicksaft",
  "Sirop d'érable": "Ahornsirup",
  "Skyr": "Skyr",
@@ -1121,5 +1121,6 @@
  "Yaourt grec": "Griechischer Joghurt",
  "Yaourt nature": "Naturjoghurt",
  "Yaourt végétal nature": "Pflanzlicher Naturjoghurt",
- "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy befindet sich in der Testphase. Bei Fragen zu deinen Daten: contact@yummizy.com."
+ "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy befindet sich in der Testphase. Bei Fragen zu deinen Daten: contact@yummizy.com.",
+ "C'est presque fini : clique sur le lien qu'on vient de t'envoyer par e-mail pour activer ton compte. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Fast geschafft: Klick auf den Link, den wir dir gerade per E-Mail geschickt haben, um dein Konto zu aktivieren. Du siehst ihn nicht? Schau in deinem Spam-Ordner nach: Dort landet er manchmal."
 }

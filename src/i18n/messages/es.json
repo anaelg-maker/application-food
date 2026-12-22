@@ -964,7 +964,7 @@
  "seulement les jaunes": "solo las yemas",
  "Seuls les ingrédients et les étapes sont repris, réécrits par l'IA. La recette reste visible par toi seul.": "Solo se incluyen los ingredientes y los pasos, reescritos por la IA. La receta solo la podrás ver tú.",
  "Si elle colle trop, ajoute un peu de farine, mais par petites pincées.": "Si se pega demasiado, añade un poco de harina, pero en muy pequeñas cantidades.",
- "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams.": "Si existe una cuenta con este correo electrónico, recibirás un enlace para elegir una nueva contraseña. Recuerda revisar la carpeta de spam.",
+ "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Si existe una cuenta con este correo, recibirás un enlace para elegir una nueva contraseña. ¿No lo ves? Mira en tu carpeta de spam (correo no deseado): a veces llega ahí.",
  "Sirop d'agave": "Sirope de ágave",
  "Sirop d'érable": "Sirope de arce",
  "Skyr": "Skyr",
@@ -1121,5 +1121,6 @@
  "Yaourt grec": "Yogur griego",
  "Yaourt nature": "Yogur natural",
  "Yaourt végétal nature": "Yogur vegetal natural",
- "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy está en fase de pruebas. Para cualquier pregunta sobre tus datos: contact@yummizy.com."
+ "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy está en fase de pruebas. Para cualquier pregunta sobre tus datos: contact@yummizy.com.",
+ "C'est presque fini : clique sur le lien qu'on vient de t'envoyer par e-mail pour activer ton compte. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Ya casi está: haz clic en el enlace que acabamos de enviarte por correo para activar tu cuenta. ¿No lo ves? Mira en tu carpeta de spam (correo no deseado): a veces llega ahí."
 }

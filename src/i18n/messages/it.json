@@ -964,7 +964,7 @@
  "seulement les jaunes": "solo i tuorli",
  "Seuls les ingrédients et les étapes sont repris, réécrits par l'IA. La recette reste visible par toi seul.": "Vengono ripresi solo gli ingredienti e i passaggi, riscritti dall'IA. La ricetta rimane visibile solo a te.",
  "Si elle colle trop, ajoute un peu de farine, mais par petites pincées.": "Se si attacca troppo, aggiungi un po' di farina, ma a piccoli pizzichi.",
- "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams.": "Se existe un account con questa email, riceverai un link per scegliere una nuova password. Controlla anche nella cartella spam.",
+ "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Se esiste un account con questa e-mail, riceverai un link per scegliere una nuova password. Non lo vedi? Controlla nella cartella spam (posta indesiderata): a volte finisce lì.",
  "Sirop d'agave": "Sciroppo d'agave",
  "Sirop d'érable": "Sciroppo d'acero",
  "Skyr": "Skyr",
@@ -1121,5 +1121,6 @@
  "Yaourt grec": "Yogurt greco",
  "Yaourt nature": "Yogurt naturale",
  "Yaourt végétal nature": "Yogurt vegetale al naturale",
- "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy è in fase di test. Per qualsiasi domanda sui tuoi dati: contact@yummizy.com."
+ "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy è in fase di test. Per qualsiasi domanda sui tuoi dati: contact@yummizy.com.",
+ "C'est presque fini : clique sur le lien qu'on vient de t'envoyer par e-mail pour activer ton compte. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Quasi fatto: clicca sul link che ti abbiamo appena inviato via e-mail per attivare il tuo account. Non lo vedi? Controlla nella cartella spam (posta indesiderata): a volte finisce lì."
 }

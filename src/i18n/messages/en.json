@@ -964,7 +964,7 @@
  "seulement les jaunes": "yolks only",
  "Seuls les ingrédients et les étapes sont repris, réécrits par l'IA. La recette reste visible par toi seul.": "Only ingredients and steps are extracted and rewritten by AI. The recipe stays visible to you only.",
  "Si elle colle trop, ajoute un peu de farine, mais par petites pincées.": "If it's too sticky, dust with a little extra flour, but only a pinch at a time.",
- "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams.": "If an account exists with this email, you'll receive a link to choose a new password. Remember to check your spam folder.",
+ "Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "If an account exists with this email, you'll receive a link to choose a new password. Can't see it? Check your spam (junk) folder: it sometimes ends up there.",
  "Sirop d'agave": "Agave syrup",
  "Sirop d'érable": "Maple syrup",
  "Skyr": "Skyr",
@@ -1121,5 +1121,6 @@
  "Yaourt grec": "Greek yoghurt",
  "Yaourt nature": "Plain yoghurt",
  "Yaourt végétal nature": "Plain plant-based yoghurt",
- "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy is in its testing phase. For any question about your data: contact@yummizy.com."
+ "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy is in its testing phase. For any question about your data: contact@yummizy.com.",
+ "C'est presque fini : clique sur le lien qu'on vient de t'envoyer par e-mail pour activer ton compte. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.": "Almost done: click the link we've just emailed you to activate your account. Can't see it? Check your spam (junk) folder: it sometimes ends up there."
 }

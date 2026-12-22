@@ -40,7 +40,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
   const voirFavoris = lire("favoris") === "1" && profil != null;
   const [favoris, moyennes] = await Promise.all([profil ? mesFavoris(profil.id) : ([] as string[]), notesMoyennes()]);
 
-  const trouvees = await chercherRecettes({
+  const filtresRecherche = {
     recherche: lire("q"),
     typeRepas: (lire("repas") ?? "") in TYPES_REPAS ? (lire("repas") as TypeRepas) : undefined,
     // « 60plus » : 1 h et plus ; sinon un nombre de minutes maximum.
@@ -53,15 +53,20 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
     allergies: profil?.allergies,
     alimentsEvites: profil?.aliments_evites,
     cuisinesPreferees: profil?.cuisines_preferees,
-  });
+  };
+  const trouvees = await chercherRecettes(filtresRecherche);
+
   const enSaison = saisonActive();
   const voirSaison = enSaison && lire("saison") === SAISON.cle;
-  const recettes = trouvees.filter(
-    (r) => (!voirFavoris || favoris.includes(r.slug)) && (!voirSaison || SAISON.slugs.includes(r.slug)),
-  );
+  // Les recettes de saison gardent régime, allergies et goûts, mais pas l'objectif
+  // (prise de masse, sèche) : sinon il n'en resterait presque aucune.
+  const deSaison = (liste: typeof trouvees) => liste.filter((r) => SAISON.slugs.includes(r.slug));
+  const trouveesSaison =
+    enSaison && objectif ? deSaison(await chercherRecettes({ ...filtresRecherche, objectif: null })) : deSaison(trouvees);
+  const recettes = (voirSaison ? trouveesSaison : trouvees).filter((r) => !voirFavoris || favoris.includes(r.slug));
   // Bandeau de saison en haut du feed, seulement sans recherche ni filtre.
   const sansFiltre = !["q", "repas", "temps", "difficulte", "origine", "favoris", "saison"].some((c) => lire(c));
-  const recettesSaison = enSaison && sansFiltre ? trouvees.filter((r) => SAISON.slugs.includes(r.slug)) : [];
+  const recettesSaison = enSaison && sansFiltre ? trouveesSaison : [];
 
   return (
     <div className="flex flex-col gap-6">

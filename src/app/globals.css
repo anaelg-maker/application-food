@@ -57,3 +57,21 @@ body {
   border-radius: 48% 52% 60% 40% / 55% 45% 55% 45%;
   opacity: 0.22;
 }
+
+/* Bandeau de saison (Noël) : rouge sapin et or, flocons discrets. À retirer avec src/lib/saison.ts. */
+.noel {
+  background:
+    radial-gradient(circle at 12% 18%, rgb(255 255 255 / 0.12) 0 2px, transparent 3px),
+    linear-gradient(135deg, #a4161a 0%, #c8102e 55%, #1f6f3f 140%);
+}
+.noel-flocons {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    radial-gradient(circle, rgb(255 255 255 / 0.55) 1.5px, transparent 2.5px),
+    radial-gradient(circle, rgb(255 214 102 / 0.6) 1px, transparent 2px);
+  background-size: 46px 46px, 73px 73px;
+  background-position: 0 0, 20px 31px;
+  opacity: 0.5;
+}

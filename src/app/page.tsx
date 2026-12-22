@@ -7,6 +7,7 @@ import { DIFFICULTES, REGIMES, TYPES_REPAS, type Difficulte, type TypeRepas } fr
 import { profilConnecte } from "@/lib/profil";
 import { chercherRecettes, origineDisponibles } from "@/lib/recettes";
 import { mesFavoris, notesMoyennes } from "@/lib/avis";
+import { SAISON, saisonActive } from "@/lib/saison";
 import { langueActuelle, traducteur } from "@/i18n/serveur";
 
 const nombreOuRien = (valeur?: string) => {
@@ -53,7 +54,14 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
     alimentsEvites: profil?.aliments_evites,
     cuisinesPreferees: profil?.cuisines_preferees,
   });
-  const recettes = voirFavoris ? trouvees.filter((r) => favoris.includes(r.slug)) : trouvees;
+  const enSaison = saisonActive();
+  const voirSaison = enSaison && lire("saison") === SAISON.cle;
+  const recettes = trouvees.filter(
+    (r) => (!voirFavoris || favoris.includes(r.slug)) && (!voirSaison || SAISON.slugs.includes(r.slug)),
+  );
+  // Bandeau de saison en haut du feed, seulement sans recherche ni filtre.
+  const sansFiltre = !["q", "repas", "temps", "difficulte", "origine", "favoris", "saison"].some((c) => lire(c));
+  const recettesSaison = enSaison && sansFiltre ? trouvees.filter((r) => SAISON.slugs.includes(r.slug)) : [];
 
   return (
     <div className="flex flex-col gap-6">
@@ -78,7 +86,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
       )}
 
       <Suspense>
-        <Filtres origines={origines} connecte={profil != null} />
+        <Filtres origines={origines} connecte={profil != null} saison={enSaison} />
       </Suspense>
 
       {adaptations.length > 0 && (
@@ -88,6 +96,32 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
             {t("Modifier")}
           </Link>
         </p>
+      )}
+
+      {recettesSaison.length > 0 && (
+        <section className="noel relative -mx-4 overflow-hidden px-4 py-6 text-white sm:mx-0 sm:rounded-carte sm:px-6">
+          <span aria-hidden="true" className="noel-flocons" />
+          <div className="relative flex flex-wrap items-end justify-between gap-3">
+            <div>
+              <h2 className="font-titre text-2xl font-extrabold md:text-3xl">{t(SAISON.titre)}</h2>
+              <p className="mt-1 text-white/85">{t(SAISON.sousTitre)}</p>
+            </div>
+            <Link
+              href={`/?saison=${SAISON.cle}`}
+              scroll={false}
+              className="inline-flex min-h-11 items-center rounded-full bg-white px-5 text-sm font-semibold text-[#a4161a] hover:bg-[#fff3d6]"
+            >
+              {t("Voir les {n} recettes", { n: recettesSaison.length })}
+            </Link>
+          </div>
+          <ul className="relative mt-4 flex snap-x gap-3 overflow-x-auto pb-2">
+            {recettesSaison.slice(0, 10).map((r) => (
+              <li key={r.slug} className="flex w-64 shrink-0 snap-start text-encre">
+                <CarteRecette recette={r} note={moyennes[r.slug]} favori={favoris.includes(r.slug)} t={t} langue={langue} />
+              </li>
+            ))}
+          </ul>
+        </section>
       )}
 
       {recettes.length === 0 ? (

@@ -4,6 +4,7 @@ import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useState, useTransition } from "react";
 import { DIFFICULTES, TYPES_REPAS, libelleCuisine } from "@/lib/libelles";
 import { useLangue, useT } from "@/i18n/client";
+import { SAISON } from "@/lib/saison";
 import { IconeLoupe } from "./icones";
 
 type Choix = { valeur: string; libelle: string };
@@ -26,7 +27,7 @@ function Puce({ actif, onClick, children }: { actif: boolean; onClick: () => voi
 
 // Barre de recherche et filtres : un bouton par catégorie, qui s'ouvre sur ses choix.
 // Chaque choix met à jour l'adresse de la page, ce qui permet de partager ou de garder une recherche.
-export function Filtres({ origines, connecte }: { origines: string[]; connecte: boolean }) {
+export function Filtres({ origines, connecte, saison = false }: { origines: string[]; connecte: boolean; saison?: boolean }) {
   const router = useRouter();
   const chemin = usePathname();
   const params = useSearchParams();
@@ -72,7 +73,7 @@ export function Filtres({ origines, connecte }: { origines: string[]; connecte: 
     },
   ];
 
-  const nbFiltres = ["repas", "temps", "difficulte", "origine", "favoris"].filter((c) => params.has(c)).length;
+  const nbFiltres = ["repas", "temps", "difficulte", "origine", "favoris", "saison"].filter((c) => params.has(c)).length;
   const categorieOuverte = categories.find((c) => c.cle === ouvert);
 
   return (
@@ -103,6 +104,20 @@ export function Filtres({ origines, connecte }: { origines: string[]; connecte: 
       </form>
 
       <div className="flex flex-wrap gap-2" role="group" aria-label={t("Filtres")}>
+        {saison && (
+          <button
+            type="button"
+            aria-pressed={params.get("saison") === SAISON.cle}
+            onClick={() => changer("saison", SAISON.cle)}
+            className={`min-h-11 shrink-0 rounded-full border px-4 text-sm font-semibold transition ${
+              params.get("saison") === SAISON.cle
+                ? "border-[#a4161a] bg-[#a4161a] text-white"
+                : "border-[#a4161a]/40 bg-[#fff1f0] text-[#a4161a] hover:border-[#a4161a]"
+            }`}
+          >
+            {t(SAISON.puce)}
+          </button>
+        )}
         {connecte && (
           <Puce actif={params.get("favoris") === "1"} onClick={() => changer("favoris", "1")}>
             {t("♥ Favoris")}

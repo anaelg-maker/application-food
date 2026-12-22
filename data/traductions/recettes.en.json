@@ -145,6 +145,31 @@
    "Return the skewers to the pan, coat them in sauce and serve over rice with pepper and sesame seeds."
   ]
  },
+ "buche-creme-marrons-poire": {
+  "titre": "Chestnut cream and pear Yule log",
+  "description": "A cocoa Swiss roll filled with a chestnut and mascarpone cream and diced pears. Less sweet than a shop-bought Yule log.",
+  "etapes": [
+   "Separate the whites from the yolks. Whip the egg whites until stiff with a pinch of salt.",
+   "Whisk the yolks with the sugar until the mixture turns pale, then gently fold in the whites.",
+   "Add the combined flour and cocoa powder, still folding gently.",
+   "Spread the batter into a large rectangle on a baking tray lined with baking paper and bake for 12 minutes at 180 °C.",
+   "As soon as it comes out of the oven, turn the sponge out onto a damp tea towel, peel off the paper and roll it up tightly inside the towel. Leave to cool.",
+   "Mix together the mascarpone, chestnut cream, diced pear and a few chestnut pieces.",
+   "Unroll the sponge, spread the cream, roll it up again and keep chilled in clingfilm until ready to serve."
+  ]
+ },
+ "buche-tiramisu-sans-cuisson": {
+  "titre": "No-bake tiramisu Yule log",
+  "description": "A no-bake Yule log: coffee-soaked biscuits rolled up with mascarpone whipped cream, cocoa and raspberries on top.",
+  "etapes": [
+   "Lay a large sheet of cling film on your worktop.",
+   "Dip the biscuits quickly into the cold coffee and arrange them on the cling film in a rectangle, sugary side facing up.",
+   "Whip the cream, mascarpone, icing sugar and vanilla until firm peaks form.",
+   "Spread a layer of chocolate hazelnut spread, then a generous portion of whipped cream over the biscuits, saving a little cream for the top.",
+   "Roll it up tightly using the cling film, like a Yule log, and leave to set in the fridge for at least 4 hours.",
+   "Remove the cling film, cover with the remaining whipped cream, dust with cocoa powder and decorate with raspberries and mint."
+  ]
+ },
  "burrito-facon-chipotle": {
   "titre": "Chipotle-style burrito",
   "description": "A hearty homemade burrito filled with shredded meat, rice, beans, guacamole, pico de gallo and cheese.",
@@ -178,6 +203,17 @@
    "Add the tomatoes and cashews and leave to simmer for 15 minutes, then add the cumin, coriander, and the rest of the paprika and garam masala.",
    "Blend the sauce with the remaining butter and milk until smooth.",
    "Put the chicken back into the sauce, simmer for a few minutes and serve."
+  ]
+ },
+ "cabillaud-creme-citron": {
+  "titre": "Cod loins in lemon cream sauce",
+  "description": "Cod loins pan-seared in butter then simmered in a creamy lemon and dill sauce. Perfect served with rice or potatoes.",
+  "etapes": [
+   "Lightly flour the cod loins and brown them in a pan with a generous knob of butter. Remove and set aside.",
+   "In the same pan, sauté the chopped garlic, then add the cornflour and stir.",
+   "Pour in the stock, juice of half a lemon, turmeric, salt and pepper, then simmer for a few minutes.",
+   "Stir in the cream and chopped dill, and let it thicken a little further.",
+   "Return the cod loins to the sauce and cook for 10 minutes over a medium heat. Garnish with lemon slices."
   ]
  },
  "carbonara-lardons-volaille": {
@@ -277,6 +313,16 @@
    "Stir in the beans a few minutes before the end. Serve with rice or nachos."
   ]
  },
+ "chocolat-chaud-epice": {
+  "titre": "Homemade spiced hot chocolate",
+  "description": "A real dark hot chocolate, creamy thanks to a splash of cream and flavoured with cinnamon, vanilla and ginger.",
+  "etapes": [
+   "Heat the milk and cream in a saucepan with the cinnamon, vanilla and ginger.",
+   "Watch carefully so the milk doesn't boil over. As soon as it comes to a simmer, turn down the heat.",
+   "Add the broken chocolate pieces and stir until melted, adding a little sugar if you like.",
+   "Remove the cinnamon stick and serve piping hot."
+  ]
+ },
  "chorba-beida": {
   "titre": "Chorba beida",
   "description": "The Algerian white Ramadan soup with lamb, chicken and meatballs, thickened with egg yolk and lemon juice.",
@@ -330,6 +376,31 @@
    "Spoon the dough into a sturdy piping bag fitted with a star nozzle.",
    "Pipe strips into the hot oil and fry until golden, then drain.",
    "Roll them in sugar."
+  ]
+ },
+ "cinnamon-rolls-orange": {
+  "titre": "Christmas orange cinnamon rolls",
+  "description": "Cinnamon rolls infused with orange and orange blossom, topped with a cream cheese frosting. Perfect for Christmas morning.",
+  "etapes": [
+   "In a large bowl, place the flour, yeast and salt without letting them touch, then add the sugar, orange blossom water, almond extract, orange zest, egg and warm milk.",
+   "Knead by hand or with a mixer, add 75 g of softened butter and knead for about 10 minutes until the dough no longer sticks.",
+   "Leave to rise for 1 h in a warm, turned-off oven.",
+   "Knock back the dough and roll it out into a large rectangle. Mix 130 g of softened butter, soft brown sugar and cinnamon, then spread over the entire surface.",
+   "Cut into 4 to 5 cm strips, roll them up and place them in a buttered baking dish. Cover and leave to rise for another 1 h to 1 h 30 min.",
+   "Brush with egg yolk and bake for 20 to 25 minutes at 180 °C.",
+   "Mix the cream cheese, icing sugar and 2 tablespoons of cold milk, then spread this frosting over the warm rolls."
+  ]
+ },
+ "cinnamon-rolls-poele": {
+  "titre": "Frying pan cinnamon rolls (no oven)",
+  "description": "Quick cinnamon rolls made with shop-bought croissant dough, cooked in a frying pan with a lid. Ideal if you don't have an oven. Quantities estimated from the video.",
+  "etapes": [
+   "Unroll the dough and smooth out the perforated lines using your fingers.",
+   "Brush with melted butter, then sprinkle with brown sugar and cinnamon.",
+   "Roll up the dough into a log and pop it in the fridge for 10 minutes so it's easier to slice.",
+   "Cut into slices about 3 cm thick.",
+   "Place a sheet of baking parchment and a little butter in a frying pan, put the rolls in, cover and cook over a low heat for about 12 to 15 minutes, turning them halfway through.",
+   "Mix the icing sugar with a few drops of lemon juice and drizzle over the warm rolls."
   ]
  },
  "citronnade-algerienne": {
@@ -471,6 +542,30 @@
    "Cover with the toasted pita bread, then the sauce, and finish with the paprika oil."
   ]
  },
+ "filet-mignon-croute-feuilletee": {
+  "titre": "Pork tenderloin and mushroom puff pastry roll",
+  "description": "Golden pork tenderloin coated in mustard, onions and mushrooms, wrapped in flaky puff pastry. Guaranteed to impress on your Christmas table.",
+  "etapes": [
+   "Trim the fat and sinew from the pork tenderloin, then brown it on all sides in sunflower oil. Leave to cool.",
+   "Finely slice the onion and mushrooms, fry for a few minutes in olive oil, season with salt and pepper, then leave to cool.",
+   "Unroll the pastry. Spread half the mushrooms in the centre, place the pork on top and brush it with mustard.",
+   "Cover with the rest of the mushrooms, sprinkle with Comté cheese, then wrap the pastry tightly around the meat.",
+   "Brush with beaten egg yolk and bake for 30 to 35 minutes at 180 °C.",
+   "For the sauce, pour 10 cl of water and the veal stock into the pan used to cook the meat, then reduce for a few minutes while scraping up the browned bits."
+  ]
+ },
+ "filet-mignon-porc-moutarde": {
+  "titre": "Pork tenderloin in mustard sauce",
+  "description": "Tender pork tenderloin, cooked with onions and coated in a creamy mustard sauce. Simple and elegant for entertaining, inspired by a recipe by Cyril Lignac.",
+  "etapes": [
+   "Season the pork tenderloin with salt and pepper on both sides. Finely slice the onion.",
+   "Heat the oil in a casserole dish over a high heat and sauté the onion, stirring regularly.",
+   "Add the meat and brown it on all sides over a low heat.",
+   "Pour in a splash of water, cover and cook for 10 minutes on each side.",
+   "Take the meat out. Stir the mustard and cream into the onions and mix well.",
+   "Slice the pork tenderloin, pop the slices back into the sauce to coat them thoroughly, and serve with sautéed potatoes or rice."
+  ]
+ },
  "fondant-patate-douce-chocolat": {
   "titre": "Sweet potato chocolate fondant",
   "description": "A flourless, egg-free chocolate fondant made simply with blended sweet potato and dark chocolate, set in the fridge.",
@@ -512,6 +607,18 @@
    "Take out the dish and add the gnocchi, tomato sauce and torn basil.",
    "Dollop the pesto over the top and scatter over the mozzarella.",
    "Return to the oven for 15 minutes until golden and bubbling."
+  ]
+ },
+ "gratin-dauphinois": {
+  "titre": "Gratin dauphinois",
+  "description": "Authentic Gratin Dauphinois: tender sliced potatoes cooked in cream and milk infused with garlic, thyme and nutmeg. The ultimate festive side dish.",
+  "etapes": [
+   "Pour the milk and cream into a large saucepan with 3 crushed garlic cloves, thyme, bay leaf, juniper berries, nutmeg, salt and pepper.",
+   "Peel the potatoes and slice them thinly (about 3 mm thick). Do not rinse them: their starch will help thicken the sauce.",
+   "Plunge the potato slices into the milk mixture and simmer gently for 10 to 15 minutes, stirring carefully.",
+   "Rub a baking dish with the remaining garlic clove cut in half, then butter it.",
+   "Remove the thyme and bay leaf, pour the potatoes and cream into the dish, and dot with small pieces of butter.",
+   "Bake for about 1 hr at 160 °C, until the top is golden brown and a knife inserts easily with no resistance."
   ]
  },
  "gratin-pates-courgettes-feta": {
@@ -865,6 +972,17 @@
    "Serve topped with spring onion, bean sprouts, peanuts and lime wedges."
   ]
  },
+ "pain-epices-air-fryer": {
+  "titre": "Air fryer gingerbread",
+  "description": "A moist honey and orange gingerbread loaf, egg-free, baked in the air fryer (or oven). Perfect sliced for breakfast or tea.",
+  "etapes": [
+   "Mix the honey, sugar and softened butter until smooth, then add the orange juice and milk.",
+   "Add the flour, cinnamon, mixed spice and baking powder, mixing without overworking the batter.",
+   "Pour into a loaf tin suitable for your air fryer, buttered or lined with baking paper.",
+   "Bake for 45 minutes at 170 °C in the air fryer (or about 50 minutes at 160 °C in the oven). Check with the tip of a knife, which should come out clean, and add 10 minutes if needed.",
+   "Leave to cool before turning out: it's even better the next day."
+  ]
+ },
  "palak-paneer-express": {
   "titre": "Express palak paneer",
   "description": "A quick version of the Indian spinach dish, using Laughing Cow cheese instead of paneer.",
@@ -895,6 +1013,16 @@
    "Top with fruit, chocolate or peanut butter."
   ]
  },
+ "panettone-perdu": {
+  "titre": "Panettone French toast",
+  "description": "A festive twist on French toast: thick slices of panettone browned in butter, served with a scoop of ice cream and a drizzle of caramel sauce.",
+  "etapes": [
+   "Whisk the eggs with the milk, vanilla sugar and orange zest.",
+   "Generously dip the panettone slices into this mixture on both sides.",
+   "Melt a knob of butter in a frying pan and brown the slices on each side.",
+   "Serve hot with a scoop of ice cream, a drizzle of caramel sauce and a few crushed almonds."
+  ]
+ },
  "panna-cotta": {
   "titre": "Panna cotta",
   "description": "The classic Italian cream dessert set with gelatine, topped with berries, melted chocolate or a shot of coffee.",
@@ -905,6 +1033,17 @@
    "Pour into glasses and leave to set in the fridge for at least 4 hours.",
    "Before serving, top with chopped strawberries tossed in a little sugar and lemon juice (or melted chocolate, or coffee).",
    "Gelatine is animal-based (often pork): you can use agar-agar for a vegetarian version."
+  ]
+ },
+ "parmentier-canard-patate-douce": {
+  "titre": "Duck and sweet potato parmentier",
+  "description": "Shredded duck confit with honey and cumin, layered between mashed sweet potato and baked with a breadcrumb crust.",
+  "etapes": [
+   "Peel the sweet potatoes, steam them until tender, then mash with a fork or potato masher.",
+   "Open the tins of duck confit, remove the excess fat (keep it in a jar), and shred the meat while discarding the skin and bones.",
+   "In a frying pan, heat 2 teaspoons of duck fat, add the meat, honey, parsley, cumin, salt and pepper. Sauté for 5 minutes over a medium heat.",
+   "Grease a baking dish, spread half of the mashed sweet potato, add the duck layer, then top with the remaining sweet potato.",
+   "Sprinkle with breadcrumbs and place under the oven grill at 220 °C for 15 minutes."
   ]
  },
  "pasta-e-fagioli": {
@@ -975,6 +1114,18 @@
    "Turn off the heat, then add the skyr and stir until you get a creamy sauce."
   ]
  },
+ "pernil-epaule-porc-rotie": {
+  "titre": "Pernil (roasted pork shoulder)",
+  "description": "Puerto Rican roasted pork shoulder, marinated with garlic and spices, with melt-in-the-mouth meat and crispy skin. Marinade quantities are estimated.",
+  "etapes": [
+   "Rinse the meat with vinegar then clean water, and pat dry.",
+   "Using a sharp knife, gently peel back the skin leaving it attached on one side, then cut 6 to 8 deep slits into the meat, top and bottom.",
+   "Crush the garlic and mix it with the oil, sofrito, oregano, cumin, paprika, pepper and 2 teaspoons of salt.",
+   "Rub the marinade right into the slits, under the skin and all over, including the underside. Leave to marinate overnight in the fridge.",
+   "Roast covered for about 4 to 5 hours at 160 °C, until the meat falls apart with a fork.",
+   "Uncover and cook for 20 to 30 minutes at 220 °C so the skin gets really crispy. Leave to rest before carving."
+  ]
+ },
  "pinsa-pesto-mortadelle-mozzarella": {
   "titre": "Pesto, mortadella and mozzarella pinsa",
   "description": "A crispy Roman pinsa topped with pesto, melted mozzarella and thin slices of mortadella.",
@@ -1026,6 +1177,18 @@
    "In a pan, add the chicken, onion, oil, curry powder, honey and mustard, then cook over a high heat for 6 minutes while stirring.",
    "Add 8 cl of cold water and the cream cheese, then leave to simmer over a low heat for 7 minutes.",
    "Pour over the pasta. Add any veg you like on the side."
+  ]
+ },
+ "poulet-roti-citron-ail-thym": {
+  "titre": "Lemon, garlic and thyme roast chicken",
+  "description": "A juicy whole roast chicken, brushed with a garlic, lemon and thyme butter right under the skin. The ultimate classic for a festive feast.",
+  "etapes": [
+   "Preheat your oven to 200 °C.",
+   "In a bowl, mix the softened butter with the zest of 1 lemon, 3 grated garlic cloves, the juice of half a lemon, olive oil, picked thyme leaves, salt and pepper.",
+   "Spread this butter all over the chicken, including under the skin by gently loosening it with your fingers.",
+   "Stuff the chicken cavity with half a lemon, 2 garlic cloves, a shallot and a few sprigs of thyme.",
+   "Place the remaining shallots at the bottom of the roasting dish, pour in a glass of water and cover the chicken with a sheet of baking paper.",
+   "Roast for 1 hr at 200 °C, then remove the paper and let it brown for another 20 minutes, basting regularly with the cooking juices."
   ]
  },
  "poulet-tikka-masala": {
@@ -1119,6 +1282,16 @@
    "Serve with a fried egg and sesame seeds."
   ]
  },
+ "rochers-coco": {
+  "titre": "Coconut macaroons",
+  "description": "4-ingredient coconut macaroons, chewy on the inside and golden on the outside. Perfect for using up spare egg whites.",
+  "etapes": [
+   "Separate the whites from the yolks (keep the yolks for another recipe).",
+   "Mix the egg whites with the desiccated coconut, sugar and vanilla sugar using a spatula.",
+   "On a baking tray lined with baking paper, shape small heaps with your hands: pyramids, balls, whatever you like.",
+   "Bake for 15 minutes at 170 °C and leave to cool before peeling them off."
+  ]
+ },
  "rouleaux-printemps-crevettes-mangue": {
   "titre": "Prawn and mango spring rolls",
   "description": "Fresh rolls with crunchy raw vegetables, prawns and mango, served with a peanut, soy and lime dip.",
@@ -1129,6 +1302,17 @@
    "On the half closest to you, place the lettuce, vegetables, mango and noodles. On the other half, place the mint and three prawn halves.",
    "Roll up once tightly, fold in the sides and finish rolling. Repeat for the remaining rolls.",
    "Mix the dip ingredients together and serve with the rolls."
+  ]
+ },
+ "sables-de-noel": {
+  "titre": "Christmas shortbread biscuits",
+  "description": "A simple family recipe for shortbread biscuits: flour, butter, sugar, and a bit of egg yolk for glazing. Cut them into stars or Christmas trees.",
+  "etapes": [
+   "In a bowl, mix the flour and softened butter, then add the sugar and a tiny splash of warm water until the dough forms a ball.",
+   "Roll out the dough, not too thin so you get nice thick biscuits.",
+   "Cut out the biscuits using cookie cutters or a glass and place them on a baking tray lined with baking paper.",
+   "Brush them with beaten egg yolk.",
+   "Bake for 10 minutes at 180 °C for pale biscuits, or a few minutes longer if you like them golden brown. Makes about 20 biscuits."
   ]
  },
  "salade-pates-grecque-proteinee": {
@@ -1150,6 +1334,40 @@
    "Chop the tomatoes, cucumber, pepper and onion.",
    "Blend the herbs, grated garlic, yoghurt, oil, lime juice, salt and pepper until smooth and green.",
    "Toss the pasta, vegetables, chickpeas and dressing together. Keeps well in the fridge for several days."
+  ]
+ },
+ "sapin-feuillete-deux-pestos": {
+  "titre": "Puff pastry Christmas tree with two pestos",
+  "description": "A tear-and-share puff pastry Christmas tree for drinks, filled with green pesto and red pesto, with twisted branches. 100% plant-based.",
+  "etapes": [
+   "Unroll a sheet of puff pastry onto a baking tray. Spread green pesto over the left half and red pesto over the right half.",
+   "Place the second pastry sheet on top, remove the top parchment paper and cut out a large Christmas tree shape.",
+   "Keeping the central trunk and top point intact, cut strips of about 2 cm on each side, then twist each strip onto itself.",
+   "Preheat the oven to 180 °C. Mix the soya cream and oil, and brush the tree with this wash.",
+   "Sprinkle with sesame seeds and bake for 25 to 30 minutes, keeping an eye on it. Leave to cool for 10 minutes before sharing."
+  ]
+ },
+ "saumon-gravlax-betterave": {
+  "titre": "Beetroot gravlax salmon",
+  "description": "Salmon marinated for 24 hours in salt, sugar and beetroot, taking on a beautiful pink colour. Served in thin slices with a lemon cream. Prepare the day before.",
+  "etapes": [
+   "Remove the skin from the salmon if needed.",
+   "Mix the grated beetroot, three-quarters of the chopped dill, zest of one lime and one lemon, horseradish, half of the pink peppercorns, coarse salt and sugar.",
+   "Cover the salmon completely with this mixture, wrap it tightly in cling film and leave it in the fridge for 24 hours.",
+   "For the cream, mix the mascarpone, crème fraîche, zest of the second lime and second lemon, juice of one lemon, the remaining pink peppercorns and dill, salt and pepper.",
+   "Rinse the salmon in cold water to remove the salt, pat it dry, then slice it very thinly.",
+   "Serve the slices with the lemon cream. As the salmon remains raw, use very fresh or pre-frozen fish, and avoid during pregnancy."
+  ]
+ },
+ "saumon-papillote-poireaux-carottes": {
+  "titre": "Salmon en papillote with leeks and carrots",
+  "description": "Salmon fillets cooked en papillote on a bed of leeks and carrots, with olives and lemon. Light, simple and elegant.",
+  "etapes": [
+   "Slice the leek very finely and fry it gently in a pan with a drizzle of oil.",
+   "Cut the carrots into thin matchsticks and add them to the leek. Add salt, pepper and a splash of water, cover and leave to cook for 10 minutes.",
+   "Divide these vegetables between 4 papillotes (baking paper or silicone pouches).",
+   "Place a salmon fillet on each bed of vegetables, add a few olives, a slice of lemon and a drop of cream if you like. Season with salt and pepper.",
+   "Close the papillotes and bake for about 15 minutes at 200 °C."
   ]
  },
  "saumon-teriyaki": {
@@ -1271,6 +1489,17 @@
    "The eggs remain raw: use very fresh eggs, and avoid serving to pregnant women."
   ]
  },
+ "toasts-crevettes-caramelisees": {
+  "titre": "Caramelised prawn and herb cheese toasts",
+  "description": "Cute bite-sized nibbles: toasted bread rounds, garlic and herb cream cheese, and soy-caramelised prawns.",
+  "etapes": [
+   "Cut out different sized rounds from the sliced bread using cookie cutters or a glass.",
+   "Toast them on both sides in a pan with a little oil, about 10 minutes in total.",
+   "In the same pan, caramelise the prawns for 5 minutes with the butter and sweet soy sauce.",
+   "Mix the cream cheese with the cream until smooth.",
+   "Assemble the bites: a large round, a little cream, a small round, more cream, and top with a prawn. They keep well for a few hours in the fridge."
+  ]
+ },
  "tofu-beurre-cacahuete": {
   "titre": "Peanut butter tofu",
   "description": "Crispy baked tofu cubes coated in a rich peanut and coconut sauce.",
@@ -1314,6 +1543,63 @@
    "Stir and microwave for another 8 minutes until tender.",
    "Beat the eggs with salt, add the potatoes and mix.",
    "Heat the final tablespoon of oil in a 20 cm frying pan, pour in the mixture and cook over medium heat, then flip with a plate to finish cooking."
+  ]
+ },
+ "truffes-chocolat": {
+  "titre": "Chocolate truffles",
+  "description": "Melt-in-the-mouth 3-ingredient truffles rolled in cocoa. Perfect for gifting, based on a recipe by Cyril Lignac.",
+  "etapes": [
+   "Break the chocolate into small pieces and melt it in a heatproof bowl over a pan of simmering water.",
+   "Bring the cream to the boil, then pour it over the chocolate in 3 additions, stirring well between each addition to get a smooth, glossy ganache.",
+   "Add the butter and stir until melted.",
+   "Cover with clingfilm and leave to set in the fridge for a few hours.",
+   "Scoop out small balls with a spoon (about walnut-sized), quickly roll them between your hands, then roll them in cocoa powder. Makes about 16 truffles."
+  ]
+ },
+ "veloute-chataignes": {
+  "titre": "Chestnut velouté",
+  "description": "A smooth and comforting chestnut soup, topped with toasted hazelnuts. The perfect starter for a festive meal.",
+  "etapes": [
+   "Roughly chop the shallot, onion and garlic, then sweat them in the oil and butter with a pinch of salt.",
+   "Add the chestnuts and crumbled stock cube, and toast them lightly for a few minutes.",
+   "Cover with water just to submerge, add the bay leaf and leave to simmer covered over medium-low heat for 30 minutes.",
+   "Remove the bay leaf and blend, adding a little cream if you fancy an extra treat. Adjust the salt and pepper to taste.",
+   "Dry-toast the hazelnuts in a pan for a few minutes, crush them, and scatter them over the soup with a drizzle of olive oil."
+  ]
+ },
+ "verrines-saumon-fume-concombre": {
+  "titre": "Smoked salmon and cucumber verrines",
+  "description": "Fresh verrines layered with cucumber dill cream and small diced smoked salmon. A quick and light festive starter.",
+  "etapes": [
+   "Peel the cucumber and cut it into tiny cubes. Cut the smoked salmon into small pieces.",
+   "Mix the fromage frais with the diced cucumber, dill, salt and pepper.",
+   "Spoon this cream into a piping bag or a freezer bag with the corner snipped off—it's much easier.",
+   "In each glass, add a layer of cucumber cream, tap gently, add salmon, top with more cream and finish with salmon.",
+   "Keep chilled in the fridge until ready to serve."
+  ]
+ },
+ "wellington-lentilles-chataignes": {
+  "titre": "Lentil and chestnut Wellington",
+  "description": "A savoury stuffing of lentils, mushrooms and chestnuts with herbs, encased in puff pastry. The easiest festive vegetarian main course.",
+  "etapes": [
+   "Finely chop the mushrooms and chestnuts, then sauté for a few minutes in olive oil with the soy sauce.",
+   "Add the crushed garlic, mustard, crumbled stock cube, tomato purée, lentils, chopped rosemary and thyme. Cook for 5 minutes, stirring continuously.",
+   "Leave the filling to cool for 10 minutes while you unroll a sheet of puff pastry onto a baking tray.",
+   "Spoon the filling onto the centre to form a long log, cover with the second pastry sheet and press down gently to mold it.",
+   "Trim the excess pastry around the edges and seal with a wet fork. Decorate with pastry cut-offs and brush with olive oil.",
+   "Bake for 20 minutes at 200 °C until golden brown."
+  ]
+ },
+ "wellington-vegetal": {
+  "titre": "Festive vegan Wellington",
+  "description": "A plant-based roast packed with mushrooms, chickpeas, beetroot and walnuts, wrapped in puff pastry. Budget-friendly, delicious and 100% plant-based.",
+  "etapes": [
+   "Finely chop the mushrooms, carrots, celery, onion and garlic, then sauté in a pan until the liquid from the mushrooms evaporates.",
+   "Mash the chickpeas and grate the beetroot. Mix them into the vegetables along with the walnuts, cornflour, tomato purée, flaxseeds, breadcrumbs, herbs, paprika, salt and pepper.",
+   "Allow to cool slightly, then shape the mixture into a tight, thick log.",
+   "Place it onto a sheet of puff pastry, wrap it up and seal the edges. Decorate with shapes cut out from the second pastry sheet.",
+   "Mix the melted margarine, soya milk and turmeric, then brush over the pastry.",
+   "Bake for 30 to 40 minutes at 180 °C until the pastry is beautifully golden. Serve with roast potatoes and peas."
   ]
  }
 }

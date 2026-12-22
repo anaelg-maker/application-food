@@ -145,6 +145,31 @@
    "Vuelve a poner las brochetas, cúbrelas bien con la salsa y sírvelas sobre arroz con pimienta y sésamo."
   ]
  },
+ "buche-creme-marrons-poire": {
+  "titre": "Tronco de crema de castañas y pera",
+  "description": "Un bizcocho enrollado de cacao relleno de una crema de mascarpone y castañas con daditos de pera. Menos dulce que un tronco comprado.",
+  "etapes": [
+   "Separa las claras de las yemas. Monta las claras a punto de nieve con una pizca de sal.",
+   "Bate las yemas con el azúcar hasta que la mezcla blanquee, luego incorpora suavemente las claras.",
+   "Añade la harina y el cacao mezclados, siempre con delicadeza.",
+   "Extiende la masa formando un rectángulo grande sobre una bandeja cubierta con papel de horno y hornea 12 minutos a 180 °C.",
+   "Al salir del horno, vuelca el bizcocho sobre un paño húmedo, retira el papel y enróllalo apretado en el paño. Deja enfriar.",
+   "Mezcla el mascarpone, la crema de castañas, la pera en trocitos pequeños y un poco de castaña picada.",
+   "Desenrolla el bizcocho, extiende la crema, vuelve a enrollar y guárdalo en la nevera envuelto en film hasta el momento de servir."
+  ]
+ },
+ "buche-tiramisu-sans-cuisson": {
+  "titre": "Tronco tipo tiramisu sin horno",
+  "description": "Un tronco de Navidad sin horno: bizcochos empapados en café enrollados con nata montada al mascarpone, cacao y frambuesas por encima.",
+  "etapes": [
+   "Coloca una hoja grande de film transparente sobre la superficie de trabajo.",
+   "Moja rápidamente los bizcochos en el café frío y colócalos alineados sobre el film formando un rectángulo, con la cara azucarada hacia arriba.",
+   "Monta la nata, el mascarpone, el azúcar glas y la vainilla hasta obtener una nata montada firme.",
+   "Extiende una capa de crema de cacao y avellanas y luego una buena parte de la nata montada sobre los bizcochos, reservando un poco de crema para la parte superior.",
+   "Enróllalo todo bien apretado con la ayuda del film, dando forma de tronco, y déjalo cuajar al menos 4 h en la nevera.",
+   "Retira el film, cubre con el resto de la nata montada, espolvorea cacao y decora con frambuesas y menta."
+  ]
+ },
  "burrito-facon-chipotle": {
   "titre": "Burrito estilo Chipotle",
   "description": "El burrito generoso casero: carne desmechada, arroz, alubias, guacamole, pico de gallo y queso.",
@@ -178,6 +203,17 @@
    "Añade los tomates y los anacardos y deja cocinar 15 minutos, luego añade el comino, el cilantro, el resto del pimentón y del garam masala.",
    "Tritura la salsa con el resto de la mantequilla y la leche hasta que quede suave.",
    "Vuelve a poner el pollo en la salsa, deja cocinar unos minutos a fuego lento y sirve."
+  ]
+ },
+ "cabillaud-creme-citron": {
+  "titre": "Lomo de bacalao a la crema de limón",
+  "description": "Lomo de bacalao dorado en mantequilla y cocinado a fuego lento en una salsa cremosa de limón y eneldo. Para servir con arroz o patatas.",
+  "etapes": [
+   "Enharina ligeramente los lomos de bacalao y dóralos en una sartén con una buena cantidad de mantequilla. Retíralos.",
+   "En la misma sartén, rehoga el ajo picado, luego añade la maicena y mezcla.",
+   "Vierte el caldo, el jugo de medio limón, la cúrcuma, sal y pimienta, y deja cocinar a fuego lento unos minutos.",
+   "Añade la nata y el eneldo picado, y deja espesar un poco más.",
+   "Vuelve a poner el bacalao en la salsa y cocina durante 10 minutos a fuego medio. Decora con rodajas de limón."
   ]
  },
  "carbonara-lardons-volaille": {
@@ -277,6 +313,16 @@
    "Añade las alubias unos minutos antes de terminar. Sirve con arroz o nachos."
   ]
  },
+ "chocolat-chaud-epice": {
+  "titre": "Chocolate caliente especiado casero",
+  "description": "Un auténtico chocolate caliente con chocolate negro, cremoso gracias a un poco de nata y perfumado con canela, vainilla y jengibre.",
+  "etapes": [
+   "Calienta la leche y la nata en un cazo con la canela, la vainilla y el jengibre.",
+   "Vigila para que la leche no se salga. En cuanto rompa a hervir, baja el fuego.",
+   "Añade el chocolate en trozos y remueve hasta que se derrita, con un poco de azúcar si quieres.",
+   "Retira la rama de canela y sirve bien caliente."
+  ]
+ },
  "chorba-beida": {
   "titre": "Chorba beida",
   "description": "La sopa blanca argelina del Ramadán, con cordero, pollo y albóndigas, ligada con yema de huevo y limón.",
@@ -330,6 +376,31 @@
    "Pon la masa en una manga pastelera con boquilla rizada resistente.",
    "Haz caer las tiras de masa en el aceite bien caliente, dóralos y escúrrelos.",
    "Rebózalos en azúcar."
+  ]
+ },
+ "cinnamon-rolls-orange": {
+  "titre": "Cinnamon rolls de Navidad a la naranja",
+  "description": "Rollos de brioche con canela, perfumados con naranja y agua de azahar, con un glaseado de queso crema. Perfectos para la mañana de Navidad.",
+  "etapes": [
+   "En un bol grande, pon la harina, la levadura y la sal sin que se toquen, luego el azúcar, el agua de azahar, la almendra amarga, la ralladura, el huevo y la leche templada.",
+   "Amasa a mano o con robot, añade 75 g de mantequilla blanda y amasa unos 10 minutos, hasta que la masa ya no se pegue.",
+   "Deja levar 1 h en el horno apagado y templado.",
+   "Desgasifica la masa y extiéndela en un rectángulo grande. Mezcla 130 g de mantequilla blanda, el azúcar moreno y la canela, y extiéndelo por toda la superficie.",
+   "Corta tiras de 4 a 5 cm, enróllalas y colócalas en un molde enmantequillado. Cubre y deja levar de nuevo entre 1 h y 1 h y 30 min.",
+   "Pinta con la yema de huevo y hornea de 20 a 25 minutos a 180 °C.",
+   "Mezcla el queso crema, el azúcar glass y 2 cucharadas soperas de leche fría, y extiende este glaseado sobre los brioches templados."
+  ]
+ },
+ "cinnamon-rolls-poele": {
+  "titre": "Cinnamon rolls en sartén (sin horno)",
+  "description": "Unos rollos de canela exprés hechos con masa de cruasanes comprada y cocinados en sartén con tapa. Ideal si no tienes horno. Cantidades estimadas a partir del vídeo.",
+  "etapes": [
+   "Desenrolla la masa y alisa las líneas punteadas presionando con los dedos.",
+   "Pincela con mantequilla derretida y luego espolvorea azúcar moreno y canela.",
+   "Enrolla la masa sobre sí misma y ponla 10 minutos en la nevera para que se corte más fácilmente.",
+   "Corta rodajas de unos 3 cm.",
+   "Pon un papel de horno y un poco de mantequilla en una sartén, coloca los rollos, tapa y cocina a fuego lento unos 12 a 15 minutos, dándoles la vuelta a mitad de cocción.",
+   "Mezcla el azúcar glas con unas gotas de zumo de limón y napa los rollos aún templados."
   ]
  },
  "citronnade-algerienne": {
@@ -471,6 +542,30 @@
    "Cubre con el pan tostado, luego la salsa, y termina con el aceite al pimentón."
   ]
  },
+ "filet-mignon-croute-feuilletee": {
+  "titre": "Solomillo y champiñones en hojaldre",
+  "description": "Un solomillo dorado, cubierto de mostaza, cebollas y champiñones, y envuelto en una masa de hojaldre. Éxito garantizado en la mesa de Navidad.",
+  "etapes": [
+   "Retira la grasa y los nervios del solomillo, luego dóralo por todos los lados en el aceite de girasol. Deja enfriar.",
+   "Pica la cebolla y los champiñones, dóralos unos minutos en aceite de oliva, salpimienta y deja enfriar.",
+   "Desenrolla la masa. Pon la mitad de los champiñones en el centro, coloca el solomillo encima y úntalo con mostaza.",
+   "Cubre con el resto de los champiñones, espolvorea queso comté y cierra la masa bien ajustada alrededor de la carne.",
+   "Pinta con yema de huevo batida y hornea de 30 a 35 minutos a 180 °C.",
+   "Para la salsa, vierte 10 cl de agua y el fondo de ternera en la sartén donde cocinaste la carne y reduce unos minutos rascando los jugos."
+  ]
+ },
+ "filet-mignon-porc-moutarde": {
+  "titre": "Solomillo de cerdo a la mostaza",
+  "description": "Un solomillo de cerdo tierno, cocinado con cebollas y cubierto con una salsa de nata y mostaza. Sencillo y elegante para recibir invitados, según una receta de Cyril Lignac.",
+  "etapes": [
+   "Salpimienta el solomillo por ambos lados. Pica la cebolla.",
+   "Calienta el aceite en una cazuela a fuego vivo y dora la cebolla removiendo.",
+   "Añade la carne y dórala por todos los lados a fuego lento.",
+   "Vierte un fondo de agua, tapa y deja cocinar 10 minutos por cada lado.",
+   "Saca la carne. Añade la mostaza y la nata a las cebollas y mezcla.",
+   "Corta el solomillo en rodajas, vuelve a ponerlas en la salsa para impregnarlas bien y sirve con patatas salteadas o arroz."
+  ]
+ },
  "fondant-patate-douce-chocolat": {
   "titre": "Fondant de boniato y chocolate",
   "description": "Un fondant sin harina ni huevos, solo boniato y chocolate negro triturados, que cuaja en frío.",
@@ -512,6 +607,18 @@
    "Saca la fuente y añade los gnocchis, la salsa de tomate y albahaca troceada.",
    "Añade el pesto a toques y espolvorea la mozzarella.",
    "Vuelve a meter al horno 15 minutos hasta que esté gratinado."
+  ]
+ },
+ "gratin-dauphinois": {
+  "titre": "Gratin dauphinois",
+  "description": "El auténtico gratin dauphinois: patatas tiernas cocinadas en una mezcla de leche y nata perfumada con ajo, tomillo y nuez moscada. La guarnición estrella de las fiestas.",
+  "etapes": [
+   "Vierte la leche y la nata en una cazuela grande con 3 dientes de ajo chafados, el tomillo, el laurel, el enebro, la nuez moscada, sal y pimienta.",
+   "Pela las patatas y córtalas en rodajas finas (unos 3 mm). No las laves: su almidón espesará la salsa.",
+   "Sumerge las rodajas en la leche y deja cocinar de 10 a 15 minutos a fuego lento removiendo suavemente.",
+   "Frota una fuente para gratinar con el último diente de ajo cortado por la mitad y luego úntala con mantequilla.",
+   "Retira el tomillo y el laurel, vierte las patatas y su nata en la fuente y reparte por encima unos trocitos de mantequilla.",
+   "Hornea aproximadamente 1 h a 160 °C, hasta que la superficie esté dorada y la punta de un cuchillo se clave sin resistencia."
   ]
  },
  "gratin-pates-courgettes-feta": {
@@ -865,6 +972,17 @@
    "Sirve con la cebolleta, los brotes de soja, los cacahuetes y la lima."
   ]
  },
+ "pain-epices-air-fryer": {
+  "titre": "Pan de especias en air fryer",
+  "description": "Un pan de especias tierno con miel y naranja, sin huevos, cocinado en air fryer (o en el horno). Para cortar en rebanadas en el desayuno o la merienda.",
+  "etapes": [
+   "Mezcla la miel, el azúcar y la mantequilla blanda hasta que quede homogéneo, luego añade el zumo de naranja y la leche.",
+   "Añade la harina, la canela, la mezcla de cuatro especias y la levadura, y mezcla sin trabajar demasiado la masa.",
+   "Vierte en un molde para bizcocho apto para tu air fryer, enmantequillado o cubierto con papel de horno.",
+   "Cocina 45 minutos a 170 °C en la air fryer (o unos 50 minutos a 160 °C en el horno). Comprueba con la punta de un cuchillo, que debe salir limpia, y prolonga 10 minutos si hace falta.",
+   "Deja enfriar antes de desmoldar: está todavía mejor al día siguiente."
+  ]
+ },
  "palak-paneer-express": {
   "titre": "Palak paneer exprés",
   "description": "Una versión rápida del plato indio de espinacas, con La Vaca que ríe en lugar de paneer.",
@@ -895,6 +1013,16 @@
    "Decora con frutas, chocolate o crema de cacahuete."
   ]
  },
+ "panettone-perdu": {
+  "titre": "Panettone al estilo torrija",
+  "description": "La versión navideña de la torrija, con hermosas rebanadas de panettone doradas en mantequilla, una bola de helado y un hilo de caramelo.",
+  "etapes": [
+   "Bate los huevos con la leche, el azúcar vainillado y la ralladura de naranja.",
+   "Moja generosamente las rebanadas de panettone en esta mezcla, por los dos lados.",
+   "Calienta una nuez de mantequilla en una sartén y dora las rebanadas por ambos lados.",
+   "Sirve caliente con una bola de helado, un hilo de caramelo y unas almendras picadas."
+  ]
+ },
  "panna-cotta": {
   "titre": "Panna cotta",
   "description": "La crema italiana cuajada con gelatina, para acompañar con frutos rojos, chocolate derretido o un toque de café.",
@@ -905,6 +1033,17 @@
    "Vierte en vasos y deja cuajar en la nevera al menos 4 h.",
    "Al servir, decora con fresas cortadas mezcladas con un poco de azúcar y zumo de limón (o chocolate derretido, o café).",
    "La gelatina es de origen animal (a menudo de cerdo): existe el agar-agar para una versión vegetariana."
+  ]
+ },
+ "parmentier-canard-patate-douce": {
+  "titre": "Parmentier de pato y boniato",
+  "description": "Confit de pato deshilachado con miel y comino, entre dos capas de puré de boniato, gratinado con pan rallado.",
+  "etapes": [
+   "Pela los boniatos, cocínalos al vapor y luego machácalos con un tenedor o un pasapurés.",
+   "Abre las latas de confit, retira la grasa (guárdala en un tarro) y deshilacha la carne retirando la piel y los huesos.",
+   "En una sartén, calienta 2 cucharaditas de grasa de pato, añade la carne, la miel, el perejil, el comino, sal y pimienta. Rehoga 5 minutos a fuego medio.",
+   "Engrasa una fuente para gratinar, extiende la mitad del puré, reparte la carne y cubre con el resto del boniato.",
+   "Espolvorea pan rallado y ponlo 15 minutos bajo el gratinador del horno a 220 °C."
   ]
  },
  "pasta-e-fagioli": {
@@ -975,6 +1114,18 @@
    "Apaga el fuego, añade el skyr y remueve hasta obtener una salsa cremosa."
   ]
  },
+ "pernil-epaule-porc-rotie": {
+  "titre": "Pernil (paleta de cerdo asada)",
+  "description": "La paleta de cerdo asada de Puerto Rico, marinada con ajo y especias, de carne tierna y piel crujiente. Las cantidades del marinado son estimadas.",
+  "etapes": [
+   "Enjuaga la carne con vinagre y luego con agua limpia, y sécala.",
+   "Con un cuchillo bien afilado, despega suavemente la piel dejándola unida por un lado, y haz de 6 a 8 cortes profundos en la carne, por arriba y por abajo.",
+   "Macha el ajo y mézclalo con el aceite, el sofrito, el orégano, el comino, el pimentón, la pimienta y 2 cucharaditas de sal.",
+   "Introduce el marinado en los cortes, debajo de la piel y por todas partes, sin olvidar la parte inferior. Deja marinar una noche en la nevera.",
+   "Asa tapado entre 4 y 5 h a 160 °C, hasta que la carne se desmenuce con el tenedor.",
+   "Destapa y hornea de 20 a 30 minutos a 220 °C para que la piel quede bien crujiente. Deja reposar antes de trinchar."
+  ]
+ },
  "pinsa-pesto-mortadelle-mozzarella": {
   "titre": "Pinsa de pesto, mortadela y mozzarella",
   "description": "Una pinsa romana crujiente cubierta de pesto, mozzarella fundida y finas lonchas de mortadela.",
@@ -1026,6 +1177,18 @@
    "En una sartén, pon el pollo, la cebolla, el aceite, el curry, la miel y la mostaza, y cocina 6 minutos a fuego fuerte removiendo.",
    "Añade 8 cl de agua fría y el queso fresco, y deja cocinar a fuego lento durante 7 minutos.",
    "Vierte sobre la pasta. Añade al lado las verduras que quieras."
+  ]
+ },
+ "poulet-roti-citron-ail-thym": {
+  "titre": "Pollo asado con limón, ajo y tomillo",
+  "description": "Un pollo entero muy jugoso, untado con una mantequilla de limón, ajo y tomillo hasta debajo de la piel. El gran clásico de la comida de fiesta.",
+  "etapes": [
+   "Precalienta el horno a 200 °C.",
+   "En un bol, mezcla la mantequilla blanda con la ralladura de un limón, 3 dientes de ajo rallados, el jugo de medio limón, el aceite de oliva, tomillo deshojado, sal y pimienta.",
+   "Extiende esta mantequilla por todo el pollo, y también debajo de la piel despegándola suavemente con los dedos.",
+   "Introduce en el interior del pollo medio limón, 2 dientes de ajo, una chalota y unas ramas de tomillo.",
+   "Coloca las otras chalotas en el fondo de la fuente, vierte un vaso de agua y cubre el pollo con una hoja de papel vegetal.",
+   "Hornea 1 h a 200 °C, luego retira el papel y deja dorar unos 20 minutos más regándolo con su jugo."
   ]
  },
  "poulet-tikka-masala": {
@@ -1119,6 +1282,16 @@
    "Sirve con un huevo frito y sésamo."
   ]
  },
+ "rochers-coco": {
+  "titre": "Coquitos",
+  "description": "Unos coquitos tiernos por dentro y dorados por fuera, con 4 ingredientes. Perfectos para aprovechar las claras de huevo.",
+  "etapes": [
+   "Separa las claras de las yemas (guarda las yemas para otra receta).",
+   "Mezcla las claras con el coco rallado, el azúcar y el azúcar vainillado usando una espátula.",
+   "En una bandeja cubierta con papel de horno, forma montoncitos con las manos: en pirámide, en bola, como prefieras.",
+   "Hornea 15 minutos a 170 °C y deja enfriar antes de despegarlos."
+  ]
+ },
  "rouleaux-printemps-crevettes-mangue": {
   "titre": "Rollitos de primavera de gambas y mango",
   "description": "Rollitos frescos con hortalizas crudas, gambas y mango, con una salsa de cacahuete, soja y lima.",
@@ -1129,6 +1302,17 @@
    "En la mitad más cercana a ti, pon la lechuga, las verduras crudas, el mango y los fideos. En la otra mitad, pon la menta y tres medias gambas.",
    "Enrolla una vez apretando bien, dobla los lados hacia dentro y termina de enrollar. Repite el proceso con los demás.",
    "Mezcla los ingredientes de la salsa y sírvela con los rollitos."
+  ]
+ },
+ "sables-de-noel": {
+  "titre": "Sablés de Navidad",
+  "description": "Una receta familiar de galletas muy sencillas: harina, mantequilla, azúcar y un poco de yema de huevo para dorar. Se cortan en forma de estrella o de árbol de Navidad.",
+  "etapes": [
+   "En un bol, mezcla la harina y la mantequilla blanda, luego añade el azúcar y un chorrito de agua templada: la masa formará una bola.",
+   "Extiende la masa, no demasiado fina para conseguir galletas bien gruesas.",
+   "Corta las galletas con cortapastas o con un vaso y colócalas en una bandeja con papel de horno.",
+   "Píntalas con la yema de huevo batida.",
+   "Hornea 10 minutos a 180 °C para unas galletas bien blancas, o unos minutos más si te gustan doradas. Salen unas veinte."
   ]
  },
  "salade-pates-grecque-proteinee": {
@@ -1150,6 +1334,40 @@
    "Corta los tomates, el pepino, el pimiento y la cebolla.",
    "Tritura las hierbas, el ajo rallado, el yogur, el aceite, el jugo de lima, sal y pimienta hasta obtener una crema verde.",
    "Mezcla la pasta, las verduras, los garbanzos y la salsa. Se conserva varios días en el frigorífico."
+  ]
+ },
+ "sapin-feuillete-deux-pestos": {
+  "titre": "Árbol hojaldrado con dos pestos",
+  "description": "Un árbol de hojaldre para compartir en el aperitivo, relleno de pesto verde y pesto rojo, con ramas trenzadas. 100 % vegetal.",
+  "etapes": [
+   "Desenrolla una masa de hojaldre sobre una bandeja. Extiende pesto verde en la mitad izquierda y pesto rojo en la mitad derecha.",
+   "Coloca la segunda masa encima, retira el papel vegetal de arriba y corta una gran forma de árbol de Navidad.",
+   "Dejando el tronco central y la punta intactos, corta tiras de unos 2 cm a cada lado y luego retuerce cada tira sobre sí misma.",
+   "Precalienta el horno a 180 °C. Mezcla la crema de soja y el aceite, y pincela el árbol con esta mezcla para dorar.",
+   "Espolvorea con sésamo y hornea entre 25 y 30 minutos vigilando el punto. Deja templar 10 minutos antes de compartir."
+  ]
+ },
+ "saumon-gravlax-betterave": {
+  "titre": "Salmón gravlax con remolacha",
+  "description": "Un salmón marinado 24 h en sal, azúcar y remolacha, que coge un bonito color rosa. Servido en lonchas finas con una crema al limón. Para preparar el día anterior.",
+  "etapes": [
+   "Retira la piel del salmón si es necesario.",
+   "Mezcla la remolacha rallada, las tres cuartas partes del eneldo picado, la ralladura de una lima y un limón, el rábano picante, la mitad de las bayas rosas, la sal gruesa y el azúcar.",
+   "Cubre por completo el salmón con esta mezcla, envuélvelo bien apretado en film transparente y déjalo 24 h en la nevera.",
+   "Para la crema, mezcla el mascarpone, la nata fresca, la ralladura de la segunda lima y del segundo limón, el zumo de un limón, el resto de las bayas rosas y del eneldo, sal y pimienta.",
+   "Enjuaga el salmón con agua fría para quitar la sal, sécalo y córtalo en lonchas muy finas.",
+   "Sirve las lonchas con la crema al limón. Como el salmón queda crudo, usa un pescado muy fresco o previamente congelado, y evítalo si estás embarazada."
+  ]
+ },
+ "saumon-papillote-poireaux-carottes": {
+  "titre": "Salmón en papillote con puerros y zanahorias",
+  "description": "Lomos de salmón cocinados en papillote sobre una cama de puerros y zanahorias, con aceitunas y limón. Ligero, sencillo y elegante.",
+  "etapes": [
+   "Corta el puerro muy fino y dóralo en una sartén con un chorrito de aceite.",
+   "Corta las zanahorias en bastoncillos finos y añádelas al puerro. Salpimienta, añade un poco de agua, tapa y deja cocinar 10 minutos.",
+   "Reparte estas verduras en 4 papillotes (papel vegetal o de silicona).",
+   "Coloca un lomo de salmón sobre cada cama de verduras, añade unas aceitunas, una rodaja de limón y un poco de nata si quieres. Salpimienta.",
+   "Cierra los papillotes y cocina unos 15 minutos a 200 °C."
   ]
  },
  "saumon-teriyaki": {
@@ -1271,6 +1489,17 @@
    "Los huevos quedan crudos: usa huevos muy frescos y evítalos para mujeres embarazadas."
   ]
  },
+ "toasts-crevettes-caramelisees": {
+  "titre": "Tostadas de gambas caramelizadas y queso a las finas hierbas",
+  "description": "Pequeños bocados de aperitivo: pan de molde dorado, crema de queso con ajo y finas hierbas, y gambas caramelizadas a la soja.",
+  "etapes": [
+   "Corta círculos de diferentes tamaños en el pan de molde con cortadores de pasta o un vaso.",
+   "Dóralos por ambos lados en una sartén con un poco de aceite, unos diez minutos en total.",
+   "En la misma sartén, carameliza las gambas durante 5 minutos con la mantequilla y la salsa de soja dulce.",
+   "Mezcla el queso con la crema hasta que quede suave.",
+   "Monta los bocados: un círculo grande, un poco de crema, un círculo pequeño, más crema y una gamba arriba. Se pueden guardar unas horas en la nevera."
+  ]
+ },
  "tofu-beurre-cacahuete": {
   "titre": "Tofu con crema de cacahuete",
   "description": "Cubos de tofu crujientes al horno, cubiertos con una deliciosa salsa de coco y cacahuete.",
@@ -1314,6 +1543,63 @@
    "Remueve y vuelve a meter 8 minutos, hasta que estén tiernas.",
    "Bate los huevos con sal, añade las patatas y mezcla.",
    "Calienta la última cucharada de aceite en una sartén de 20 cm, vierte la mezcla y cocina a fuego medio; luego dale la vuelta con un plato y termina de cocinar."
+  ]
+ },
+ "truffes-chocolat": {
+  "titre": "Trufas de chocolate",
+  "description": "Unas trufas cremosas con solo 3 ingredientes, rebozadas en cacao. Perfectas para regalar, según una receta de Cyril Lignac.",
+  "etapes": [
+   "Trocea el chocolate en pedazos pequeños y fúndelo al baño María.",
+   "Lleva la nata a ebullición y viértela en 3 tandas sobre el chocolate, mezclando bien cada vez para obtener una ganache suave y brillante.",
+   "Añade la mantequilla y mezcla hasta que se haya derretido.",
+   "Cubre con film transparente y deja endurecer unas horas en la nevera.",
+   "Coge bolitas pequeñas con una cuchara (del tamaño de una nuez), ruédalas rápidamente entre tus manos y pásalas por el cacao. Salen unas 16 trufas."
+  ]
+ },
+ "veloute-chataignes": {
+  "titre": "Crema suave de castañas",
+  "description": "Una crema suave y reconfortante de castañas, realzada con avellanas tostadas. El entrante perfecto para una comida de fiesta.",
+  "etapes": [
+   "Corta toscamente la chalota, la cebolla y el ajo, y sofríelos en aceite y mantequilla con una pizca de sal.",
+   "Añade las castañas y el caldo desmenuzado y tuéstalos ligeramente unos minutos.",
+   "Cubre con agua superando un poco el nivel, añade el laurel y deja cocinar 30 minutos a fuego medio-bajo, tapado.",
+   "Retira el laurel y tritura, con un poco de nata si quieres un toque más goloso. Rectifica de sal y pimienta.",
+   "Tuesta las avellanas en seco en una sartén unos minutos, pícalas y espolvoréalas sobre la crema con un chorrito de aceite de oliva."
+  ]
+ },
+ "verrines-saumon-fume-concombre": {
+  "titre": "Vasitos de salmón ahumado y pepino",
+  "description": "Vasitos frescos que alternan crema de pepino y eneldo con daditos de salmón ahumado. Un entrante festivo, ligero y rápido.",
+  "etapes": [
+   "Pela el pepino y córtalo en dados muy pequeños. Corta el salmón ahumado en trozos pequeños.",
+   "Mezcla el queso fresco batido con los dados de pepino, el eneldo, sal y pimienta.",
+   "Pon esta crema en una manga pastelera o en una bolsa de congelación cortada en la punta, es más práctico.",
+   "En cada vasito, pon una capa de crema de pepino, da un ligero golpecito, añade salmón, vuelve a poner crema y termina con salmón.",
+   "Guarda en la nevera hasta el momento de servir."
+  ]
+ },
+ "wellington-lentilles-chataignes": {
+  "titre": "Wellington de lentejas y castañas",
+  "description": "Un relleno de lentejas, champiñones y castañas con hierbas, envuelto entre dos masas de hojaldre. El plato festivo vegetal más sencillo.",
+  "etapes": [
+   "Pica finamente los champiñones y las castañas y rehalógalos unos minutos en aceite de oliva con la salsa de soja.",
+   "Añade el ajo picado, la mostaza, el caldo desmenuzado, el tomate concentrado, las lentejas, el romero y el tomillo picados. Deja cocinar 5 minutos removiendo.",
+   "Deja enfriar el relleno 10 minutos mientras extiendes una masa de hojaldre en una bandeja.",
+   "Coloca el relleno en el centro formando un bloque alargado, luego cubre con la segunda masa y presiona para adaptarla a la forma.",
+   "Corta el exceso de masa alrededor y sella los bordes con un tenedor mojado. Decora con los recortes de masa y pinta con aceite de oliva.",
+   "Hornea 20 minutos a 200 °C, hasta que esté bien dorado."
+  ]
+ },
+ "wellington-vegetal": {
+  "titre": "Wellington vegetal de Navidad",
+  "description": "Un asado vegetal de champiñones, garbanzos, remolacha y nueces, en hojaldre. Económico, sabroso y 100 % vegetal.",
+  "etapes": [
+   "Pica finamente los champiñones, las zanahorias, el apio, la cebolla y el ajo, luego rehalógalos en la sartén hasta que el agua de los champiñones se evapore.",
+   "Tritura los garbanzos y ralla la remolacha. Mézclalos con las verduras junto con las nueces, la maicena, el tomate concentrado, las semillas de lino, el pan rallado, las hierbas, el pimentón, sal y pimienta.",
+   "Deja templar y luego forma un cilindro grande bien compacto con este relleno.",
+   "Colócalo sobre una masa de hojaldre, cierra la masa y sella los bordes. Decora con formas cortadas de la segunda masa.",
+   "Mezcla la margarina derretida, la leche de soja y la cúrcuma, y pinta la masa.",
+   "Hornea de 30 a 40 minutos a 180 °C, hasta que la masa esté bien dorada. Sirve con patatas asadas y guisantes."
   ]
  }
 }

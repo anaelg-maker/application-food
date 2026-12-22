@@ -145,6 +145,31 @@
    "Rimetti gli spiedini, avvolgili nella salsa e servi su un letto di riso con pepe e sesamo."
   ]
  },
+ "buche-creme-marrons-poire": {
+  "titre": "Tronchetto crema di marroni e pere",
+  "description": "Un biscotto arrotolato al cacao farcito con una crema al mascarpone e marroni e dadini di pera. Meno dolce rispetto ai tronchetti acquistati in negozio.",
+  "etapes": [
+   "Separa gli albumi dai tuorli. Monta gli albumi a neve con un pizzico di sale.",
+   "Sbatti i tuorli con lo zucchero fino a far diventare il composto spumoso, poi incorpora delicatamente gli albumi.",
+   "Aggiungi la farina e il cacao setacciati insieme, sempre delicatamente.",
+   "Stendi l'impasto formando un grande rettangolo su una teglia rivestita di carta forno e cuoci per 12 minuti a 180 °C.",
+   "Appena sfornato, capovolgi il biscotto su un canovaccio umido, rimuovi la carta e arrotolalo stretto nel canovaccio. Lascia raffreddare.",
+   "Mescola il mascarpone, la crema di marroni, la pera a dadini e qualche pezzetto di marron glacé.",
+   "Srotola il biscotto, stendi la crema, arrotola di nuovo e conserva in frigo avvolto nella pellicola fino al momento di servire."
+  ]
+ },
+ "buche-tiramisu-sans-cuisson": {
+  "titre": "Tronchetto tipo tiramisù senza cottura",
+  "description": "Un tronchetto di Natale senza forno: biscotti inzuppati nel caffè arrotolati con una chantilly al mascarpone, cacao e lamponi in cima.",
+  "etapes": [
+   "Stendi un grande foglio di pellicola trasparente sul piano di lavoro.",
+   "Inzuppa rapidamente i biscotti nel caffè freddo e allineali sulla pellicola formando un rettangolo, con il lato zuccherato verso l'alto.",
+   "Monta la panna, il mascarpone, lo zucchero a velo e la vaniglia fino a ottenere una chantilly ben ferma.",
+   "Spalma uno strato di crema spalmabile e poi gran parte della chantilly sui biscotti, tenendo da parte un po' di crema per la superficie.",
+   "Arrotola il tutto ben stretto aiutandoti con la pellicola, come un tronchetto, e lascia rapprendere in frigorifero per almeno 4 ore.",
+   "Rimuovi la pellicola, ricopri con il resto della chantilly, spolvera con il cacao e decora con lamponi e menta."
+  ]
+ },
  "burrito-facon-chipotle": {
   "titre": "Burrito stile Chipotle",
   "description": "Un ricco burrito fatto in casa: carne sfilacciata, riso, fagioli, guacamole, pico de gallo e formaggio.",
@@ -178,6 +203,17 @@
    "Aggiungi i pomodori e gli anacardi e lascia sobbollire per 15 minuti, poi aggiungi il cumino, il coriandolo, il resto della paprika e del garam masala.",
    "Frulla la salsa con il resto del burro e il latte finché non diventa liscia.",
    "Rimetti il pollo nella salsa, lascia sobbollire per qualche minuto e servi."
+  ]
+ },
+ "cabillaud-creme-citron": {
+  "titre": "Filetto di merluzzo alla crema di limone",
+  "description": "Merluzzo dorato nel burro poi cotto a fuoco lento in una salsa cremosa al limone e aneto. Da servire con riso o patate.",
+  "etapes": [
+   "Infarina leggermente i filetti di merluzzo e falli dorare in una padella con una generosa quantità di burro. Mettili da parte.",
+   "Nella stessa padella, fai rosolare l'aglio tritato, poi aggiungi la maizena e mescola.",
+   "Versa il brodo, il succo di mezzo limone, la curcuma, sale e pepe, e lascia cuocere a fuoco lento per qualche minuto.",
+   "Aggiungi la panna e l'aneto tritato, e lascia addensare ancora un po'.",
+   "Rimetti il merluzzo nella salsa e lascia cuocere per 10 minuti a fuoco medio. Decora con fette di limone."
   ]
  },
  "carbonara-lardons-volaille": {
@@ -277,6 +313,16 @@
    "Aggiungi i fagioli qualche minuto prima della fine. Servi con riso o nachos."
   ]
  },
+ "chocolat-chaud-epice": {
+  "titre": "Cioccolata calda speziata fatta in casa",
+  "description": "Una vera cioccolata calda con cioccolato fondente, cremosa grazie a un po' di panna e profumata alla cannella, vaniglia e zenzero.",
+  "etapes": [
+   "Scalda il latte e la panna in un pentolino con la stecca di cannella, la vaniglia e lo zenzero.",
+   "Tieni d'occhio per evitare che il latte trabocchi. Appena bolle, abbassa il fuoco.",
+   "Aggiungi il cioccolato a pezzetti e mescola fino a quando non si sarà sciolto, con un po' di zucchero se vuoi.",
+   "Rimuovi la stecca di cannella e servi ben calda."
+  ]
+ },
  "chorba-beida": {
   "titre": "Chorba beida",
   "description": "La zuppa bianca algerina del Ramadan, con agnello, pollo e polpette, legata con tuorlo d'uovo e limone.",
@@ -330,6 +376,31 @@
    "Metti l'impasto in una sac à poche resistente con bocchetta rigata.",
    "Fai scendere dei cilindri di impasto nell'olio ben caldo e fagli dorare, poi scolali.",
    "Passali nello zucchero."
+  ]
+ },
+ "cinnamon-rolls-orange": {
+  "titre": "Cinnamon rolls di Natale all'arancia",
+  "description": "Brioche arrotolate alla cannella, profumate all'arancia e ai fiori d'arancio, con una glassa al formaggio fresco. Perfette per la mattina di Natale.",
+  "etapes": [
+   "In una ciotola grande, metti la farina, il lievito e il sale senza farli toccare tra loro, poi aggiungi lo zucchero, l'acqua di fiori d'arancio, l'aroma di mandorla amara, la scorza, l'uovo e il latte tiepido.",
+   "Impasta a mano o con la planetaria, aggiungi 75 g di burro morbido e impasta per circa 10 minuti, fino a quando l'impasto non appiccica più.",
+   "Lascia lievitare per 1 ora nel forno spento ma tiepido.",
+   "Sgonfia l'impasto e stendilo in un grande rettangolo. Mescola 130 g di burro morbido, lo zucchero di canna e la cannella, poi stendi su tutta la superficie.",
+   "Taglia delle strisce da 4 a 5 cm, arrotolale e disponile in una pirofila imburrata. Copri e lascia lievitare ancora da 1 ora a 1 ora e mezza.",
+   "Spennella con il tuorlo d'uovo e cuoci per 20-25 minuti a 180 °C.",
+   "Mescola il formaggio fresco, lo zucchero a velo e 2 cucchiai di latte freddo, e stendi questa glassa sulle brioche tiepide."
+  ]
+ },
+ "cinnamon-rolls-poele": {
+  "titre": "Cinnamon rolls in padella (senza forno)",
+  "description": "Delle girelle alla cannella express con pasta per croissant già pronta, cotte in padella con il coperchio. L'ideale se non hai il forno. Quantità stimate dal video.",
+  "etapes": [
+   "Srotola la pasta e appiattisci le linee tratteggiate premendo con le dita.",
+   "Spennella con il burro fuso, poi spolvera con lo zucchero di canna e la cannella.",
+   "Arrotola la pasta su se stessa e mettila in frigo per 10 minuti per tagliarla più facilmente.",
+   "Taglia delle fette di circa 3 cm.",
+   "Metti della carta da forno e un po' di burro in una padella, adagia le girelle, copri e cuoci a fuoco basso per circa 12-15 minuti, girandole a metà cottura.",
+   "Mescola lo zucchero a velo con qualche goccia di succo di limone e versa sulle girelle ancora tiepide."
   ]
  },
  "citronnade-algerienne": {
@@ -471,6 +542,30 @@
    "Copri con il pane tostato, poi con la salsa, e finisci con l'olio alla paprika."
   ]
  },
+ "filet-mignon-croute-feuilletee": {
+  "titre": "Filetto di maiale e funghi in crosta",
+  "description": "Un filetto di maiale dorato, spalmato di senape, cipolle e funghi, poi racchiuso in una pasta sfoglia. Effetto garantito sulla tavola di Natale.",
+  "etapes": [
+   "Rimuovi il grasso e i nervi dal filetto di maiale, poi fallo dorare su tutti i lati nell'olio di semi di girasole. Lascia raffreddare.",
+   "Affetta la cipolla e i funghi, falla rosolare per qualche minuto nell'olio d'oliva, sala, pepa e lascia raffreddare.",
+   "Srotola la pasta sfoglia. Metti metà dei funghi al centro, adagia il filetto sopra e spennellalo di senape.",
+   "Ricopri con i funghi rimasti, spolvera con il comté, poi richiudi la pasta ben stretta attorno alla carne.",
+   "Spennella con il tuorlo d'uovo sbattuto e cuoci per 30-35 minuti a 180 °C.",
+   "Per la salsa, versa 10 cl d'acqua e il fondo di vitello nella padella di cottura della carne e fai restringere per qualche minuto grattando i succhi di cottura."
+  ]
+ },
+ "filet-mignon-porc-moutarde": {
+  "titre": "Filetto di maiale alla senape",
+  "description": "Un tenero filetto di maiale, cucinato con le cipolle e ricoperto da una salsa di panna e senape. Semplice ed elegante per gli ospiti, da una ricetta di Cyril Lignac.",
+  "etapes": [
+   "Sala e pepa il filetto di maiale da entrambi i lati. Affetta la cipolla.",
+   "Scalda l'olio in una casseruola a fuoco vivo e fai rosolare la cipolla mescolando.",
+   "Aggiungi la carne e falla dorare da tutti i lati a fuoco lento.",
+   "Versa un po' d'acqua sul fondo, copri e lascia cuocere 10 minuti per lato.",
+   "Togli la carne. Aggiungi la senape e la panna alle cipolle e mescola.",
+   "Taglia il filetto a fette, rimettile nella salsa per avvolgerle per bene e servi con patate saltate o riso."
+  ]
+ },
  "fondant-patate-douce-chocolat": {
   "titre": "Fondente alla patata dolce e cioccolato",
   "description": "Un fondente senza farina né uova, solo patata dolce e cioccolato fondente frullati, che si rassoda al fresco.",
@@ -512,6 +607,18 @@
    "Sforna la pirofila e aggiungi gli gnocchi, la salsa di pomodoro e del basilico spezzettato.",
    "Aggiungi il pesto a piccoli tocchi e ricopri con la mozzarella.",
    "Rimetti in forno per 15 minuti finché non sarà ben gratinato."
+  ]
+ },
+ "gratin-dauphinois": {
+  "titre": "Gratin dauphinois",
+  "description": "Il vero gratin dauphinois: patate fondenti cotte in un composto di latte e panna profumato all'aglio, timo e noce moscata. Il contorno protagonista delle feste.",
+  "etapes": [
+   "Versa il latte e la panna in una pentola capiente con 3 spicchi d'aglio schiacciati, il timo, l'alloro, le bacche di ginepro, la noce moscata, sale e pepe.",
+   "Sbuccia le patate e tagliale a fette sottili (circa 3 mm). Non sciacquarle: il loro amido addenserà la salsa.",
+   "Tuffa le fette nel latte e lascia cuocere per 10-15 minuti a fuoco lento mescolando delicatamente.",
+   "Strofina una pirofila con l'ultimo spicchio d'aglio tagliato a metà, poi imburrala.",
+   "Togli il timo e l'alloro, versa le patate con la loro panna nella pirofila e distribuisci sopra dei fiocchetti di burro.",
+   "Cuoci per circa 1 ora a 160 °C, finché la superficie non sarà dorata e la punta di un coltello affonderà senza resistenza."
   ]
  },
  "gratin-pates-courgettes-feta": {
@@ -865,6 +972,17 @@
    "Servi con il cipollotto, i germogli di soia, le arachidi e il lime."
   ]
  },
+ "pain-epices-air-fryer": {
+  "titre": "Pan di spezie nella friggitrice ad aria",
+  "description": "Un pan di spezie morbido al miele e arancia, senza uova, cotto nella friggitrice ad aria (o in forno). Da affettare a colazione o a merenda.",
+  "etapes": [
+   "Mescola il miele, lo zucchero e il burro morbido fino a ottenere un composto omogeneo, poi aggiungi il succo d'arancia e il latte.",
+   "Aggiungi la farina, la cannella, il misto spezie e il lievito, e mescola senza lavorare troppo l'impasto.",
+   "Versa in uno stampo da plumcake adatto alla tua friggitrice ad aria, imburrato o rivestito di carta forno.",
+   "Cuoci per 45 minuti a 170 °C nella friggitrice ad aria (o circa 50 minuti a 160 °C in forno). Verifica con la punta di un coltello, che deve uscire asciutta, e prolunga di 10 minuti se necessario.",
+   "Lascia raffreddare prima di sformare: è ancora più buono il giorno dopo."
+  ]
+ },
  "palak-paneer-express": {
   "titre": "Palak paneer express",
   "description": "Una versione rapida del piatto indiano agli spinaci, con la Vache qui rit al posto del paneer.",
@@ -895,6 +1013,16 @@
    "Guarnisci con frutta, cioccolato o burro di arachidi."
   ]
  },
+ "panettone-perdu": {
+  "titre": "Panettone french toast",
+  "description": "Il french toast in versione festiva, con belle fette di panettone dorate nel burro, una pallina di gelato e un filo di caramello.",
+  "etapes": [
+   "Sbatti le uova con il latte, lo zucchero vanigliato e la scorza d'arancia.",
+   "Imbevi generosamente le fette di panettone in questo composto, da entrambi i lati.",
+   "Scalda una noce di burro in una padella e fai dorare le fette su ciascun lato.",
+   "Servi caldo con una pallina di gelato, un filo di caramello e qualche mandorla tritata."
+  ]
+ },
  "panna-cotta": {
   "titre": "Panna cotta",
   "description": "La crema italiana addensata con gelatina, da guarnire con frutti di bosco, cioccolato fuso o un goccio di caffè.",
@@ -905,6 +1033,17 @@
    "Versa nei bicchieri e lascia rassodare in frigo per almeno 4 ore.",
    "Al momento di servire, guarnisci con fragole a pezzetti mescolate con un po' di zucchero e succo di limone (oppure cioccolato fuso o caffè).",
    "La gelatina è di origine animale (spesso maiale): esiste l'agar-agar per una versione vegetariana."
+  ]
+ },
+ "parmentier-canard-patate-douce": {
+  "titre": "Parmentier di anatra e patate dolci",
+  "description": "Confit di anatra sfilacciato al miele e cumino, tra due strati di purea di patate dolci, gratinato con il pangrattato.",
+  "etapes": [
+   "Pela le patate dolci, cuocile al vapore e poi schiacciale con una forchetta o con lo schiacciapatate.",
+   "Apri le scatole di confit, rimuovi il grasso (tienilo in un barattolo) e sfilaccia la carne rimuovendo la pelle e le ossa.",
+   "In una padella, scalda 2 cucchiaini di grasso d'anatra, aggiungi la carne, il miele, il prezzemolo, il cumino, sale e pepe. Fai rosolare per 5 minuti a fuoco medio.",
+   "Ungi una pirofila, stendi metà della purea, distribuisci la carne e ricopri con la patata dolce rimasta.",
+   "Spolvera di pangrattato e passa per 15 minuti sotto il grill del forno a 220 °C."
   ]
  },
  "pasta-e-fagioli": {
@@ -975,6 +1114,18 @@
    "Spegni il fuoco, poi aggiungi lo skyr e mescola fino a ottenere una salsa cremosa."
   ]
  },
+ "pernil-epaule-porc-rotie": {
+  "titre": "Pernil (spalla di maiale arrosto)",
+  "description": "La spalla di maiale arrosto di Porto Rico, marinata con aglio e spezie, dalla carne tenerissima e la pelle croccante. Le quantità della marinata sono stimate.",
+  "etapes": [
+   "Sciacqua la carne con l'aceto e poi con acqua pulita, poi asciugala.",
+   "Con un coltello affilato, stacca delicatamente la pelle lasciandola attaccata da un lato, poi fai da 6 a 8 fori profondi nella carne, sopra e sotto.",
+   "Schiaccia l'aglio e mescolalo con l'olio, il sofrito, l'origano, il cumino, la paprika, il pepe e 2 cucchiaini di sale.",
+   "Fai penetrare la marinata nei fori, sotto la pelle e tutt'attorno, senza dimenticare il lato inferiore. Lascia marinare per una notte in frigorifero.",
+   "Fai arrostire coperto per circa 4-5 ore a 160 °C, fino a quando la carne si stacca con la forchetta.",
+   "Scopri e passa 20-30 minuti a 220 °C per far diventare la pelle ben croccante. Lascia riposare prima di affettare."
+  ]
+ },
  "pinsa-pesto-mortadelle-mozzarella": {
   "titre": "Pinsa con pesto, mortadella e mozzarella",
   "description": "Una pinsa romana croccante condita con pesto, mozzarella filante e sottili fette di mortadella.",
@@ -1026,6 +1177,18 @@
    "In una padella, metti il pollo, la cipolla, l'olio, il curry, il miele e la senape, e cuoci per 6 minuti a fuoco vivo mescolando.",
    "Aggiungi 8 cl di acqua fredda e il formaggio fresco, poi lascia sobbollire per 7 minuti a fuoco lento.",
    "Versa sulla pasta. Aggiungi le verdure che preferisci a lato."
+  ]
+ },
+ "poulet-roti-citron-ail-thym": {
+  "titre": "Pollo arrosto limone, aglio e timo",
+  "description": "Un pollo intero succoso, spennellato con burro al limone, aglio e timo fin sotto la pelle. Il grande classico del pranzo di festa.",
+  "etapes": [
+   "Preriscalda il forno a 200 °C.",
+   "In una ciotola, mescola il burro ammorbidito con la scorza di un limone, 3 spicchi d'aglio grattugiati, il succo di mezzo limone, l'olio d'oliva, il timo sgranato, sale e pepe.",
+   "Spalma questo burro su tutto il pollo, anche sotto la pelle staccandola delicatamente con le dita.",
+   "Infila all'interno del pollo mezzo limone, 2 spicchi d'aglio, uno scalogno e qualche rametto di timo.",
+   "Metti gli altri scalogni sul fondo della pirofila, versa un bicchiere d'acqua e copri il pollo con un foglio di carta da forno.",
+   "Cuoci per 1 ora a 200 °C, poi togli la carta e lascia dorare per altri 20 minuti bagnandolo con il fondo di cottura."
   ]
  },
  "poulet-tikka-masala": {
@@ -1119,6 +1282,16 @@
    "Servi con un uovo al tegamino e del sesamo."
   ]
  },
+ "rochers-coco": {
+  "titre": "Rocher al cocco",
+  "description": "Dolcetti al cocco morbidi all'interno e dorati all'esterno, in 4 ingredienti. Perfetti per consumare gli albumi.",
+  "etapes": [
+   "Separa gli albumi dai tuorli (tieni da parte i tuorli per un'altra ricetta).",
+   "Mescola gli albumi con il cocco grattugiato, lo zucchero e lo zucchero vanigliato usando una spatola.",
+   "Su una teglia rivestita di carta forno, forma dei mucchietti con le mani: a piramide, a pallina, come vuoi.",
+   "Cuoci per 15 minuti a 170 °C e lascia raffreddare prima di staccarli."
+  ]
+ },
  "rouleaux-printemps-crevettes-mangue": {
   "titre": "Involtini primavera con gamberetti e mango",
   "description": "Freschi involtini con verdure crude, gamberetti e mango, accompagnati da una salsa con arachidi, soia e lime.",
@@ -1129,6 +1302,17 @@
    "Sulla metà più vicina a te, adagia l'insalata, le verdure crude, il mango e i vermicelli. Sull'altra metà, metti la menta e tre mezzi gamberetti.",
    "Arrotola una volta stringendo bene, piega i lati verso l'interno e finisci di arrotolare. Ripeti per gli altri.",
    "Mescola gli ingredienti della salsa e servila con gli involtini."
+  ]
+ },
+ "sables-de-noel": {
+  "titre": "Sablé di Natale",
+  "description": "Una ricetta di famiglia per biscotti semplicissimi: farina, burro, zucchero e un po' di tuorlo d'uovo per dorarli. Si ritagliano a forma di stella o di albero di Natale.",
+  "etapes": [
+   "In una ciotola, mescola la farina e il burro morbido, poi aggiungi lo zucchero e un goccio d'acqua tiepida: l'impasto formerà una palla.",
+   "Stendi l'impasto, non troppo sottilmente per avere biscotti ben spessi.",
+   "Ritaglia i biscotti con delle pedine o un bicchiere e disponili su una teglia con carta forno.",
+   "Spennellali con il tuorlo d'uovo sbattuto.",
+   "Cuoci per 10 minuti a 180 °C per biscotti ben chiari, o qualche minuto in più se li preferisci dorati. Ne otterrai una ventina."
   ]
  },
  "salade-pates-grecque-proteinee": {
@@ -1150,6 +1334,40 @@
    "Taglia i pomodori, il cetriolo, il peperone e la cipolla.",
    "Frulla le erbe, l'aglio grattugiato, lo yogurt, l'olio, il succo di lime, sale e pepe fino a ottenere una crema verde.",
    "Mescola la pasta, le verdure, i ceci e la salsa. Si conserva per diversi giorni in frigorifero."
+  ]
+ },
+ "sapin-feuillete-deux-pestos": {
+  "titre": "Albero sfogliato ai due pesti",
+  "description": "Un albero di pasta sfoglia da condividere per l'aperitivo, farcito con pesto verde e pesto rosso, con rami intrecciati. 100% vegetale.",
+  "etapes": [
+   "Srotola una pasta sfoglia su una teglia. Stendi il pesto verde sulla metà sinistra e il pesto rosso sulla metà destra.",
+   "Adagia la seconda pasta sfoglia sopra, rimuovi la carta da forno superiore e ritaglia una grande forma di albero di Natale.",
+   "Lasciando intatti il tronco centrale e la punta, taglia delle strisce di circa 2 cm su ciascun lato, poi attorciglia ogni striscia su se stessa.",
+   "Preriscalda il forno a 180 °C. Mescola la panna di soia e l'olio, e spennella l'albero per dorarlo.",
+   "Cospargi con i semi di sesamo e fai cuocere per 25-30 minuti tenendo d'occhio la cottura. Lascia intiepidire per 10 minuti prima di dividere."
+  ]
+ },
+ "saumon-gravlax-betterave": {
+  "titre": "Salmone gravlax alla barbabietola",
+  "description": "Un salmone marinato per 24 ore nel sale, nello zucchero e nella barbabietola, che prende un bel colore rosa. Servito a fette sottili con una crema al limone. Da preparare il giorno prima.",
+  "etapes": [
+   "Rimuovi la pelle dal salmone se necessario.",
+   "Mescola la barbabietola grattugiata, tre quarti dell'aneto tritato, la scorza di un lime e di un limone, il rafano, la metà delle bacche rosa, il sale grosso e lo zucchero.",
+   "Ricopri completamente il salmone con questo composto, avvolgilo ben stretto nella pellicola trasparente e lascialo per 24 ore in frigorifero.",
+   "Per la crema, mescola il mascarpone, la panna fresca, la scorza del secondo lime e del secondo limone, il succo di un limone, il resto delle bacche rosa e dell'aneto, sale e pepe.",
+   "Sciacqua il salmone con acqua fredda per eliminare il sale, asciugalo e poi taglialo a fette molto sottili.",
+   "Servi le fette con la crema al limone. Poiché il salmone rimane crudo, usa pesce freschissimo o già abbattuto, ed evita in gravidanza."
+  ]
+ },
+ "saumon-papillote-poireaux-carottes": {
+  "titre": "Salmone al cartoccio con porri e carote",
+  "description": "Filetti di salmone cotti al cartoccio su un letto di porri e carote, con olive e limone. Leggero, semplice ed elegante.",
+  "etapes": [
+   "Trita il porro molto finemente e fallo rosolare in una padella con un filo d'olio.",
+   "Taglia le carote a bastoncini sottili e aggiungile al porro. Aggiusta di sale e pepe, versa un po' d'acqua, copri e lascia cuocere per 10 minuti.",
+   "Distribuisci le verdure in 4 cartocci (carta da forno o silicone).",
+   "Adagia un filetto di salmone su ciascun letto di verdure, aggiungi qualche oliva, una fetta di limone e un po' di panna se ti va. Sale e pepe.",
+   "Chiudi i cartocci e fai cuocere per circa 15 minuti a 200 °C."
   ]
  },
  "saumon-teriyaki": {
@@ -1271,6 +1489,17 @@
    "Le uova rimangono crude: usa uova freschissime ed evita per le donne in gravidanza."
   ]
  },
+ "toasts-crevettes-caramelisees": {
+  "titre": "Crostini con gamberetti caramellati e formaggio alle erbe",
+  "description": "Piccoli bocconcini per l'aperitivo tipo religieuses: pane in cassetta dorato, crema di formaggio all'aglio ed erbe aromatiche, gamberetti caramellati alla salsa di soia.",
+  "etapes": [
+   "Ritaglia dei dischi di diverse dimensioni dal pane in cassetta usando degli stampini o un bicchiere.",
+   "Falli dorare da entrambi i lati in una padella con un po' d'olio, per circa 10 minuti in totale.",
+   "Nella stessa padella, fai caramellare i gamberetti per 5 minuti con il burro e la salsa di soia dolce.",
+   "Mescola il formaggio con la panna fino a ottenere un composto liscio.",
+   "Componi i bocconcini: un disco grande, un po' di crema, un disco piccolo, ancora crema e un gamberetto in cima. Si conservano per qualche ora in frigorifero."
+  ]
+ },
  "tofu-beurre-cacahuete": {
   "titre": "Tofu al burro di arachidi",
   "description": "Cubetti di tofu croccanti al forno, avvolti da una deliziosa salsa al cocco e arachidi.",
@@ -1314,6 +1543,63 @@
    "Mescola e rimetti per altri 8 minuti, finché le patate non diventano morbide.",
    "Sbattile uova con il sale, aggiungi le patate e mescola.",
    "Scalda l'ultimo cucchiaio d'olio in una padella da 20 cm, versa il composto e cuoci a fuoco medio, poi gira la tortilla con un piatto e termina la cottura."
+  ]
+ },
+ "truffes-chocolat": {
+  "titre": "Tartufi al cioccolato",
+  "description": "Tartufi scioglievoli con soli 3 ingredienti, rotolati nel cacao. Perfetti da regalare, da una ricetta di Cyril Lignac.",
+  "etapes": [
+   "Spezzetta il cioccolato e fallo sciogliere a bagnomaria.",
+   "Porta la panna a bollore, poi versala in 3 volte sul cioccolato mescolando bene tra ogni aggiunta per ottenere una ganache liscia e lucida.",
+   "Aggiungi il burro e mescola fino a farlo sciogliere completamente.",
+   "Copri con la pellicola e lascia rassodare per qualche ora in frigo.",
+   "Preleva delle palline con un cucchiaio (della grandezza di una noce), arrotolale rapidamente tra le mani e poi nel cacao. Ne otterrai circa 16."
+  ]
+ },
+ "veloute-chataignes": {
+  "titre": "Vellutata di castagne",
+  "description": "Una vellutata dolce e confortante alle castagne, arricchita con nocciole tostate. Il primo piatto perfetto per il menu delle feste.",
+  "etapes": [
+   "Trita grossolanamente lo scalogno, la cipolla e l'aglio, poi falli appassire nell'olio e nel burro con un pizzico di sale.",
+   "Aggiungi le castagne e il dado sbriciolato e fai tostare leggermente per qualche minuto.",
+   "Copri d'acqua superando di poco il livello degli ingredienti, aggiungi l'alloro e lascia cuocere per 30 minuti a fuoco medio-basso, con il coperchio.",
+   "Rimuovi l'alloro e frulla, aggiungendo un po' di panna se vuoi renderla ancora più golosa. Regola di sale e pepe.",
+   "Tosta le nocciole a secco in una padella per qualche minuto, tritale grossolanamente e spolverale sulla vellutata con un filo d'olio d'oliva."
+  ]
+ },
+ "verrines-saumon-fume-concombre": {
+  "titre": "Bicchierini con salmone affumicato e cetriolo",
+  "description": "Bicchierini freschi che alternano crema al cetriolo e aneto a cubetti di salmone affumicato. Un antipasto festivo leggero e veloce.",
+  "etapes": [
+   "Sbuccia il cetriolo e taglialo a cubetti piccolissimi. Taglia il salmone affumicato a pezzetti.",
+   "Mescola il formaggio fresco con i cubetti di cetriolo, l'aneto, sale e pepe.",
+   "Metti questa crema in una sac-à-poche o in un sacchetto per congelatore tagliato all'angolo, è più pratico.",
+   "In ogni bicchierino, metti uno strato di crema al cetriolo, picchietta leggermente, aggiungi del salmone, metti un altro strato di crema e termina con il salmone.",
+   "Conserva al fresco fino al momento di servire."
+  ]
+ },
+ "wellington-lentilles-chataignes": {
+  "titre": "Wellington di lenticchie e castagne",
+  "description": "Un ripieno di lenticchie, funghi e castagne alle erbe, racchiuso tra due sfoglie di pasta sfoglia. Il piatto di festa vegetale più semplice.",
+  "etapes": [
+   "Trita finemente i funghi e le castagne e falli rosolare per qualche minuto nell'olio d'oliva con la salsa di soia.",
+   "Aggiungi l'aglio schiacciato, la senape, il dado sbriciolato, il concentrato di pomodoro, le lenticchie, il rosmarino e il timo tritati. Lascia cuocere 5 minuti mescolando.",
+   "Lascia raffreddare il ripieno per 10 minuti, mentre stendi una pasta sfoglia su una teglia.",
+   "Disponi il ripieno al centro formando un rettangolo allungato, poi ricopri con la seconda pasta sfoglia e premi per far aderire bene la forma.",
+   "Taglia l'eccesso tutt'intorno e sigilla i bordi con una forchetta bagnata. Decora con i ritagli di pasta e spennella con olio d'oliva.",
+   "Cuoci per 20 minuti a 200 °C, finché non sarà ben dorato."
+  ]
+ },
+ "wellington-vegetal": {
+  "titre": "Wellington vegetale di Natale",
+  "description": "Un arrosto vegetale con funghi, ceci, barbabietola e noci, in crosta di pasta sfoglia. Economico, goloso e 100% vegetale.",
+  "etapes": [
+   "Trita finemente i funghi, le carote, il sedano, la cipolla e l'aglio, poi falli rosolare in padella finché l'acqua dei funghi non sarà evaporata.",
+   "Schiaccia i ceci e grattugia la barbabietola. Mescolali alle verdure con le noci, la maizena, il concentrato di pomodoro, i semi di lino, il pangrattato, le erbe aromatiche, la paprika, sale e pepe.",
+   "Lascia intiepidire, poi forma un bel polpettone ben stretto con questo ripieno.",
+   "Adagialo su un rotolo di pasta sfoglia, richiudi la pasta e sigilla i bordi. Decora con forme intagliate nella seconda pasta sfoglia.",
+   "Mescola la margherina fusa, il latte di soia e la curcuma, e spennella la pasta sfoglia.",
+   "Cuoci per 30-40 minuti a 180 °C, finché la pasta non risulterà ben dorata. Servi con patate arrostite e piselli."
   ]
  }
 }

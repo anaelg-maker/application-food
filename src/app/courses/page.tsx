@@ -31,12 +31,17 @@ export default async function PageCourses() {
             : t("Mode démo : la liste de courses sera disponible dès que Supabase sera branché.")}
         </p>
         {supabaseEstConfigure && (
+          <>
           <Link
             href="/inscription"
             className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce"
           >
             {t("Créer un compte")}
           </Link>
+          <Link href="/connexion?suite=/courses" className="min-h-11 content-center font-medium text-sauge underline underline-offset-4">
+            {t("J'ai déjà un compte")}
+          </Link>
+          </>
         )}
       </div>
     );

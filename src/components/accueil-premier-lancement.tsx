@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { SymboleLogo } from "@/components/logo";
 import { NOM_APPLI } from "@/lib/appli";
 import { useT } from "@/i18n/client";
+import { insecable } from "@/lib/typo";
 
 // Petit accueil en 3 écrans, montré une seule fois au premier lancement.
 const CLE = "yummizy-accueil-vu";
@@ -110,7 +111,7 @@ export function AccueilPremierLancement() {
               <span className="relative">{e.illustration}</span>
             </div>
             <div className="flex max-w-md flex-col gap-4">
-              <h2 className="font-titre text-3xl leading-tight font-extrabold text-encre">{e.titre}</h2>
+              <h2 className="font-titre text-3xl leading-tight font-extrabold text-encre">{insecable(e.titre)}</h2>
               {e.texte && <p className="text-lg text-gris">{e.texte}</p>}
               {e.liste && (
                 <ul className="flex flex-col gap-2.5 text-left text-lg text-encre">

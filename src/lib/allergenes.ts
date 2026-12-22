@@ -77,7 +77,20 @@ export function allergenesDeLaRecette(ingredients: { nom: string }[]): Allergene
   return LISTE_ALLERGENES.filter((a) => trouves.has(a));
 }
 
+// Familles d'aliments : « champignons » doit aussi cacher les pleurotes, « fromage » le parmesan…
+const FAMILLES: Record<string, string[]> = {
+  champignon: ["pleurote", "shiitake", "cepe", "girolle", "morille", "chanterelle", "trompette", "enoki", "portobello", "shimeji"],
+  fromage: ["parmesan", "mozzarella", "mozza", "feta", "burrata", "emmental", "comte", "gruyere", "cheddar", "chevre", "ricotta", "mascarpone", "roquefort", "camembert", "brie", "raclette", "reblochon", "halloumi", "paneer", "cottage", "pecorino", "gouda", "mimolette", "boursin", "kiri", "fromage"],
+  poisson: ["saumon", "thon", "cabillaud", "colin", "merlu", "sardine", "maquereau", "truite", "dorade", "lieu", "hareng", "anchois", "sole", "eglefin", "haddock", "tilapia", "panga", "poisson"],
+  "fruits de mer": ["crevette", "gambas", "moule", "calamar", "encornet", "poulpe", "seiche", "crabe", "homard", "langoustine", "saint-jacques", "huitre", "surimi"],
+  piment: ["jalapeno", "harissa", "cayenne", "chipotle", "sriracha", "piment"],
+};
+
 export const contientAliment = (ingredients: { nom: string }[], aliment: string) => {
   const cherche = normaliser(aliment).trim();
-  return cherche.length > 1 && ingredients.some((i) => commenceUnMot(normaliser(i.nom), cherche));
+  if (cherche.length < 2) return false;
+  // Singulier ou pluriel : « champignons » trouve aussi « champignon ».
+  const racine = cherche.length > 3 ? cherche.replace(/(s|x)$/, "") : cherche;
+  const mots = [racine, ...(FAMILLES[racine] ?? FAMILLES[cherche] ?? [])];
+  return ingredients.some((i) => mots.some((m) => commenceUnMot(normaliser(i.nom), m)));
 };

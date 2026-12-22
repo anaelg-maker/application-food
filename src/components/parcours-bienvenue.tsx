@@ -7,6 +7,7 @@ import { ALLERGENES, LISTE_ALLERGENES } from "@/lib/allergenes";
 import { OBJECTIFS, ORIGINES, REGIMES, RESTRICTIONS } from "@/lib/libelles";
 import type { Profil } from "@/lib/profil";
 import { useT } from "@/i18n/client";
+import { insecable } from "@/lib/typo";
 
 const PUCE =
   "inline-flex min-h-11 items-center rounded-full border border-trait bg-carte px-4 text-sm font-medium peer-checked:border-sauge peer-checked:bg-sauge peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sauge";
@@ -76,7 +77,7 @@ export function ParcoursBienvenue({ profil }: { profil: Profil }) {
       <div>
         <h1 className="font-titre text-3xl leading-tight font-extrabold">
           {ecran === 0 && profil.prenom ? t("Bienvenue, {prenom} !", { prenom: profil.prenom }) + " " : ""}
-          {ecrans[ecran].titre}
+          {insecable(ecrans[ecran].titre)}
         </h1>
         <p className="mt-1 text-gris">{ecrans[ecran].sousTitre}</p>
       </div>

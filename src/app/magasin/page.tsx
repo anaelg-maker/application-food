@@ -20,6 +20,9 @@ export default async function PageMagasin() {
         >
           {t("Créer un compte")}
         </Link>
+        <Link href="/connexion?suite=/magasin" className="min-h-11 content-center font-medium text-sauge underline underline-offset-4">
+          {t("J'ai déjà un compte")}
+        </Link>
       </div>
     );
   }

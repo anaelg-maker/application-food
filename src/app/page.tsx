@@ -9,6 +9,7 @@ import { chercherRecettes, origineDisponibles } from "@/lib/recettes";
 import { mesFavoris, notesMoyennes } from "@/lib/avis";
 import { SAISON, saisonActive } from "@/lib/saison";
 import { langueActuelle, traducteur } from "@/i18n/serveur";
+import { insecable } from "@/lib/typo";
 
 const nombreOuRien = (valeur?: string) => {
   const n = Number(valeur);
@@ -72,7 +73,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
     <div className="flex flex-col gap-6">
       <section className="flex flex-col gap-1">
         <h1 className="font-titre text-3xl font-extrabold md:text-4xl">
-          {profil?.prenom ? t("Qu'est-ce qu'on mange, {prenom} ?", { prenom: profil.prenom }) : t("Qu'est-ce qu'on mange ?")}
+          {insecable(profil?.prenom ? t("Qu'est-ce qu'on mange, {prenom} ?", { prenom: profil.prenom }) : t("Qu'est-ce qu'on mange ?"))}
         </h1>
         <p className="text-gris">
           {t("Des recettes simples, rapides et économiques.")}{" "}

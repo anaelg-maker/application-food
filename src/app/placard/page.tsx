@@ -92,12 +92,17 @@ export default async function PagePlacard() {
             : t("Mode démo : le placard sera disponible dès que Supabase sera branché.")}
         </p>
         {supabaseEstConfigure && (
+          <>
           <Link
             href="/inscription"
             className="inline-flex min-h-12 w-full items-center justify-center rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce"
           >
             {t("Créer un compte")}
           </Link>
+          <Link href="/connexion?suite=/placard" className="min-h-11 content-center font-medium text-sauge underline underline-offset-4">
+            {t("J'ai déjà un compte")}
+          </Link>
+          </>
         )}
       </div>
     );
@@ -108,11 +113,24 @@ export default async function PagePlacard() {
   const rayonDe = new Map(ingredients.map((i) => [normaliserNom(i.nom), i.rayon]));
   const suggestions = BASIQUES.filter((b) => !dansLePlacard.has(normaliserNom(b))).slice(0, 8);
 
+  // Un article tapé à la main (« Pâtes », « Sel ») n'a pas toujours son nom exact dans la base :
+  // on prend le rayon d'un ingrédient connu qui commence pareil, et les basiques vont à l'épicerie.
+  const basiques = new Set(BASIQUES.map(normaliserNom));
+  const rayonArticle = (nom: string) => {
+    const n = normaliserNom(nom);
+    const exact = rayonDe.get(n);
+    if (exact) return exact;
+    if (basiques.has(n)) return "epicerie";
+    const racine = n.replace(/(s|x)$/, "");
+    for (const [connu, r] of rayonDe) if (racine.length > 2 && connu.startsWith(racine)) return r;
+    return undefined;
+  };
+
   const groupes = [...ORDRE_RAYONS, "autre"]
     .map((rayon) => ({
       rayon,
       articles: placard.filter((a) => {
-        const r = rayonDe.get(normaliserNom(a.nom));
+        const r = rayonArticle(a.nom);
         return rayon === "autre" ? !r || !ORDRE_RAYONS.includes(r) : r === rayon;
       }),
     }))

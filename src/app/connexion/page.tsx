@@ -21,9 +21,16 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
         </p>
       )}
       {typeof suite === "string" && suite.startsWith("/recettes/") && (
-        <p className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
-          {t("Connecte-toi pour ajouter cette recette à ta semaine.")}
-        </p>
+        // Souvent un nouveau visiteur (venu de TikTok ou Facebook) : on lui montre d'abord l'inscription.
+        <div className="flex flex-col gap-3 rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
+          <p>{t("Pour ajouter cette recette à ta semaine, connecte-toi ou crée ton compte gratuit.")}</p>
+          <Link
+            href="/inscription"
+            className="inline-flex min-h-11 items-center justify-center rounded-full bg-sauge px-5 font-semibold text-white hover:bg-sauge-fonce"
+          >
+            {t("Créer un compte")}
+          </Link>
+        </div>
       )}
       <Formulaire action={connecter} boutonTexte="Se connecter">
         <input type="hidden" name="suite" value={typeof suite === "string" ? suite : "/"} />

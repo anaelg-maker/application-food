@@ -121,8 +121,18 @@ export default async function PagePlacard() {
     const exact = rayonDe.get(n);
     if (exact) return exact;
     if (basiques.has(n)) return "epicerie";
+    // « Pâtes » : d'abord les ingrédients qui commencent par ce mot entier (« Pâtes courtes »),
+    // puis par son singulier ; le rayon le plus fréquent l'emporte.
     const racine = n.replace(/(s|x)$/, "");
-    for (const [connu, r] of rayonDe) if (racine.length > 2 && connu.startsWith(racine)) return r;
+    for (const mot of [n, racine]) {
+      if (mot.length < 3) continue;
+      const compte = new Map<string, number>();
+      for (const [connu, r] of rayonDe) {
+        if (connu === mot || connu.startsWith(mot + " ")) compte.set(r, (compte.get(r) ?? 0) + 1);
+      }
+      const meilleur = [...compte].sort((a, b) => b[1] - a[1])[0];
+      if (meilleur) return meilleur[0];
+    }
     return undefined;
   };
 

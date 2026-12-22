@@ -1043,7 +1043,8 @@
     "cout_par_portion_euros": 1.8,
     "regimes": [
       "vegetarien",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@lerizjaune",
     "credit_source_url": "https://www.tiktok.com/@lerizjaune/video/7314723481189502241",
@@ -1122,7 +1123,16 @@
     "type_repas": "plat",
     "image_url": "/recettes/nouilles-sautees-pak-choi.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Sauce huître",
+        "par": "Sauce hoisin",
+        "regimes": [
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "one-pot-pasta-tomate-mozza",
@@ -1417,7 +1427,8 @@
         "remplace": "Vin blanc",
         "par": "Bouillon de légumes",
         "regimes": [
-          "halal"
+          "halal",
+          "casher"
         ]
       }
     ]
@@ -8952,7 +8963,8 @@
     "cout_par_portion_euros": 2.0,
     "regimes": [
       "vegetarien",
-      "sans_lactose"
+      "sans_lactose",
+      "casher"
     ],
     "credit_source": "@dash.of.honey",
     "credit_source_url": "https://www.tiktok.com/@dash.of.honey/video/7402349104937979141",
@@ -9084,7 +9096,17 @@
     "type_repas": "plat",
     "image_url": "/recettes/pad-thai-tofu.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Sauce de poisson",
+        "par": "Sauce soja",
+        "regimes": [
+          "vegetarien",
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "tortilla-patatas-micro-ondes",
@@ -10177,7 +10199,9 @@
     "portions": 6,
     "cout_par_portion_euros": 0.8,
     "regimes": [
-      "sans_gluten"
+      "sans_gluten",
+      "halal",
+      "casher"
     ],
     "credit_source": "@fattoincasadabenedetta",
     "credit_source_url": "https://www.tiktok.com/@fattoincasadabenedetta/video/7367972003841576224",
@@ -10234,7 +10258,17 @@
     "type_repas": "dessert",
     "image_url": "/recettes/panna-cotta.jpg",
     "image_credit": "Image d'illustration générée par IA",
-    "image_source_url": null
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Gélatine en feuilles",
+        "par": "Agar-agar (2 g suffisent)",
+        "regimes": [
+          "halal",
+          "casher"
+        ]
+      }
+    ]
   },
   {
     "slug": "mochi-mangue-feuille-riz",
@@ -10847,7 +10881,8 @@
     "regimes": [
       "vegetarien",
       "halal",
-      "prise_de_masse"
+      "prise_de_masse",
+      "casher"
     ],
     "credit_source": "@tiboinshape",
     "credit_source_url": "https://www.tiktok.com/@tiboinshape/video/7354389388333239584",

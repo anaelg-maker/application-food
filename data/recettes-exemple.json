@@ -10832,5 +10832,2147 @@
     "glucides_g": 50,
     "lipides_g": 20,
     "macros_estimees": true
+  },
+  {
+    "slug": "poulet-roti-citron-ail-thym",
+    "titre": "Poulet rôti citron, ail et thym",
+    "description": "Un poulet entier bien juteux, badigeonné d'un beurre au citron, à l'ail et au thym jusque sous la peau. Le grand classique du repas de fête.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 80,
+    "portions": 6,
+    "cout_par_portion_euros": 2.2,
+    "regimes": [
+      "halal",
+      "sans_gluten"
+    ],
+    "credit_source": "@lesgourmandisesdeloubna",
+    "credit_source_url": "https://www.tiktok.com/@lesgourmandisesdeloubna/video/7303212582096145696",
+    "ingredients": [
+      {
+        "nom": "Poulet entier",
+        "rayon": "boucherie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "fermier, environ 1,5 kg"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "g",
+        "precision": "mou"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1.5,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 5,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Thym frais",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte",
+        "precision": "petite"
+      },
+      {
+        "nom": "Échalote",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "pièce"
+      }
+    ],
+    "etapes": [
+      "Préchauffe le four à 200 °C.",
+      "Dans un bol, mélange le beurre mou avec le zeste d'un citron, 3 gousses d'ail râpées, le jus d'un demi-citron, l'huile d'olive, du thym effeuillé, du sel et du poivre.",
+      "Étale ce beurre partout sur le poulet, et aussi sous la peau en la décollant doucement avec les doigts.",
+      "Glisse à l'intérieur du poulet un demi-citron, 2 gousses d'ail, une échalote et quelques branches de thym.",
+      "Mets les autres échalotes au fond du plat, verse un verre d'eau et couvre le poulet d'une feuille de papier cuisson.",
+      "Fais cuire 1 h à 200 °C, puis retire le papier et laisse dorer encore 20 minutes en l'arrosant avec le jus."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/poulet-roti-citron-ail-thym.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "filet-mignon-porc-moutarde",
+    "titre": "Filet mignon à la moutarde",
+    "description": "Un filet mignon tendre, cuit avec des oignons et nappé d'une sauce crème-moutarde. Simple et chic pour recevoir, d'après une recette de Cyril Lignac.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 2.5,
+    "regimes": [
+      "sans_gluten"
+    ],
+    "credit_source": "@lecoindenanou",
+    "credit_source_url": "https://www.tiktok.com/@lecoindenanou/video/7425725258688154912",
+    "ingredients": [
+      {
+        "nom": "Filet mignon de porc",
+        "rayon": "boucherie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "environ 500 g"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Moutarde",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Crème fraîche épaisse",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Pommes de terre",
+        "rayon": "fruits_legumes",
+        "quantite": 800,
+        "unite": "g",
+        "precision": "pour accompagner, sautées à la poêle"
+      }
+    ],
+    "etapes": [
+      "Sale et poivre le filet mignon des deux côtés. Émince l'oignon.",
+      "Fais chauffer l'huile dans une cocotte à feu vif et fais revenir l'oignon en remuant.",
+      "Ajoute la viande et fais-la dorer de tous les côtés à feu doux.",
+      "Verse un petit fond d'eau, couvre et laisse cuire 10 minutes de chaque côté.",
+      "Sors la viande. Ajoute la moutarde et la crème aux oignons et mélange.",
+      "Coupe le filet en tranches, remets-les dans la sauce pour bien les enrober, et sers avec des pommes de terre sautées ou du riz."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/filet-mignon-porc-moutarde.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Filet mignon de porc",
+        "par": "Filet de dinde",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "filet-mignon-croute-feuilletee",
+    "titre": "Filet mignon et champignons en croûte",
+    "description": "Un filet mignon doré, enrobé de moutarde, d'oignons et de champignons, puis enfermé dans une pâte feuilletée. Effet garanti sur la table de Noël.",
+    "origine": "francaise",
+    "difficulte": "moyen",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 35,
+    "portions": 6,
+    "cout_par_portion_euros": 2.3,
+    "regimes": [],
+    "credit_source": "@lacuisinedegarance",
+    "credit_source_url": "https://www.tiktok.com/@lacuisinedegarance/video/7436451882169584928",
+    "ingredients": [
+      {
+        "nom": "Pâte feuilletée",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "rouleau",
+        "precision": "pur beurre"
+      },
+      {
+        "nom": "Filet mignon de porc",
+        "rayon": "boucherie",
+        "quantite": 650,
+        "unite": "g"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "rayon": "fruits_legumes",
+        "quantite": 8,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Moutarde",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "precision": "forte"
+      },
+      {
+        "nom": "Comté râpé",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "pour dorer"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Fond de veau",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "pour la sauce"
+      }
+    ],
+    "etapes": [
+      "Retire le gras et les nerfs du filet mignon, puis fais-le dorer sur toutes ses faces dans l'huile de tournesol. Laisse refroidir.",
+      "Émince l'oignon et les champignons, fais-les revenir quelques minutes à l'huile d'olive, sale, poivre et laisse refroidir.",
+      "Déroule la pâte. Mets la moitié des champignons au centre, pose le filet dessus et badigeonne-le de moutarde.",
+      "Recouvre avec le reste des champignons, saupoudre de comté, puis referme la pâte bien serrée autour de la viande.",
+      "Dore au jaune d'œuf battu et fais cuire 30 à 35 minutes à 180 °C.",
+      "Pour la sauce, verse 10 cl d'eau et le fond de veau dans la poêle de cuisson de la viande et fais réduire quelques minutes en grattant les sucs."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/filet-mignon-croute-feuilletee.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Filet mignon de porc",
+        "par": "Filet de dinde",
+        "regimes": [
+          "halal"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "parmentier-canard-patate-douce",
+    "titre": "Parmentier de canard à la patate douce",
+    "description": "Du confit de canard effiloché au miel et au cumin, entre deux couches d'écrasé de patate douce, gratiné à la chapelure.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 40,
+    "portions": 6,
+    "cout_par_portion_euros": 3.5,
+    "regimes": [],
+    "credit_source": "@matribu.etmoi",
+    "credit_source_url": "https://www.tiktok.com/@matribu.etmoi/video/7318010684082572576",
+    "ingredients": [
+      {
+        "nom": "Patate douce",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "kg"
+      },
+      {
+        "nom": "Cuisses de canard confites",
+        "rayon": "epicerie",
+        "quantite": 7,
+        "unite": "pièce",
+        "precision": "en conserve"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Persil",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "c. à soupe",
+        "precision": "haché"
+      },
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Chapelure",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Épluche les patates douces, fais-les cuire à la vapeur puis écrase-les à la fourchette ou au presse-purée.",
+      "Ouvre les boîtes de confit, retire la graisse (garde-la dans un bocal) et effiloche la viande en retirant la peau et les os.",
+      "Dans une poêle, chauffe 2 cuillères à café de graisse de canard, ajoute la viande, le miel, le persil, le cumin, du sel et du poivre. Fais revenir 5 minutes à feu moyen.",
+      "Graisse un plat à gratin, étale la moitié de l'écrasé, répartis la viande puis recouvre du reste de patate douce.",
+      "Saupoudre de chapelure et passe 15 minutes sous le gril du four à 220 °C."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/parmentier-canard-patate-douce.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "wellington-vegetal",
+    "titre": "Wellington végétal de Noël",
+    "description": "Un rôti végétal aux champignons, pois chiches, betterave et noix, en croûte feuilletée. Économique, gourmand et 100 % végétal.",
+    "origine": "francaise",
+    "difficulte": "moyen",
+    "temps_preparation_min": 40,
+    "temps_cuisson_min": 40,
+    "portions": 6,
+    "cout_par_portion_euros": 1.5,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@thecheftomy",
+    "credit_source_url": "https://www.tiktok.com/@thecheftomy/video/7174808612504653062",
+    "ingredients": [
+      {
+        "nom": "Pâte feuilletée",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "rouleau",
+        "precision": "vegan, la 2e pour le décor"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "rayon": "fruits_legumes",
+        "quantite": 500,
+        "unite": "g"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Céleri",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "branche"
+      },
+      {
+        "nom": "Oignon rouge",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Pois chiches en conserve",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "égouttés"
+      },
+      {
+        "nom": "Betterave cuite",
+        "rayon": "fruits_legumes",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Cerneaux de noix",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g",
+        "precision": "concassés"
+      },
+      {
+        "nom": "Maïzena",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Graines de lin moulues",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Chapelure",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Herbes de Provence",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "ou thym, sauge, romarin"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Margarine",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "g",
+        "precision": "pour la dorure"
+      },
+      {
+        "nom": "Lait de soja",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "pour la dorure"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 0.5,
+        "unite": "c. à café",
+        "precision": "pour la dorure"
+      }
+    ],
+    "etapes": [
+      "Hache finement les champignons, les carottes, le céleri, l'oignon et l'ail, puis fais-les revenir à la poêle jusqu'à ce que l'eau des champignons s'évapore.",
+      "Écrase les pois chiches et râpe la betterave. Mélange-les aux légumes avec les noix, la maïzena, le concentré de tomate, les graines de lin, la chapelure, les herbes, le paprika, du sel et du poivre.",
+      "Laisse tiédir, puis forme un gros boudin bien serré avec cette farce.",
+      "Pose-le sur une pâte feuilletée, referme la pâte et soude les bords. Décore avec des formes découpées dans la deuxième pâte.",
+      "Mélange la margarine fondue, le lait de soja et le curcuma, et badigeonne la pâte.",
+      "Fais cuire 30 à 40 minutes à 180 °C, jusqu'à ce que la pâte soit bien dorée. Sers avec des pommes de terre rôties et des petits pois."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/wellington-vegetal.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "wellington-lentilles-chataignes",
+    "titre": "Wellington de lentilles et châtaignes",
+    "description": "Une farce de lentilles, champignons et châtaignes aux herbes, enfermée entre deux pâtes feuilletées. Le plat de fête végétal le plus simple.",
+    "origine": "britannique",
+    "difficulte": "moyen",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 30,
+    "portions": 8,
+    "cout_par_portion_euros": 1.3,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@healthylivingjames",
+    "credit_source_url": "https://www.tiktok.com/@healthylivingjames/video/7176309903991115013",
+    "ingredients": [
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Champignons de Paris",
+        "rayon": "fruits_legumes",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Marrons cuits",
+        "rayon": "epicerie",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Sauce soja",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Moutarde",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "de Dijon"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "cube",
+        "precision": "émietté"
+      },
+      {
+        "nom": "Concentré de tomate",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Lentilles en conserve",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "boîte",
+        "precision": "égouttées"
+      },
+      {
+        "nom": "Romarin",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "branche"
+      },
+      {
+        "nom": "Thym frais",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "branche"
+      },
+      {
+        "nom": "Pâte feuilletée",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "rouleau",
+        "precision": "vérifie qu'elle est sans beurre pour la version vegan"
+      }
+    ],
+    "etapes": [
+      "Hache finement les champignons et les châtaignes et fais-les revenir quelques minutes dans l'huile d'olive avec la sauce soja.",
+      "Ajoute l'ail écrasé, la moutarde, le bouillon émietté, le concentré de tomate, les lentilles, le romarin et le thym hachés. Laisse cuire 5 minutes en remuant.",
+      "Laisse refroidir la farce 10 minutes, pendant que tu étales une pâte feuilletée sur une plaque.",
+      "Dépose la farce au centre en formant un long pavé, puis recouvre avec la deuxième pâte et appuie pour bien épouser la forme.",
+      "Coupe l'excédent tout autour et soude les bords avec une fourchette mouillée. Décore avec les chutes de pâte et badigeonne d'huile d'olive.",
+      "Fais cuire 20 minutes à 200 °C, jusqu'à ce que ce soit bien doré."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/wellington-lentilles-chataignes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "gratin-dauphinois",
+    "titre": "Gratin dauphinois",
+    "description": "Le vrai gratin dauphinois : des pommes de terre fondantes cuites dans un lait-crème parfumé à l'ail, au thym et à la muscade. L'accompagnement star des fêtes.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 75,
+    "portions": 6,
+    "cout_par_portion_euros": 0.9,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@gastronogeekofficiel",
+    "credit_source_url": "https://www.tiktok.com/@gastronogeekofficiel/video/7459431245953453334",
+    "ingredients": [
+      {
+        "nom": "Pommes de terre",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "kg",
+        "precision": "à chair ferme"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Thym frais",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "branche"
+      },
+      {
+        "nom": "Laurier",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Muscade",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée"
+      },
+      {
+        "nom": "Baies de genièvre",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "pièce",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 30,
+        "unite": "cl",
+        "precision": "entier"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 30,
+        "unite": "cl",
+        "precision": "entière"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 40,
+        "unite": "g"
+      }
+    ],
+    "etapes": [
+      "Verse le lait et la crème dans une grande casserole avec 3 gousses d'ail écrasées, le thym, le laurier, le genièvre, la muscade, du sel et du poivre.",
+      "Épluche les pommes de terre et coupe-les en fines rondelles (3 mm environ). Ne les rince pas : leur amidon va épaissir la sauce.",
+      "Plonge les rondelles dans le lait et laisse cuire 10 à 15 minutes à petit feu en remuant doucement.",
+      "Frotte un plat à gratin avec la dernière gousse d'ail coupée en deux, puis beurre-le.",
+      "Retire le thym et le laurier, verse les pommes de terre et leur crème dans le plat et parsème de petits morceaux de beurre.",
+      "Fais cuire environ 1 h à 160 °C, jusqu'à ce que le dessus soit doré et que la pointe d'un couteau s'enfonce sans résistance."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/gratin-dauphinois.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "cabillaud-creme-citron",
+    "titre": "Dos de cabillaud à la crème de citron",
+    "description": "Du cabillaud doré au beurre puis mijoté dans une sauce crémeuse au citron et à l'aneth. À servir avec du riz ou des pommes de terre.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 3.5,
+    "regimes": [
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@manelcook",
+    "credit_source_url": "https://www.tiktok.com/@manelcook/video/7358868994725530912",
+    "ingredients": [
+      {
+        "nom": "Dos de cabillaud",
+        "rayon": "surgeles",
+        "quantite": 4,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 30,
+        "unite": "g"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 3,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Maïzena",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Bouillon de légumes",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "cube",
+        "precision": "dilué dans un verre d'eau"
+      },
+      {
+        "nom": "Curcuma",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "un demi pour le jus, le reste en rondelles"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 40,
+        "unite": "cl",
+        "precision": "entière"
+      },
+      {
+        "nom": "Aneth",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte",
+        "precision": "petite"
+      }
+    ],
+    "etapes": [
+      "Farine légèrement les dos de cabillaud et fais-les dorer dans une poêle avec une bonne quantité de beurre. Retire-les.",
+      "Dans la même poêle, fais revenir l'ail haché, puis ajoute la maïzena et mélange.",
+      "Verse le bouillon, le jus d'un demi-citron, le curcuma, du sel et du poivre, et laisse mijoter quelques minutes.",
+      "Ajoute la crème et l'aneth ciselé, et laisse épaissir encore un peu.",
+      "Remets le cabillaud dans la sauce et laisse cuire 10 minutes à feu moyen. Décore avec des rondelles de citron."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/cabillaud-creme-citron.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "saumon-papillote-poireaux-carottes",
+    "titre": "Saumon en papillote, poireaux et carottes",
+    "description": "Des pavés de saumon cuits en papillote sur un lit de poireaux et de carottes, avec olives et citron. Léger, simple et élégant.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 25,
+    "portions": 4,
+    "cout_par_portion_euros": 3.2,
+    "regimes": [
+      "halal",
+      "casher",
+      "sans_gluten",
+      "leger"
+    ],
+    "credit_source": "@1jour.1assiette",
+    "credit_source_url": "https://www.tiktok.com/@harmonie.cuisine/video/7213413549044026630",
+    "ingredients": [
+      {
+        "nom": "Pavé de saumon",
+        "rayon": "surgeles",
+        "quantite": 4,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Poireau",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "gros"
+      },
+      {
+        "nom": "Carotte",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Olives noires",
+        "rayon": "epicerie",
+        "quantite": 15,
+        "unite": "pièce",
+        "precision": "ou vertes"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "en rondelles"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "c. à soupe",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Émince le poireau très finement et fais-le revenir dans une poêle avec un filet d'huile.",
+      "Coupe les carottes en fins bâtonnets et ajoute-les au poireau. Sale, poivre, ajoute un peu d'eau, couvre et laisse cuire 10 minutes.",
+      "Répartis ces légumes dans 4 papillotes (papier cuisson ou silicone).",
+      "Pose un pavé de saumon sur chaque lit de légumes, ajoute quelques olives, une rondelle de citron et un peu de crème si tu veux. Sale et poivre.",
+      "Ferme les papillotes et fais cuire 15 minutes environ à 200 °C."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/saumon-papillote-poireaux-carottes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null,
+    "kcal_par_portion": 350,
+    "proteines_g": 27,
+    "glucides_g": 9,
+    "lipides_g": 22,
+    "macros_estimees": true
+  },
+  {
+    "slug": "saumon-gravlax-betterave",
+    "titre": "Saumon gravlax à la betterave",
+    "description": "Un saumon mariné 24 h dans le sel, le sucre et la betterave, qui prend une jolie couleur rose. Servi en fines tranches avec une crème au citron. À préparer la veille.",
+    "origine": "scandinave",
+    "difficulte": "moyen",
+    "temps_preparation_min": 25,
+    "temps_cuisson_min": 0,
+    "portions": 8,
+    "cout_par_portion_euros": 2.8,
+    "regimes": [
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@_toscanelucas",
+    "credit_source_url": "https://www.tiktok.com/@_toscanelucas/video/7304178162638851361",
+    "ingredients": [
+      {
+        "nom": "Filet de saumon",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "sans peau, environ 800 g, très frais"
+      },
+      {
+        "nom": "Betterave crue",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Aneth",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "botte"
+      },
+      {
+        "nom": "Citron vert",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Raifort",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Baies roses",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Gros sel",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 75,
+        "unite": "g"
+      },
+      {
+        "nom": "Crème fraîche épaisse",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Mascarpone",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Retire la peau du saumon si besoin.",
+      "Mélange la betterave râpée, les trois quarts de l'aneth haché, le zeste d'un citron vert et d'un citron jaune, le raifort, la moitié des baies roses, le gros sel et le sucre.",
+      "Recouvre entièrement le saumon de ce mélange, emballe-le serré dans du film alimentaire et laisse-le 24 h au frigo.",
+      "Pour la crème, mélange le mascarpone, la crème fraîche, le zeste du deuxième citron vert et du deuxième citron jaune, le jus d'un citron, le reste des baies roses et de l'aneth, du sel et du poivre.",
+      "Rince le saumon à l'eau froide pour enlever le sel, sèche-le, puis coupe-le en tranches très fines.",
+      "Sers les tranches avec la crème au citron. Comme le saumon reste cru, prends un poisson très frais ou déjà congelé, et évite pour les femmes enceintes."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/saumon-gravlax-betterave.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "veloute-chataignes",
+    "titre": "Velouté de châtaignes",
+    "description": "Un velouté doux et réconfortant aux châtaignes, relevé de noisettes grillées. L'entrée parfaite du repas de fête.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 35,
+    "portions": 4,
+    "cout_par_portion_euros": 1.6,
+    "regimes": [
+      "halal",
+      "sans_gluten"
+    ],
+    "credit_source": "@leo.bergine",
+    "credit_source_url": "https://www.tiktok.com/@leo.bergine/video/7441251552779652385",
+    "ingredients": [
+      {
+        "nom": "Marrons cuits",
+        "rayon": "epicerie",
+        "quantite": 400,
+        "unite": "g",
+        "precision": "en bocal ou en conserve"
+      },
+      {
+        "nom": "Échalote",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Oignon",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Huile d'olive",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 15,
+        "unite": "g"
+      },
+      {
+        "nom": "Laurier",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "feuille"
+      },
+      {
+        "nom": "Bouillon de volaille",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "cube"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 5,
+        "unite": "cl",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Noisettes",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "poignée",
+        "precision": "pour servir"
+      }
+    ],
+    "etapes": [
+      "Coupe grossièrement l'échalote, l'oignon et l'ail, puis fais-les suer dans l'huile et le beurre avec une pincée de sel.",
+      "Ajoute les châtaignes et le bouillon émietté et fais-les griller légèrement quelques minutes.",
+      "Couvre d'eau en dépassant un peu, ajoute le laurier et laisse cuire 30 minutes à feu moyen-doux, à couvert.",
+      "Retire le laurier et mixe, avec un peu de crème si tu veux plus de gourmandise. Rectifie le sel et le poivre.",
+      "Fais griller les noisettes à sec dans une poêle quelques minutes, concasse-les et parsème-les sur le velouté avec un filet d'huile d'olive."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/veloute-chataignes.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Bouillon de volaille",
+        "par": "Bouillon de légumes",
+        "regimes": [
+          "vegetarien",
+          "casher"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "verrines-saumon-fume-concombre",
+    "titre": "Verrines saumon fumé et concombre",
+    "description": "Des verrines fraîches qui alternent crème au concombre et à l'aneth et petits dés de saumon fumé. Une entrée de fête légère et rapide.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 0,
+    "portions": 4,
+    "cout_par_portion_euros": 1.5,
+    "regimes": [
+      "halal",
+      "casher",
+      "sans_gluten",
+      "leger"
+    ],
+    "credit_source": "@lachoufamily",
+    "credit_source_url": "https://www.tiktok.com/@lachoufamily/video/7314381899852565792",
+    "ingredients": [
+      {
+        "nom": "Concombre",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Saumon fumé",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "tranche",
+        "precision": "environ 100 g"
+      },
+      {
+        "nom": "Fromage blanc",
+        "rayon": "frais",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Aneth",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "ou de la ciboulette"
+      }
+    ],
+    "etapes": [
+      "Épluche le concombre et coupe-le en tout petits dés. Coupe le saumon fumé en petits morceaux.",
+      "Mélange le fromage blanc avec les dés de concombre, l'aneth, du sel et du poivre.",
+      "Mets cette crème dans une poche à douille ou un sac congélation coupé au bout, c'est plus pratique.",
+      "Dans chaque verrine, mets une couche de crème au concombre, tapote, ajoute du saumon, remets de la crème et termine par du saumon.",
+      "Garde au frais jusqu'au moment de servir."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/verrines-saumon-fume-concombre.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null,
+    "kcal_par_portion": 110,
+    "proteines_g": 10,
+    "glucides_g": 3,
+    "lipides_g": 6,
+    "macros_estimees": true
+  },
+  {
+    "slug": "sapin-feuillete-deux-pestos",
+    "titre": "Sapin feuilleté aux deux pestos",
+    "description": "Un sapin en pâte feuilletée à partager à l'apéro, garni de pesto vert et de pesto rouge, avec des branches torsadées. 100 % végétal.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 30,
+    "portions": 8,
+    "cout_par_portion_euros": 0.6,
+    "regimes": [
+      "vegetarien",
+      "vegan",
+      "halal",
+      "casher",
+      "sans_lactose"
+    ],
+    "credit_source": "@le.renard.et.les.raisins",
+    "credit_source_url": "https://www.tiktok.com/@le.renard.et.les.raisins/video/7308815209559330080",
+    "ingredients": [
+      {
+        "nom": "Pâte feuilletée",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "rouleau",
+        "precision": "rectangulaire, vegan (souvent les premiers prix)"
+      },
+      {
+        "nom": "Pesto",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pot",
+        "precision": "vert, vegan"
+      },
+      {
+        "nom": "Pesto rouge",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pot",
+        "precision": "vegan"
+      },
+      {
+        "nom": "Crème de soja",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Graines de sésame",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Déroule une pâte feuilletée sur une plaque. Étale du pesto vert sur la moitié gauche et du pesto rouge sur la moitié droite.",
+      "Pose la deuxième pâte par-dessus, retire le papier cuisson du dessus et découpe une grande forme de sapin.",
+      "En laissant le tronc central et la pointe intacts, coupe des bandes d'environ 2 cm de chaque côté, puis torsade chaque bande sur elle-même.",
+      "Préchauffe le four à 180 °C. Mélange la crème de soja et l'huile, et badigeonne le sapin avec cette dorure.",
+      "Parsème de sésame et fais cuire 25 à 30 minutes en surveillant. Laisse tiédir 10 minutes avant de partager."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/sapin-feuillete-deux-pestos.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "toasts-crevettes-caramelisees",
+    "titre": "Toasts crevettes caramélisées et fromage aux herbes",
+    "description": "De petites bouchées d'apéritif façon religieuses : pain de mie doré, crème au fromage ail et fines herbes, crevettes caramélisées au soja.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 15,
+    "portions": 4,
+    "cout_par_portion_euros": 1.8,
+    "regimes": [
+      "halal"
+    ],
+    "credit_source": "@charlie.ma.vie",
+    "credit_source_url": "https://www.tiktok.com/@charlie.ma.vie/video/7441604653466373409",
+    "ingredients": [
+      {
+        "nom": "Pain de mie",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "tranche"
+      },
+      {
+        "nom": "Crevettes cuites",
+        "rayon": "surgeles",
+        "quantite": 100,
+        "unite": "g",
+        "precision": "décortiquées"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 10,
+        "unite": "g"
+      },
+      {
+        "nom": "Sauce soja sucrée",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Fromage ail et fines herbes",
+        "rayon": "frais",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "type Boursin"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "cl"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      }
+    ],
+    "etapes": [
+      "Découpe des ronds de tailles différentes dans le pain de mie avec des emporte-pièces ou un verre.",
+      "Fais-les dorer des deux côtés dans une poêle avec un peu d'huile, une dizaine de minutes en tout.",
+      "Dans la même poêle, fais caraméliser les crevettes 5 minutes avec le beurre et la sauce soja sucrée.",
+      "Mélange le fromage avec la crème jusqu'à ce que ce soit lisse.",
+      "Monte les bouchées : un grand rond, un peu de crème, un petit rond, encore de la crème, et une crevette sur le dessus. Elles se gardent quelques heures au frais."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/toasts-crevettes-caramelisees.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "pernil-epaule-porc-rotie",
+    "titre": "Pernil (épaule de porc rôtie)",
+    "description": "L'épaule de porc rôtie de Porto Rico, marinée à l'ail et aux épices, à la viande fondante et à la peau croustillante. Les quantités de la marinade sont estimées.",
+    "origine": "portoricaine",
+    "difficulte": "moyen",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 300,
+    "portions": 10,
+    "cout_par_portion_euros": 2.0,
+    "regimes": [
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@themoodyfoody",
+    "credit_source_url": "https://www.tiktok.com/@themoodyfoody/video/7310366017169984811",
+    "ingredients": [
+      {
+        "nom": "Épaule de porc",
+        "rayon": "boucherie",
+        "quantite": 3,
+        "unite": "kg",
+        "precision": "avec la couenne"
+      },
+      {
+        "nom": "Vinaigre blanc",
+        "rayon": "epicerie",
+        "quantite": 10,
+        "unite": "cl",
+        "precision": "pour rincer"
+      },
+      {
+        "nom": "Ail",
+        "rayon": "fruits_legumes",
+        "quantite": 12,
+        "unite": "gousse"
+      },
+      {
+        "nom": "Huile de tournesol",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Sofrito",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à soupe",
+        "precision": "ou un mélange mixé de poivron, oignon et coriandre"
+      },
+      {
+        "nom": "Origan séché",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Cumin",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Paprika",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Poivre noir",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      }
+    ],
+    "etapes": [
+      "Rince la viande au vinaigre puis à l'eau claire, et sèche-la.",
+      "Avec un couteau bien aiguisé, décolle doucement la peau en la laissant attachée d'un côté, puis fais 6 à 8 trous profonds dans la viande, dessus et dessous.",
+      "Écrase l'ail et mélange-le avec l'huile, le sofrito, l'origan, le cumin, le paprika, le poivre et 2 cuillères à café de sel.",
+      "Fais pénétrer la marinade dans les trous, sous la peau et tout autour, sans oublier le dessous. Laisse mariner une nuit au frigo.",
+      "Fais rôtir à couvert environ 4 à 5 h à 160 °C, jusqu'à ce que la viande se détache à la fourchette.",
+      "Découvre et passe 20 à 30 minutes à 220 °C pour que la peau devienne bien croustillante. Laisse reposer avant de découper."
+    ],
+    "type_repas": "plat",
+    "image_url": "/recettes/pernil-epaule-porc-rotie.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null,
+    "substitutions": [
+      {
+        "remplace": "Épaule de porc",
+        "par": "Épaule d'agneau",
+        "regimes": [
+          "halal",
+          "casher"
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "buche-tiramisu-sans-cuisson",
+    "titre": "Bûche façon tiramisu sans cuisson",
+    "description": "Une bûche de Noël sans four : biscuits imbibés de café roulés avec une chantilly au mascarpone, cacao et framboises sur le dessus.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 0,
+    "portions": 8,
+    "cout_par_portion_euros": 1.2,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@habiba_cooks",
+    "credit_source_url": "https://www.tiktok.com/@habiba_cooks/video/7178922216380173573",
+    "ingredients": [
+      {
+        "nom": "Biscuits à la cuillère",
+        "rayon": "epicerie",
+        "quantite": 24,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Café",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "verre",
+        "precision": "froid"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "cl",
+        "precision": "entière, au moins 30 % de matière grasse, bien froide"
+      },
+      {
+        "nom": "Mascarpone",
+        "rayon": "frais",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre glace",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Extrait de vanille",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Pâte à tartiner",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Framboises",
+        "rayon": "surgeles",
+        "quantite": 1,
+        "unite": "poignée"
+      },
+      {
+        "nom": "Cacao en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à soupe",
+        "precision": "non sucré"
+      },
+      {
+        "nom": "Menthe fraîche",
+        "rayon": "fruits_legumes",
+        "quantite": 4,
+        "unite": "feuille",
+        "precision": "pour décorer"
+      }
+    ],
+    "etapes": [
+      "Pose une grande feuille de film alimentaire sur le plan de travail.",
+      "Trempe rapidement les biscuits dans le café froid et aligne-les sur le film en rectangle, côté sucré vers le haut.",
+      "Fouette la crème, le mascarpone, le sucre glace et la vanille jusqu'à obtenir une chantilly ferme.",
+      "Étale une couche de pâte à tartiner puis une bonne partie de la chantilly sur les biscuits, en gardant un peu de crème pour le dessus.",
+      "Roule le tout bien serré à l'aide du film, comme une bûche, et laisse prendre au moins 4 h au frigo.",
+      "Retire le film, recouvre du reste de chantilly, saupoudre de cacao et décore de framboises et de menthe."
+    ],
+    "type_repas": "dessert",
+    "image_url": "/recettes/buche-tiramisu-sans-cuisson.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "buche-creme-marrons-poire",
+    "titre": "Bûche crème de marrons et poire",
+    "description": "Un biscuit roulé au cacao garni d'une crème mascarpone-marrons et de petits dés de poire. Moins sucrée qu'une bûche du commerce.",
+    "origine": "francaise",
+    "difficulte": "moyen",
+    "temps_preparation_min": 30,
+    "temps_cuisson_min": 12,
+    "portions": 8,
+    "cout_par_portion_euros": 0.9,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@guillauminetherond",
+    "credit_source_url": "https://www.tiktok.com/@guillauminetherond/video/7449421051701873942",
+    "ingredients": [
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 4,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 120,
+        "unite": "g"
+      },
+      {
+        "nom": "Cacao en poudre",
+        "rayon": "epicerie",
+        "quantite": 30,
+        "unite": "g",
+        "precision": "non sucré"
+      },
+      {
+        "nom": "Mascarpone",
+        "rayon": "frais",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Crème de marrons",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g"
+      },
+      {
+        "nom": "Poire",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Marrons cuits",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g",
+        "precision": "facultatif, en brisures"
+      }
+    ],
+    "etapes": [
+      "Sépare les blancs des jaunes. Monte les blancs en neige avec une pincée de sel.",
+      "Fouette les jaunes avec le sucre jusqu'à ce que le mélange blanchisse, puis incorpore délicatement les blancs.",
+      "Ajoute la farine et le cacao mélangés, toujours délicatement.",
+      "Étale la pâte en grand rectangle sur une plaque recouverte de papier cuisson et fais cuire 12 minutes à 180 °C.",
+      "À la sortie du four, retourne le biscuit sur un torchon humide, retire le papier et roule-le serré dans le torchon. Laisse refroidir.",
+      "Mélange le mascarpone, la crème de marrons, la poire en petits cubes et quelques brisures de marrons.",
+      "Déroule le biscuit, étale la crème, roule à nouveau et garde au frais dans du film jusqu'au moment de servir."
+    ],
+    "type_repas": "dessert",
+    "image_url": "/recettes/buche-creme-marrons-poire.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "truffes-chocolat",
+    "titre": "Truffes au chocolat",
+    "description": "Des truffes fondantes en 3 ingrédients, roulées dans le cacao. Parfaites à offrir, d'après une recette de Cyril Lignac.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 5,
+    "portions": 8,
+    "cout_par_portion_euros": 0.6,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@nourazcake",
+    "credit_source_url": "https://www.tiktok.com/@nourazcake/video/7580704861877177602",
+    "ingredients": [
+      {
+        "nom": "Chocolat noir",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 10,
+        "unite": "cl"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 20,
+        "unite": "g"
+      },
+      {
+        "nom": "Cacao en poudre",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe",
+        "precision": "non sucré, pour enrober"
+      }
+    ],
+    "etapes": [
+      "Casse le chocolat en petits morceaux et fais-le fondre au bain-marie.",
+      "Porte la crème à ébullition, puis verse-la en 3 fois sur le chocolat en mélangeant bien entre chaque ajout pour obtenir une ganache lisse et brillante.",
+      "Ajoute le beurre et mélange jusqu'à ce qu'il soit fondu.",
+      "Couvre de film et laisse durcir quelques heures au frigo.",
+      "Prélève des petites boules à la cuillère (de la taille d'une noix), roule-les rapidement entre tes mains puis dans le cacao. Ça donne environ 16 truffes."
+    ],
+    "type_repas": "dessert",
+    "image_url": "/recettes/truffes-chocolat.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "sables-de-noel",
+    "titre": "Sablés de Noël",
+    "description": "Une recette de famille de sablés tout simples : farine, beurre, sucre, et un peu de jaune d'œuf pour dorer. On les découpe en étoiles ou en sapins.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 20,
+    "temps_cuisson_min": 10,
+    "portions": 10,
+    "cout_par_portion_euros": 0.25,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@valinfood",
+    "credit_source_url": "https://www.tiktok.com/@valinfood/video/7308309574518410528",
+    "ingredients": [
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 150,
+        "unite": "g",
+        "precision": "à température ambiante"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 100,
+        "unite": "g"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "seulement le jaune, pour dorer"
+      }
+    ],
+    "etapes": [
+      "Dans un saladier, mélange la farine et le beurre mou, puis ajoute le sucre et un tout petit fond d'eau tiède : la pâte forme une boule.",
+      "Étale la pâte, pas trop finement pour avoir des sablés bien épais.",
+      "Découpe les sablés avec des emporte-pièces ou un verre et pose-les sur une plaque avec du papier cuisson.",
+      "Badigeonne-les de jaune d'œuf battu.",
+      "Fais cuire 10 minutes à 180 °C pour des sablés bien blancs, ou quelques minutes de plus si tu les aimes dorés. Ça en fait une vingtaine."
+    ],
+    "type_repas": "dessert",
+    "image_url": "/recettes/sables-de-noel.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "rochers-coco",
+    "titre": "Rochers coco",
+    "description": "Des rochers à la noix de coco moelleux dedans et dorés dehors, en 4 ingrédients. Parfaits pour utiliser les blancs d'œufs.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 15,
+    "portions": 6,
+    "cout_par_portion_euros": 0.4,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten",
+      "sans_lactose"
+    ],
+    "credit_source": "@clement_food",
+    "credit_source_url": "https://www.tiktok.com/@clement_food/video/7238632566335524122",
+    "ingredients": [
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 3,
+        "unite": "pièce",
+        "precision": "seulement les blancs"
+      },
+      {
+        "nom": "Noix de coco râpée",
+        "rayon": "epicerie",
+        "quantite": 150,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Sucre vanillé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "sachet",
+        "precision": "ou un peu de vanille"
+      }
+    ],
+    "etapes": [
+      "Sépare les blancs des jaunes (garde les jaunes pour une autre recette).",
+      "Mélange les blancs avec la noix de coco, le sucre et le sucre vanillé à la spatule.",
+      "Sur une plaque recouverte de papier cuisson, forme des petits tas avec les mains : en pyramide, en boule, comme tu veux.",
+      "Fais cuire 15 minutes à 170 °C et laisse refroidir avant de les décoller."
+    ],
+    "type_repas": "dessert",
+    "image_url": "/recettes/rochers-coco.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "cinnamon-rolls-orange",
+    "titre": "Cinnamon rolls de Noël à l'orange",
+    "description": "Des brioches roulées à la cannelle, parfumées à l'orange et à la fleur d'oranger, avec un glaçage au fromage frais. Parfaites pour le matin de Noël.",
+    "origine": "americaine",
+    "difficulte": "moyen",
+    "temps_preparation_min": 40,
+    "temps_cuisson_min": 25,
+    "portions": 12,
+    "cout_par_portion_euros": 0.45,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@les_recettes_de_joanna",
+    "credit_source_url": "https://www.tiktok.com/@partagesderecettes_/video/7305698259337547041",
+    "ingredients": [
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 530,
+        "unite": "g"
+      },
+      {
+        "nom": "Levure boulangère",
+        "rayon": "frais",
+        "quantite": 7,
+        "unite": "g",
+        "precision": "sèche instantanée"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 23,
+        "unite": "cl",
+        "precision": "tiède, + 2 c. à soupe froid pour le glaçage"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 205,
+        "unite": "g",
+        "precision": "mou : 75 g pour la pâte, 130 g pour la garniture"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "pièce",
+        "precision": "1 pour la pâte, 1 jaune pour dorer"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 40,
+        "unite": "g"
+      },
+      {
+        "nom": "Eau de fleur d'oranger",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Extrait d'amande amère",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Orange",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "pour le zeste, ou une clémentine"
+      },
+      {
+        "nom": "Vergeoise",
+        "rayon": "epicerie",
+        "quantite": 145,
+        "unite": "g",
+        "precision": "ou du sucre roux"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Fromage frais",
+        "rayon": "frais",
+        "quantite": 50,
+        "unite": "g",
+        "precision": "type Philadelphia"
+      },
+      {
+        "nom": "Sucre glace",
+        "rayon": "epicerie",
+        "quantite": 25,
+        "unite": "g"
+      }
+    ],
+    "etapes": [
+      "Dans un grand saladier, mets la farine, la levure et le sel sans qu'ils se touchent, puis le sucre, la fleur d'oranger, l'amande amère, le zeste, l'œuf et le lait tiède.",
+      "Pétris à la main ou au robot, ajoute 75 g de beurre mou et pétris environ 10 minutes, jusqu'à ce que la pâte ne colle plus.",
+      "Laisse pousser 1 h dans le four éteint et tiède.",
+      "Dégaze la pâte et étale-la en grand rectangle. Mélange 130 g de beurre mou, la vergeoise et la cannelle, et étale sur toute la surface.",
+      "Découpe des bandes de 4 à 5 cm, roule-les et pose-les dans un plat beurré. Couvre et laisse pousser encore 1 h à 1 h 30.",
+      "Dore au jaune d'œuf et fais cuire 20 à 25 minutes à 180 °C.",
+      "Mélange le fromage frais, le sucre glace et 2 cuillères à soupe de lait froid, et étale ce glaçage sur les brioches tièdes."
+    ],
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/cinnamon-rolls-orange.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "panettone-perdu",
+    "titre": "Panettone perdu",
+    "description": "Le pain perdu version fêtes, avec de belles tranches de panettone dorées au beurre, une boule de glace et un filet de caramel.",
+    "origine": "italienne",
+    "difficulte": "facile",
+    "temps_preparation_min": 5,
+    "temps_cuisson_min": 10,
+    "portions": 4,
+    "cout_par_portion_euros": 1.5,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@lesgourmandisesdeloubna",
+    "credit_source_url": "https://www.tiktok.com/@lesgourmandisesdeloubna/video/7315496748292656416",
+    "ingredients": [
+      {
+        "nom": "Panettone",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "tranche",
+        "precision": "épaisses"
+      },
+      {
+        "nom": "Œufs",
+        "rayon": "frais",
+        "quantite": 2,
+        "unite": "pièce"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 15,
+        "unite": "cl"
+      },
+      {
+        "nom": "Sucre vanillé",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "sachet"
+      },
+      {
+        "nom": "Orange",
+        "rayon": "fruits_legumes",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "pour le zeste"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 15,
+        "unite": "g"
+      },
+      {
+        "nom": "Glace à la vanille",
+        "rayon": "surgeles",
+        "quantite": 4,
+        "unite": "boule",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Caramel au beurre salé",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à soupe",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Amandes concassées",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "poignée"
+      }
+    ],
+    "etapes": [
+      "Bats les œufs avec le lait, le sucre vanillé et le zeste d'orange.",
+      "Trempe généreusement les tranches de panettone dans ce mélange, des deux côtés.",
+      "Fais chauffer une noix de beurre dans une poêle et fais dorer les tranches de chaque côté.",
+      "Sers chaud avec une boule de glace, un filet de caramel et quelques amandes concassées."
+    ],
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/panettone-perdu.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "pain-epices-air-fryer",
+    "titre": "Pain d'épices au air fryer",
+    "description": "Un pain d'épices moelleux au miel et à l'orange, sans œufs, cuit au air fryer (ou au four). À trancher au petit-déjeuner ou au goûter.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 10,
+    "temps_cuisson_min": 45,
+    "portions": 8,
+    "cout_par_portion_euros": 0.5,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@lilymotivation13",
+    "credit_source_url": "https://www.tiktok.com/@lilymotivation13/video/7313586970721029408",
+    "ingredients": [
+      {
+        "nom": "Miel",
+        "rayon": "epicerie",
+        "quantite": 250,
+        "unite": "g",
+        "precision": "liquide"
+      },
+      {
+        "nom": "Sucre roux",
+        "rayon": "epicerie",
+        "quantite": 50,
+        "unite": "g"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 70,
+        "unite": "g",
+        "precision": "mou"
+      },
+      {
+        "nom": "Jus d'orange",
+        "rayon": "epicerie",
+        "quantite": 5,
+        "unite": "cl"
+      },
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 3,
+        "unite": "cl",
+        "precision": "entier"
+      },
+      {
+        "nom": "Farine",
+        "rayon": "epicerie",
+        "quantite": 200,
+        "unite": "g",
+        "precision": "ou 100 g de farine de seigle + 100 g de blé"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Quatre-épices",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Levure chimique",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "sachet"
+      }
+    ],
+    "etapes": [
+      "Mélange le miel, le sucre et le beurre mou jusqu'à ce que ce soit homogène, puis ajoute le jus d'orange et le lait.",
+      "Ajoute la farine, la cannelle, les quatre-épices et la levure, et mélange sans trop travailler la pâte.",
+      "Verse dans un moule à cake adapté à ton air fryer, beurré ou recouvert de papier cuisson.",
+      "Fais cuire 45 minutes à 170 °C au air fryer (ou environ 50 minutes à 160 °C au four). Vérifie avec la pointe d'un couteau, qui doit ressortir sèche, et prolonge de 10 minutes si besoin.",
+      "Laisse refroidir avant de démouler : il est encore meilleur le lendemain."
+    ],
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/pain-epices-air-fryer.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "chocolat-chaud-epice",
+    "titre": "Chocolat chaud épicé maison",
+    "description": "Un vrai chocolat chaud au chocolat noir, onctueux grâce à un peu de crème et parfumé à la cannelle, à la vanille et au gingembre.",
+    "origine": "francaise",
+    "difficulte": "facile",
+    "temps_preparation_min": 2,
+    "temps_cuisson_min": 8,
+    "portions": 2,
+    "cout_par_portion_euros": 0.6,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher",
+      "sans_gluten"
+    ],
+    "credit_source": "@clement_food",
+    "credit_source_url": "https://www.tiktok.com/@clement_food/video/7315081387583753505",
+    "ingredients": [
+      {
+        "nom": "Lait",
+        "rayon": "frais",
+        "quantite": 30,
+        "unite": "cl"
+      },
+      {
+        "nom": "Crème liquide",
+        "rayon": "frais",
+        "quantite": 5,
+        "unite": "cl"
+      },
+      {
+        "nom": "Cannelle en bâton",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pièce",
+        "precision": "ou une pincée en poudre"
+      },
+      {
+        "nom": "Extrait de vanille",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Gingembre en poudre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "pincée",
+        "precision": "facultatif"
+      },
+      {
+        "nom": "Chocolat noir",
+        "rayon": "epicerie",
+        "quantite": 35,
+        "unite": "g",
+        "precision": "pâtissier"
+      },
+      {
+        "nom": "Sucre",
+        "rayon": "epicerie",
+        "quantite": 1,
+        "unite": "c. à café",
+        "precision": "facultatif"
+      }
+    ],
+    "etapes": [
+      "Fais chauffer le lait et la crème dans une casserole avec la cannelle, la vanille et le gingembre.",
+      "Surveille pour que le lait ne déborde pas. Dès qu'il bout, baisse le feu.",
+      "Ajoute le chocolat en morceaux et remue jusqu'à ce qu'il soit fondu, avec un peu de sucre si tu veux.",
+      "Retire le bâton de cannelle et sers bien chaud."
+    ],
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/chocolat-chaud-epice.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
+  },
+  {
+    "slug": "cinnamon-rolls-poele",
+    "titre": "Cinnamon rolls à la poêle (sans four)",
+    "description": "Des roulés à la cannelle express avec une pâte à croissants du commerce, cuits à la poêle avec un couvercle. Idéal si tu n'as pas de four. Quantités estimées d'après la vidéo.",
+    "origine": "americaine",
+    "difficulte": "facile",
+    "temps_preparation_min": 15,
+    "temps_cuisson_min": 15,
+    "portions": 4,
+    "cout_par_portion_euros": 0.5,
+    "regimes": [
+      "vegetarien",
+      "halal",
+      "casher"
+    ],
+    "credit_source": "@willzer.foodz",
+    "credit_source_url": "https://www.tiktok.com/@willzer.foodz/video/7303951588299672864",
+    "ingredients": [
+      {
+        "nom": "Pâte à croissants",
+        "rayon": "frais",
+        "quantite": 1,
+        "unite": "rouleau"
+      },
+      {
+        "nom": "Beurre",
+        "rayon": "frais",
+        "quantite": 30,
+        "unite": "g",
+        "precision": "fondu, ou de la margarine"
+      },
+      {
+        "nom": "Sucre roux",
+        "rayon": "epicerie",
+        "quantite": 3,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Cannelle",
+        "rayon": "epicerie",
+        "quantite": 2,
+        "unite": "c. à café"
+      },
+      {
+        "nom": "Sucre glace",
+        "rayon": "epicerie",
+        "quantite": 4,
+        "unite": "c. à soupe"
+      },
+      {
+        "nom": "Citron",
+        "rayon": "fruits_legumes",
+        "quantite": 0.5,
+        "unite": "pièce",
+        "precision": "pour le jus du glaçage"
+      }
+    ],
+    "etapes": [
+      "Déroule la pâte et lisse les pointillés en appuyant avec les doigts.",
+      "Badigeonne de beurre fondu, puis saupoudre de sucre roux et de cannelle.",
+      "Roule la pâte sur elle-même et place-la 10 minutes au frigo pour qu'elle se coupe plus facilement.",
+      "Coupe des tranches d'environ 3 cm.",
+      "Mets un papier cuisson et un peu de beurre dans une poêle, pose les roulés, couvre et fais cuire à feu doux environ 12 à 15 minutes, en les retournant à mi-cuisson.",
+      "Mélange le sucre glace avec quelques gouttes de jus de citron et nappe les roulés encore tièdes."
+    ],
+    "type_repas": "petit_dejeuner",
+    "image_url": "/recettes/cinnamon-rolls-poele.jpg",
+    "image_credit": "Image d'illustration générée par IA",
+    "image_source_url": null
   }
 ]

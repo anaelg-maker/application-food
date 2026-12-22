@@ -55,7 +55,11 @@ export async function inscrire(_: EtatFormulaire, form: FormData): Promise<EtatF
 
   // Si Supabase demande de confirmer l'e-mail, il n'y a pas encore de session.
   if (!data.session) {
-    return { message: `C'est presque fini : clique sur le lien envoyé à ${email} pour activer ton compte.` };
+    return {
+      message: tt(
+        "C'est presque fini : clique sur le lien qu'on vient de t'envoyer par e-mail pour activer ton compte. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.",
+      ),
+    };
   }
   redirect("/bienvenue");
 }
@@ -97,7 +101,7 @@ export async function demanderNouveauMotDePasse(_: EtatFormulaire, form: FormDat
   });
   if (error?.message.includes("rate limit")) return { erreur: traduire(error.message) };
   return {
-    message: tt("Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Pense à regarder dans les spams."),
+    message: tt("Si un compte existe avec cet e-mail, tu vas recevoir un lien pour choisir un nouveau mot de passe. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois."),
   };
 }
 

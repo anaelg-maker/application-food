@@ -38,13 +38,17 @@ const REGLES: Record<Allergene, { mots: string[]; sauf?: string[] }> = {
   },
   crustaces: { mots: ["crevette", "crabe", "homard", "langoustine", "ecrevisse", "gambas"] },
   oeufs: { mots: ["oeuf", "mayonnaise"] },
-  poissons: { mots: ["saumon", "thon", "poisson", "cabillaud", "sardine", "anchois", "maquereau", "colin", "truite"] },
+  poissons: {
+    mots: ["saumon", "thon", "poisson", "cabillaud", "sardine", "anchois", "maquereau", "colin", "truite", "dashi",
+      "bonite", "nuoc mam", "sauce nem"],
+  },
   arachides: { mots: ["cacahuete", "arachide"] },
   soja: { mots: ["soja", "tofu", "edamame", "miso", "tempeh"], sauf: ["pousses de soja"] },
   lait: {
     mots: ["lait", "beurre", "creme", "fromage", "yaourt", "skyr", "mozzarella", "burrata", "feta", "parmesan",
       "pecorino", "cheddar", "ricotta", "mascarpone", "whey", "alfredo", "chocolat au lait", "muesli au chocolat"],
-    sauf: ["lait de coco", "beurre de cacahuete", "yaourt vegetal", "lait d'amande", "lait d'avoine", "lait de soja"],
+    sauf: ["lait de coco", "beurre de cacahuete", "yaourt vegetal", "lait d'amande", "lait d'avoine", "lait de soja",
+      "lait vegetal", "creme vegetale", "fromage vegetal", "beurre vegetal"],
   },
   fruits_a_coque: {
     mots: ["noix", "amande", "noisette", "pistache", "cajou", "pecan", "macadamia", "pignon", "pesto"],

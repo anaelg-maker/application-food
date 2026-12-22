@@ -1,22 +1,15 @@
 "use client";
 
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
-import { useTransition } from "react";
+import { useState, useTransition } from "react";
 import { DIFFICULTES, TYPES_REPAS, libelleCuisine } from "@/lib/libelles";
 import { useLangue, useT } from "@/i18n/client";
 import { IconeLoupe } from "./icones";
 
-const TEMPS = [15, 30, 45];
+type Choix = { valeur: string; libelle: string };
+type Categorie = { cle: string; titre: string; choix: Choix[] };
 
-function Puce({
-  actif,
-  onClick,
-  children,
-}: {
-  actif: boolean;
-  onClick: () => void;
-  children: React.ReactNode;
-}) {
+function Puce({ actif, onClick, children }: { actif: boolean; onClick: () => void; children: React.ReactNode }) {
   return (
     <button
       type="button"
@@ -31,17 +24,18 @@ function Puce({
   );
 }
 
-// Barre de recherche et filtres. Chaque choix met à jour l'adresse de la page,
-// ce qui permet de partager ou de garder une recherche.
+// Barre de recherche et filtres : un bouton par catégorie, qui s'ouvre sur ses choix.
+// Chaque choix met à jour l'adresse de la page, ce qui permet de partager ou de garder une recherche.
 export function Filtres({ origines, connecte }: { origines: string[]; connecte: boolean }) {
   const router = useRouter();
   const chemin = usePathname();
   const params = useSearchParams();
   const [enCours, demarrer] = useTransition();
+  const [ouvert, setOuvert] = useState<string | null>(null);
   const t = useT();
   const { langue } = useLangue();
 
-  // bascule = true pour les puces : un 2e appui enlève le filtre.
+  // Un 2e appui sur le choix déjà actif enlève le filtre.
   const changer = (cle: string, valeur: string | null, bascule = true) => {
     const suivants = new URLSearchParams(params);
     if (valeur === null || valeur === "" || (bascule && params.get(cle) === valeur)) suivants.delete(cle);
@@ -50,7 +44,36 @@ export function Filtres({ origines, connecte }: { origines: string[]; connecte: 
     demarrer(() => router.replace(requete ? `${chemin}?${requete}` : chemin, { scroll: false }));
   };
 
+  const categories: Categorie[] = [
+    {
+      cle: "repas",
+      titre: t("Repas"),
+      choix: Object.entries(TYPES_REPAS).map(([valeur, libelle]) => ({ valeur, libelle: t(libelle) })),
+    },
+    {
+      cle: "temps",
+      titre: t("Temps"),
+      choix: [
+        ...[15, 30, 45].map((n) => ({ valeur: String(n), libelle: t("{n} min max", { n }) })),
+        { valeur: "60plus", libelle: t("1 h et plus") },
+      ],
+    },
+    {
+      cle: "difficulte",
+      titre: t("Difficulté"),
+      choix: Object.entries(DIFFICULTES).map(([valeur, libelle]) => ({ valeur, libelle: t(libelle) })),
+    },
+    {
+      cle: "origine",
+      titre: t("Cuisine"),
+      choix: origines
+        .map((o) => ({ valeur: o, libelle: libelleCuisine(o, t, langue) }))
+        .sort((a, b) => a.libelle.localeCompare(b.libelle)),
+    },
+  ];
+
   const nbFiltres = ["repas", "temps", "difficulte", "origine", "favoris"].filter((c) => params.has(c)).length;
+  const categorieOuverte = categories.find((c) => c.cle === ouvert);
 
   return (
     <div className="flex flex-col gap-3" aria-busy={enCours}>
@@ -79,66 +102,90 @@ export function Filtres({ origines, connecte }: { origines: string[]; connecte: 
         />
       </form>
 
-      <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1" role="group" aria-label={t("Type de repas")}>
+      <div className="flex flex-wrap gap-2" role="group" aria-label={t("Filtres")}>
         {connecte && (
           <Puce actif={params.get("favoris") === "1"} onClick={() => changer("favoris", "1")}>
-            {t("♥ Mes favoris")}
+            {t("♥ Favoris")}
           </Puce>
         )}
-        {Object.entries(TYPES_REPAS).map(([cle, libelle]) => (
-          <Puce key={cle} actif={params.get("repas") === cle} onClick={() => changer("repas", cle)}>
-            {t(libelle)}
-          </Puce>
-        ))}
-      </div>
-
-      <div className="-mx-4 flex gap-2 overflow-x-auto px-4 pb-1">
-        {TEMPS.map((n) => (
-          <Puce key={n} actif={params.get("temps") === String(n)} onClick={() => changer("temps", String(n))}>
-            {t("{n} min max", { n })}
-          </Puce>
-        ))}
-        {Object.entries(DIFFICULTES).map(([cle, libelle]) => (
-          <Puce key={cle} actif={params.get("difficulte") === cle} onClick={() => changer("difficulte", cle)}>
-            {t(libelle)}
-          </Puce>
-        ))}
-        <label className="sr-only" htmlFor="origine">
-          {t("Origine de la cuisine")}
-        </label>
-        <select
-          id="origine"
-          value={params.get("origine") ?? ""}
-          onChange={(e) => changer("origine", e.target.value)}
-          className={`min-h-11 shrink-0 rounded-full border px-4 text-sm font-medium ${
-            params.has("origine") ? "border-sauge bg-sauge text-white" : "border-trait bg-carte"
-          }`}
-        >
-          <option value="">{t("Toutes les cuisines")}</option>
-          {origines.map((o) => (
-            <option key={o} value={o}>
-              {libelleCuisine(o, t, langue)}
-            </option>
-          ))}
-        </select>
+        {categories.map((c) => {
+          const actif = c.choix.find((x) => x.valeur === params.get(c.cle));
+          const estOuvert = ouvert === c.cle;
+          return (
+            <button
+              key={c.cle}
+              type="button"
+              aria-expanded={estOuvert}
+              aria-controls="filtres-choix"
+              onClick={() => setOuvert(estOuvert ? null : c.cle)}
+              className={`inline-flex min-h-11 shrink-0 items-center gap-1.5 rounded-full border px-4 text-sm font-medium transition ${
+                actif
+                  ? "border-sauge bg-sauge text-white"
+                  : estOuvert
+                    ? "border-encre bg-carte text-encre"
+                    : "border-trait bg-carte text-encre hover:border-sauge"
+              }`}
+            >
+              {actif ? actif.libelle : c.titre}
+              <span aria-hidden="true" className={`text-xs transition ${estOuvert ? "rotate-180" : ""}`}>
+                ▾
+              </span>
+            </button>
+          );
+        })}
+        {nbFiltres > 0 && (
+          <button
+            type="button"
+            onClick={() => {
+              setOuvert(null);
+              const q = params.get("q");
+              demarrer(() => router.replace(q ? `${chemin}?q=${encodeURIComponent(q)}` : chemin, { scroll: false }));
+            }}
+            className="min-h-11 shrink-0 rounded-full px-3 text-sm font-medium text-terracotta underline-offset-4 hover:underline"
+          >
+            {t("Tout effacer")}
+          </button>
+        )}
         {enCours && (
           <span role="status" className="inline-flex min-h-11 shrink-0 items-center px-2 text-sm text-gris">
             {t("Un instant…")}
           </span>
         )}
-        {nbFiltres > 0 && (
-          <button
-            type="button"
-            onClick={() => {
-              const q = params.get("q");
-              demarrer(() => router.replace(q ? `${chemin}?q=${encodeURIComponent(q)}` : chemin, { scroll: false }));
-            }}
-            className="min-h-11 shrink-0 rounded-full px-4 text-sm font-medium text-terracotta underline-offset-4 hover:underline"
-          >
-            {t("Tout effacer")}
-          </button>
-        )}
       </div>
+
+      {categorieOuverte && (
+        <div id="filtres-choix" className="flex flex-col gap-3 rounded-carte border border-trait bg-carte p-4 shadow-sm">
+          <div className="flex items-center justify-between">
+            <p className="font-titre font-extrabold">{categorieOuverte.titre}</p>
+            {params.has(categorieOuverte.cle) && (
+              <button
+                type="button"
+                onClick={() => {
+                  changer(categorieOuverte.cle, null);
+                  setOuvert(null);
+                }}
+                className="min-h-9 text-sm font-medium text-terracotta underline-offset-4 hover:underline"
+              >
+                {t("Enlever")}
+              </button>
+            )}
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {categorieOuverte.choix.map((x) => (
+              <Puce
+                key={x.valeur}
+                actif={params.get(categorieOuverte.cle) === x.valeur}
+                onClick={() => {
+                  changer(categorieOuverte.cle, x.valeur);
+                  setOuvert(null);
+                }}
+              >
+                {x.libelle}
+              </Puce>
+            ))}
+          </div>
+        </div>
+      )}
     </div>
   );
 }

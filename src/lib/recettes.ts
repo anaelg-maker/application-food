@@ -53,6 +53,7 @@ export type Filtres = {
   recherche?: string;
   typeRepas?: TypeRepas;
   tempsMax?: number;
+  tempsMin?: number;
   difficulte?: Difficulte;
   origine?: string;
   prixMax?: number;
@@ -169,6 +170,7 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
     }
     if (filtres.typeRepas && r.type_repas !== filtres.typeRepas) return false;
     if (filtres.tempsMax && r.temps_total_min > filtres.tempsMax) return false;
+    if (filtres.tempsMin && r.temps_total_min < filtres.tempsMin) return false;
     if (filtres.difficulte && r.difficulte !== filtres.difficulte) return false;
     if (filtres.origine && r.origine !== filtres.origine) return false;
     if (filtres.prixMax && r.cout_par_portion_euros > filtres.prixMax) return false;

@@ -42,7 +42,9 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
   const trouvees = await chercherRecettes({
     recherche: lire("q"),
     typeRepas: (lire("repas") ?? "") in TYPES_REPAS ? (lire("repas") as TypeRepas) : undefined,
-    tempsMax: nombreOuRien(lire("temps")),
+    // « 60plus » : 1 h et plus ; sinon un nombre de minutes maximum.
+    tempsMax: lire("temps") === "60plus" ? undefined : nombreOuRien(lire("temps")),
+    tempsMin: lire("temps") === "60plus" ? 60 : undefined,
     difficulte: difficulte && difficulte in DIFFICULTES ? (difficulte as Difficulte) : undefined,
     origine: lire("origine"),
     restrictions,

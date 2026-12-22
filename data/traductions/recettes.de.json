@@ -145,6 +145,31 @@
    "Gib die Spieße wieder hinein, wälze sie in der Sauce und serviere sie auf Reis mit Pfeffer und Sesam."
   ]
  },
+ "buche-creme-marrons-poire": {
+  "titre": "Bûche mit Maronencreme und Birne",
+  "description": "Ein Kakaorollenbiskuit gefüllt mit einer Mascarpone-Maronencreme und kleinen Birnenwürfeln. Weniger süß als eine gekaufte Bûche.",
+  "etapes": [
+   "Trenne die Eier. Schlage das Eiweiß mit einer Prise Salz steif.",
+   "Schlage das Eigelb mit dem Zucker schaumig weiß auf und hebe dann vorsichtig den Eischnee unter.",
+   "Gib das gemischte Mehl und Kakaopulver dazu, immer noch ganz vorsichtig.",
+   "Streiche den Teig als großes Rechteck auf ein mit Backpapier ausgelegtes Backblech und backe ihn 12 Minuten bei 180 °C.",
+   "Stürze den Biskuit direkt aus dem Ofen auf ein feuchtes Geschirrtuch, ziehe das Papier ab und rolle ihn fest im Tuch ein. Lass ihn abkühlen.",
+   "Verrühre Mascarpone, Maronencreme, kleine Birnenwürfel und ein paar Kastanienstücke.",
+   "Rolle den Biskuit auseinander, bestreiche ihn mit der Creme, rolle ihn wieder auf und stelle ihn bis zum Servieren in Frischhaltefolie kalt."
+  ]
+ },
+ "buche-tiramisu-sans-cuisson": {
+  "titre": "Tiramisu-Bûche ohne Backen",
+  "description": "Ein Weihnachtsbaumstamm ohne Backofen: in Kaffee getränkte Löffelbiskuits, gerollt mit einer Mascarpone-Schlagsahne, Kakao und Himbeeren obenauf.",
+  "etapes": [
+   "Lege ein großes Stück Frischhaltefolie auf die Arbeitsfläche.",
+   "Tauche die Biskuits kurz in den kalten Kaffee und ordne sie auf der Folie rechteckig an, mit der gezuckerten Seite nach oben.",
+   "Schlage Sahne, Mascarpone, Puderzucker und Vanille steif.",
+   "Bestreiche die Biskuits mit einer Schicht Brotaufstrich und dann mit einem Großteil der Schlagsahne, behalte etwas Sahne für die Oberseite zurück.",
+   "Rolle alles mithilfe der Folie fest zusammen wie eine Bûche und lasse sie mindestens 4 Std. im Kühlschrank fest werden.",
+   "Entferne die Folie, bestreiche die Bûche mit der restlichen Schlagsahne, bestreue sie mit Kakao und dekoriere sie mit Himbeeren und Minze."
+  ]
+ },
  "burrito-facon-chipotle": {
   "titre": "Burrito nach Chipotle-Art",
   "description": "Ein üppiger Burrito für zu Hause: Zupffleisch, Reis, Bohnen, Guacamole, Pico de Gallo und Käse.",
@@ -178,6 +203,17 @@
    "Gib Tomaten und Cashewnüsse hinzu und lasse es 15 Minuten köcheln. Gib dann Kreuzkümmel, Koriander sowie den Rest von Paprikapulver und Garam Masala hinzu.",
    "Mixe die Sauce mit der restlichen Butter und der Milch, bis sie cremig ist.",
    "Gib das Hähnchen zurück in die Sauce, lasse es einige Minuten köcheln und serviere es."
+  ]
+ },
+ "cabillaud-creme-citron": {
+  "titre": "Kabeljaufilet in Zitronen-Sahne-Sauce",
+  "description": "Kabeljau, in Butter angebraten und dann in einer cremigen Zitronen-Dill-Sauce geschmort. Servieren mit Reis oder Kartoffeln.",
+  "etapes": [
+   "Wende die Kabeljaufilets leicht in Mehl und bräune sie in einer Pfanne mit reichlich Butter an. Nimm sie heraus.",
+   "Brate in derselben Pfanne den gehackten Knoblauch an, gib dann die Speisestärke hinzu und verrühre alles.",
+   "Gieße die Brühe, den Saft einer halben Zitrone, Kurkuma, Salz und Pfeffer hinein und lasse es einige Minuten köcheln.",
+   "Gib die Sahne und den gehackten Dill hinzu und lasse die Sauce noch etwas eindicken.",
+   "Gib den Kabeljau zurück in die Sauce und lasse ihn 10 Minuten bei mittlerer Hitze garen. Garniere mit Zitronenscheiben."
   ]
  },
  "carbonara-lardons-volaille": {
@@ -277,6 +313,16 @@
    "Gib die Bohnen wenige Minuten vor Ende der Garzeit hinzu. Serviere das Chili mit Reis oder Nachos."
   ]
  },
+ "chocolat-chaud-epice": {
+  "titre": "Hausgemachte gewürzte heiße Schokolade",
+  "description": "Eine echte heiße Schokolade aus Zartbitterschokolade, cremig durch etwas Sahne und verfeinert mit Zimt, Vanille und Ingwer.",
+  "etapes": [
+   "Erhitze die Milch und die Sahne in einem Topf zusammen mit Zimt, Vanille und Ingwer.",
+   "Pass auf, dass die Milch nicht überkocht. Sobald sie kocht, reduziere die Hitze.",
+   "Gib die Schokoladenstücke hinzu und rühre, bis sie geschmolzen sind, nach Wunsch mit etwas Zucker.",
+   "Nimm die Zimtstange heraus und serviere die Schokolade heiß."
+  ]
+ },
  "chorba-beida": {
   "titre": "Chorba beida",
   "description": "Die weiße algerische Ramadan-Suppe mit Lamm, Hähnchen und Hackbällchen, gebunden mit Eigelb und Zitrone.",
@@ -330,6 +376,31 @@
    "Fülle den Teig in einen stabilen Spritzbeutel mit Sterntülle.",
    "Spritze Teigstränge direkt in das heiße Öl, frittiere sie goldbraun und lass sie gut abtropfen.",
    "Wälze sie in Zucker."
+  ]
+ },
+ "cinnamon-rolls-orange": {
+  "titre": "Weihnachts-Cinnamon-Rolls mit Orange",
+  "description": "Zimtschnecken mit Orangen- und Orangenblütennote sowie einer Frischkäse-Glasur. Perfekt für den Weihnachtsmorgen.",
+  "etapes": [
+   "Gib in eine große Schüssel Mehl, Hefe und Salz, ohne dass sie sich berühren, dann Zucker, Orangenblütenwasser, Bittermandelaroma, Orangenabrieb, Ei und lauwarme Milch.",
+   "Knete den Teig von Hand oder mit der Küchenmaschine, gib 75 g weiche Butter hinzu und knete etwa 10 Minuten weiter, bis der Teig nicht mehr klebt.",
+   "Lass den Teig 1 Std. im ausgeschalteten, leicht warmen Ofen gehen.",
+   "Drücke den Teig flach und rolle ihn zu einem großen Rechteck aus. Verrühre 130 g weiche Butter, braunen Zucker und Zimt und streiche die Masse auf die gesamte Fläche.",
+   "Schneide 4 bis 5 cm breite Streifen ab, rolle sie auf und lege sie in eine gefettete Auflaufform. Decke sie ab und lass sie nochmals 1 Std. bis 1 Std. 30 Min. gehen.",
+   "Bestreiche sie mit Eigelb und backe sie 20 bis 25 Minuten bei 180 °C.",
+   "Verrühre Frischkäse, Puderzucker und 2 Esslöffel kalte Milch und streiche diese Glasur auf die lauwarmen Schnecken."
+  ]
+ },
+ "cinnamon-rolls-poele": {
+  "titre": "Cinnamon Rolls aus der Pfanne (ohne Backofen)",
+  "description": "Express-Zimtschnecken mit gekauftem Croissantteig, in der Pfanne mit Deckel gebacken. Ideal, wenn du keinen Backofen hast. Geschätzte Mengen laut Video.",
+  "etapes": [
+   "Rolle den Teig aus und drücke die Perforationen mit den Fingern glatt.",
+   "Bestreiche ihn mit geschmolzener Butter und bestreue ihn anschließend mit braunem Zucker und Zimt.",
+   "Rolle den Teig auf und lege ihn für 10 Minuten in den Kühlschrank, damit er sich leichter schneiden lässt.",
+   "Schneide etwa 3 cm dicke Scheiben ab.",
+   "Lege ein Stück Backpapier und etwas Butter in eine Pfanne, gib die Schnecken hinein, decke sie ab und lasse sie bei schwacher Hitze etwa 12 bis 15 Minuten garen. Wende sie nach der Hälfte der Zeit.",
+   "Verrühre den Puderzucker mit ein paar Tropfen Zitronensaft und bestreiche die noch warmen Schnecken damit."
   ]
  },
  "citronnade-algerienne": {
@@ -471,6 +542,30 @@
    "Bedecke sie mit dem gerösteten Brot, dann mit der Soße und schließe mit dem Paprikaöl ab."
   ]
  },
+ "filet-mignon-croute-feuilletee": {
+  "titre": "Schweinefilet im Blätterteig mit Pilzen",
+  "description": "Ein angebratenes Schweinefilet, umhüllt von Senf, Zwiebeln und Pilzen, eingewickelt in knusprigen Blätterteig. Ein garantierter Hingucker auf der Weihnachtstafel.",
+  "etapes": [
+   "Entferne Fett und Sehnen vom Schweinefilet und bräune es von allen Seiten in Sonnenblumenöl an. Lasse es abkühlen.",
+   "Schneide die Zwiebel und die Pilze in Scheiben, brate sie ein paar Minuten in Olivenöl an, salze und pfeffere sie und lasse sie abkühlen.",
+   "Rolle den Teig aus. Gib die Hälfte der Pilze in die Mitte, lege das Filet darauf und bestreiche es mit Senf.",
+   "Bedecke es mit den restlichen Pilzen, streue Comté darüber und verschließe den Teig eng um das Fleisch.",
+   "Bestreiche ihn mit verquirltem Eigelb und backe ihn 30 bis 35 Minuten bei 180 °C.",
+   "Für die Sauce gieße 10 cl Wasser und die Kalbsfond-Basis in die Bratpfanne des Fleisches und lasse sie einige Minuten einkochen, während du den Bratensatz losschabst."
+  ]
+ },
+ "filet-mignon-porc-moutarde": {
+  "titre": "Schweinefilet in Senfsauce",
+  "description": "Ein zartes Schweinefilet, mit Zwiebeln geschmort und mit einer Senf-Sahne-Sauce überzogen. Einfach und chic für Gäste, nach einem Rezept von Cyril Lignac.",
+  "etapes": [
+   "Salze und pfeffere das Schweinefilet von beiden Seiten. Schneide die Zwiebel in Streifen.",
+   "Erhitze das Öl in einem Bräter bei hoher Hitze und brate die Zwiebel unter Rühren an.",
+   "Gib das Fleisch hinzu und bräune es von allen Seiten bei schwacher Hitze.",
+   "Gieße etwas Wasser hinzu, decke ab und lasse es 10 Minuten pro Seite garen.",
+   "Nimm das Fleisch heraus. Gib Senf und Sahne zu den Zwiebeln und verrühre alles.",
+   "Schneide das Filet in Scheiben, gib sie zurück in die Sauce, um sie gut zu umhüllen, und serviere sie mit Bratkartoffeln oder Reis."
+  ]
+ },
  "fondant-patate-douce-chocolat": {
   "titre": "Süßkartoffel-Schokoladen-Fondant",
   "description": "Ein Kuchen ohne Mehl und Eier – nur pürierte Süßkartoffel und Zartbitterschokolade, die im Kühlschrank fest werden.",
@@ -512,6 +607,18 @@
    "Nimm die Form heraus und gib die Gnocchi, die Tomatensauce und gezupften Basilikum hinzu.",
    "Verteile das Pesto in kleinen Klecksen darauf und bestreue alles mit Mozzarella.",
    "Gib es für 15 Minuten zurück in den Ofen, bis es schön überbacken ist."
+  ]
+ },
+ "gratin-dauphinois": {
+  "titre": "Gratin dauphinois",
+  "description": "Das echte Gratin dauphinois: zartschmelzende Kartoffeln, gegart in einer mit Knoblauch, Thymian und Muskat aromatisierten Milch-Sahne-Mischung. Die Star-Beilage für die Feiertage.",
+  "etapes": [
+   "Gieße die Milch und die Sahne in einen großen Topf mit 3 zerdrückten Knoblauchzehen, Thymian, Lorbeer, Wacholder, Muskat, Salz und Pfeffer.",
+   "Schäle die Kartoffeln und schneide sie in feine Scheiben (ca. 3 mm). Wasche sie nicht: Ihre Stärke wird die Sauce andicken.",
+   "Gib die Scheiben in die Milch und lasse sie 10 bis 15 Minuten bei schwacher Hitze unter sanftem Rühren köcheln.",
+   "Reibe eine Auflaufform mit der letzten, halbierten Knoblauchzehe aus und fette sie dann mit Butter ein.",
+   "Entferne Thymian und Lorbeerblatt, gieße die Kartoffeln und ihre Sahne in die Form und bestreue sie mit kleinen Butterflocken.",
+   "Backe das Gratin ca. 1 Std. bei 160 °C, bis die Oberseite goldbraun ist und die Spitze eines Messers ohne Widerstand hineingleitet."
   ]
  },
  "gratin-pates-courgettes-feta": {
@@ -865,6 +972,17 @@
    "Serviere mit Frühlingszwiebel, Sojasprossen, Erdnüssen und Limette."
   ]
  },
+ "pain-epices-air-fryer": {
+  "titre": "Gewürzbrot aus der Heißluftfritteuse",
+  "description": "Ein saftiges Gewürzbrot mit Honig und Orange, ohne Eier, zubereitet in der Heißluftfritteuse (oder im Ofen). Ideal zum Aufschneiden beim Frühstück oder Nachmittagstee.",
+  "etapes": [
+   "Verrühre Honig, Zucker und weiche Butter, bis eine gleichmäßige Masse entsteht, und gib dann Orangensaft und Milch hinzu.",
+   "Füge Mehl, Zimt, Lebkuchengewürz und Backpulver hinzu und verrühre alles, ohne den Teig zu lange zu bearbeiten.",
+   "Gieße den Teig in eine für deine Heißluftfritteuse passende Kastenform, die gefettet oder mit Backpapier ausgelegt ist.",
+   "Backe das Gewürzbrot 45 Minuten bei 170 °C in der Heißluftfritteuse (oder etwa 50 Minuten bei 160 °C im Ofen). Überprüfe es mit der Spitze eines Messers, die sauber herauskommen sollte, und verlängere bei Bedarf um 10 Minuten.",
+   "Lass es vor dem Stürzen abkühlen: Am nächsten Tag schmeckt es sogar noch besser."
+  ]
+ },
  "palak-paneer-express": {
   "titre": "Palak paneer express",
   "description": "Eine schnelle Version des indischen Spinatgerichts mit Vache qui rit anstelle von Paneer.",
@@ -895,6 +1013,16 @@
    "Garniere nach Wunsch mit Früchten, Schokolade oder Erdnussbutter."
   ]
  },
+ "panettone-perdu": {
+  "titre": "Panettone Armer Ritter",
+  "description": "Arme Ritter in der Festtagsversion: schöne Panettonescheiben, in Butter goldbraun gebraten, mit einer Kugel Eis und etwas Karamellsoße.",
+  "etapes": [
+   "Verquirle die Eier mit der Milch, dem Vanillezucker und dem Orangenabrieb.",
+   "Tauche die Panettonescheiben großzügig von beiden Seiten in diese Mischung.",
+   "Erhitze ein Stückchen Butter in einer Pfanne und brate die Scheiben von beiden Seiten goldbraun an.",
+   "Serviere sie warm mit einer Kugel Eis, etwas Karamellsoße und ein paar gehackten Mandeln."
+  ]
+ },
  "panna-cotta": {
   "titre": "Panna cotta",
   "description": "Die italienische Sahnecreme mit Gelatine – nach Wunsch mit Beeren, geschmolzener Schokolade oder einem Schuss Kaffee servieren.",
@@ -905,6 +1033,17 @@
    "Fülle die Masse in Gläser und lass sie mindestens 4 Stunden im Kühlschrank fest werden.",
    "Garniere sie vor dem Servieren mit geschnittenen Erdbeeren, gemischt mit etwas Zucker und Zitronensaft (oder mit geschmolzener Schokolade bzw. Kaffee).",
    "Gelatine ist tierischen Ursprungs (meist vom Schwein): Für eine vegetarische Variante kannst du Agar-Agar verwenden."
+  ]
+ },
+ "parmentier-canard-patate-douce": {
+  "titre": "Enten-Parmentier mit Süßkartoffeln",
+  "description": "Gezupftes Entenconfit mit Honig und Kreuzkümmel, zwischen zwei Schichten Süßkartoffelstampf, überbacken mit Semmelbröseln.",
+  "etapes": [
+   "Schäle die Süßkartoffeln, dämpfe sie und zerdrücke sie mit einer Gabel oder einem Kartoffelstampfer.",
+   "Öffne die Confit-Dosen, entferne das Fett (bewahre es in einem Glas auf) und zupfe das Fleisch ab, während du Haut und Knochen entfernst.",
+   "Erhitze in einer Pfanne 2 Teelöffel Entenfett, gib das Fleisch, den Honig, die Petersilie, den Kreuzkümmel, Salz und Pfeffer hinzu. Brate alles 5 Minuten bei mittlerer Hitze an.",
+   "Fette eine Auflaufform ein, verteile die Hälfte des Stampfs, gib das Fleisch darauf und bedecke es mit dem restlichen Süßkartoffelstampf.",
+   "Bestreue es mit Semmelbröseln und überbacke es 15 Minuten unter dem Ofengrill bei 220 °C."
   ]
  },
  "pasta-e-fagioli": {
@@ -975,6 +1114,18 @@
    "Nimm die Pfanne vom Herd, gib den Skyr hinzu und rühre, bis eine cremige Sauce entsteht."
   ]
  },
+ "pernil-epaule-porc-rotie": {
+  "titre": "Pernil (geschmorte Schweineschulter)",
+  "description": "Die geschmorte Schweineschulter aus Puerto Rico, mariniert mit Knoblauch und Gewürzen, mit zartschmelzendem Fleisch und knuspriger Schwarte. Die Mengen der Marinade sind geschätzt.",
+  "etapes": [
+   "Spüle das Fleisch mit Essig und dann mit klarem Wasser ab und tupfe es trocken.",
+   "Löse die Schwarte mit einem scharfen Messer vorsichtig ab, sodass sie an einer Seite verbunden bleibt, und stich dann oben und unten 6 bis 8 tiefe Löcher in das Fleisch.",
+   "Zerstampfe den Knoblauch und mische ihn mit dem Öl, dem Sofrito, Oregano, Kreuzkümmel, Paprikapulver, Pfeffer und 2 Teelöffeln Salz.",
+   "Massiere die Marinade in die Löcher, unter die Schwarte und überall ein, auch von unten. Lasse es eine Nacht im Kühlschrank marinieren.",
+   "Brate das Fleisch abgedeckt etwa 4 bis 5 Std. bei 160 °C, bis sich das Fleisch leicht mit der Gabel zerteilen lässt.",
+   "Decke es auf und röste es 20 bis 30 Minuten bei 220 °C, damit die Schwarte richtig knusprig wird. Vor dem Anschneiden ruhen lassen."
+  ]
+ },
  "pinsa-pesto-mortadelle-mozzarella": {
   "titre": "Pinsa mit Pesto, Mortadella und Mozzarella",
   "description": "Eine knusprige römische Pinsa belegt mit Pesto, schmelzendem Mozzarella und feinen Scheiben Mortadella.",
@@ -1026,6 +1177,18 @@
    "Gib Hähnchen, Zwiebel, Öl, Curry, Honig und Senf in eine Pfanne und brate alles 6 Minuten bei hoher Hitze unter Rühren an.",
    "Gib 8 cl kaltes Wasser und den Frischkäse dazu und lasse es 7 Minuten bei schwacher Hitze köcheln.",
    "Gieße die Sauce über die Nudeln. Gib nach Wunsch Gemüse deiner Wahl dazu."
+  ]
+ },
+ "poulet-roti-citron-ail-thym": {
+  "titre": "Zitronen-Knoblauch-Thymian-Hähnchen",
+  "description": "Ein saftiges ganzes Hähnchen, mit einer Zitrone-Knoblauch-Thymian-Butter bis unter die Haut bestrichen. Der große Klassiker für Festessen.",
+  "etapes": [
+   "Heize den Ofen auf 200 °C vor.",
+   "Mische in einer Schüssel die weiche Butter mit der Schale einer Zitrone, 3 geriebenen Knoblauchzehen, dem Saft einer halben Zitrone, Olivenöl, gezupftem Thymian, Salz und Pfeffer.",
+   "Verteile diese Butter auf dem gesamten Hähnchen und auch unter der Haut, indem du sie vorsichtig mit den Fingern ablöst.",
+   "Stecke eine halbe Zitrone, 2 Knoblauchzehen, eine Schalotte und ein paar Zweige Thymian in das Hähnchen.",
+   "Gib die restlichen Schalotten auf den Boden der Auflaufform, gieße ein Glas Wasser hinein und decke das Hähnchen mit einem Blatt Backpapier ab.",
+   "Brate es 1 Std. bei 200 °C, entferne dann das Papier und lasse es weitere 20 Minuten bräunen, während du es mit dem Bratensaft übergießt."
   ]
  },
  "poulet-tikka-masala": {
@@ -1119,6 +1282,16 @@
    "Serviere mit einem Spiegelei und Sesam."
   ]
  },
+ "rochers-coco": {
+  "titre": "Kokosmakronen",
+  "description": "Saftige Kokosmakronen, innen weich und außen goldbraun, aus 4 Zutaten. Perfekt, um Eiweiß zu verwerten.",
+  "etapes": [
+   "Trenne das Eiweiß vom Eigelb (hebe das Eigelb für ein anderes Rezept auf).",
+   "Verrühre das Eiweiß mit den Kokosraspeln, dem Zucker und dem Vanillezucker mit einem Teigspatel.",
+   "Forme auf einem mit Backpapier ausgelegten Backblech mit den Händen kleine Häufchen: als Pyramide, Kugel oder wie du magst.",
+   "Backe sie 15 Minuten bei 170 °C und lass sie abkühlen, bevor du sie vom Papier löst."
+  ]
+ },
  "rouleaux-printemps-crevettes-mangue": {
   "titre": "Sommerrollen mit Garnelen und Mango",
   "description": "Frische Rollen mit Rohkost, Garnelen und Mango, serviert mit einer Erdnuss-Soja-Limetten-Sauce.",
@@ -1129,6 +1302,17 @@
    "Lege auf die dir zugewandte Hälfte Salat, Rohkost, Mango und Glasnudeln. Lege auf die andere Hälfte die Minze und drei halbe Garnelen.",
    "Rolle das Blatt einmal fest auf, klappe die Seiten ein und rolle es zu Ende. Wiederhole das für die restlichen Rollen.",
    "Verrühre die Zutaten für die Sauce und serviere sie zu den Rollen."
+  ]
+ },
+ "sables-de-noel": {
+  "titre": "Weihnachtsplätzchen",
+  "description": "Ein Familienrezept für ganz einfache Plätzchen: Mehl, Butter, Zucker und etwas Eigelb zum Bestreichen. Wir stechen sie als Sterne oder Tannenbäume aus.",
+  "etapes": [
+   "Mische in einer Schüssel Mehl und weiche Butter, gib dann den Zucker und einen ganz kleinen Schluck lauwarmes Wasser hinzu, bis der Teig eine Kugel bildet.",
+   "Rolle den Teig aus, nicht zu dünn, damit die Plätzchen schön dick werden.",
+   "Stich die Plätzchen mit Ausstechern oder einem Glas aus und lege sie auf ein Backblech mit Backpapier.",
+   "Bestreiche sie mit verquirltem Eigelb.",
+   "Backe sie 10 Minuten bei 180 °C für eher helle Plätzchen, oder ein paar Minuten länger, wenn du sie goldbraun magst. Das ergibt etwa 20 Stück."
   ]
  },
  "salade-pates-grecque-proteinee": {
@@ -1150,6 +1334,40 @@
    "Schneide die Tomaten, die Gurke, die Paprika und die Zwiebel.",
    "Püriere die Kräuter, den geriebenen Knoblauch, den Joghurt, das Öl, den Limettensaft, Salz und Pfeffer zu einer grünen Creme.",
    "Mische die Nudeln, das Gemüse, die Kichererbsen und die Sauce. Hält sich mehrere Tage im Kühlschrank."
+  ]
+ },
+ "sapin-feuillete-deux-pestos": {
+  "titre": "Blätterteig-Tannenbaum mit zwei Pestos",
+  "description": "Ein Tannenbaum aus Blätterteig zum Teilen beim Aperitif, gefüllt mit grünem und rotem Pesto und gedrehten Ästen. 100 % pflanzlich.",
+  "etapes": [
+   "Rolle einen Blätterteig auf einem Backblech aus. Streiche grünes Pesto auf die linke Hälfte und rotes Pesto auf die rechte Hälfte.",
+   "Lege den zweiten Teig darüber, entferne das obere Backpapier und schneide eine große Tannenbaumform aus.",
+   "Lasse den mittleren Stamm und die Spitze intakt, schneide auf beiden Seiten etwa 2 cm breite Streifen ein und drehe jeden Streifen in sich spiralenförmig ein.",
+   "Heize den Backofen auf 180 °C vor. Mische Sojasahne und Öl und bestreiche den Tannenbaum mit dieser Glasur.",
+   "Bestreue ihn mit Sesam und backe ihn 25 bis 30 Minuten unter Beobachtung. Vor dem Teilen 10 Minuten abkühlen lassen."
+  ]
+ },
+ "saumon-gravlax-betterave": {
+  "titre": "Lachs-Gravlax mit Roter Bete",
+  "description": "Ein 24 Stunden in Salz, Zucker und Roter Bete marinierter Lachs, der eine hübsche rosa Farbe annimmt. In feinen Scheiben mit einer Zitronencreme serviert. Am Vortag zubereiten.",
+  "etapes": [
+   "Entferne bei Bedarf die Haut vom Lachs.",
+   "Mische die geriebene Rote Bete, drei Viertel des gehackten Dills, die Schale einer Bio-Limette und einer Bio-Zitrone, den Meerrettich, die Hälfte der rosa Beeren, das grobe Salz und den Zucker.",
+   "Bedecke den Lachs vollständig mit dieser Mischung, wickle ihn fest in Frischhaltefolie ein und lasse ihn 24 Std. im Kühlschrank ziehen.",
+   "Für die Creme mische Mascarpone, Crème fraîche, die Schale der zweiten Limette und Zitrone, den Saft einer Zitrone, den Rest der rosa Beeren und des Dills, Salz und Pfeffer.",
+   "Spüle den Lachs mit kaltem Wasser ab, um das Salz zu entfernen, tupfe ihn trocken und schneide ihn in sehr feine Scheiben.",
+   "Serviere die Scheiben mit der Zitronencreme. Da der Lachs roh bleibt, verwende sehr frischen oder bereits eingefrorenen Fisch und verzichte darauf während der Schwangerschaft."
+  ]
+ },
+ "saumon-papillote-poireaux-carottes": {
+  "titre": "Lachs im Päckchen mit Porree und Karotten",
+  "description": "Lachsfilets im Päckchen gart auf einem Bett aus Porree und Karotten, mit Oliven und Zitrone. Leicht, einfach und elegant.",
+  "etapes": [
+   "Schneide den Porree sehr fein und brate ihn in einer Pfanne mit etwas Öl an.",
+   "Schneide die Karotten in feine Stifte und gib sie zum Porree. Salze, pfeffere, gib etwas Wasser dazu, decke ab und lasse alles 10 Minuten garen.",
+   "Verteile das Gemüse auf 4 Päckchen (Backpapier oder Silikon).",
+   "Lege ein Lachsfilet auf jedes Gemüsebett, gib einige Oliven, eine Zitronenscheibe und nach Wunsch etwas Sahne dazu. Salze und pfeffere.",
+   "Schließe die Päckchen und backe sie etwa 15 Minuten bei 200 °C."
   ]
  },
  "saumon-teriyaki": {
@@ -1271,6 +1489,17 @@
    "Die Eier bleiben roh: Verwende sehr frische Eier; für Schwangere nicht geeignet."
   ]
  },
+ "toasts-crevettes-caramelisees": {
+  "titre": "Toasts mit karamellisierten Garnelen und Kräuterfrischkäse",
+  "description": "Kleine Häppchen für den Aperitif nach Religieuse-Art: goldenes Toastbrot, Creme aus Knoblauch-Kräuter-Frischkäse und in Sojasauce karamellisierte Garnelen.",
+  "etapes": [
+   "Steche mit Ausstechern oder einem Glas unterschiedlich große Kreise aus dem Toastbrot aus.",
+   "Bräune sie von beiden Seiten in einer Pfanne mit etwas Öl, insgesamt etwa zehn Minuten.",
+   "Karamellisiere die Garnelen in derselben Pfanne 5 Minuten lang mit der Butter und der süßen Sojasauce.",
+   "Verrühre den Frischkäse mit der Sahne, bis eine glatte Masse entsteht.",
+   "Richte die Häppchen an: ein großer Kreis, etwas Creme, ein kleiner Kreis, wieder Creme und eine Garnele obendrauf. Sie halten sich einige Stunden im Kühlschrank."
+  ]
+ },
  "tofu-beurre-cacahuete": {
   "titre": "Tofu mit Erdnussbutter",
   "description": "Knusprige Tofuwürfel aus dem Ofen, umhüllt von einer köstlichen Kokos-Erdnuss-Sauce.",
@@ -1314,6 +1543,63 @@
    "Rühre um und stelle sie noch einmal für 8 Minuten hinein, bis sie weich sind.",
    "Verquirle die Eier mit Salz, gib die Kartoffeln dazu und verrühre alles.",
    "Erhitze den letzten Esslöffel Öl in einer 20-cm-Pfanne, gieße die Masse hinein und brate sie bei mittlerer Hitze; wende sie mit einem Teller und schließe das Garen ab."
+  ]
+ },
+ "truffes-chocolat": {
+  "titre": "Schokotrüffel",
+  "description": "Zartschmelzende Trüffel aus 3 Zutaten, in Kakao gewälzt. Perfekt zum Verschenken, nach einem Rezept von Cyril Lignac.",
+  "etapes": [
+   "Brich die Schokolade in kleine Stücke und schmelze sie im Wasserbad.",
+   "Bringe die Sahne zum Kochen und gieße sie in 3 Portionsschritten über die Schokolade. Rühre dazwischen gut um, um eine glatte und glänzende Ganache zu erhalten.",
+   "Gib die Butter hinzu und rühre, bis sie geschmolzen ist.",
+   "Decke die Schüssel mit Frischhaltefolie ab und lass die Masse einige Stunden im Kühlschrank fest werden.",
+   "Stich mit einem Löffel kleine Kugeln ab (in der Größe einer Walnuss), forme sie schnell zwischen deinen Händen und wälze sie in Kakaopulver. Das ergibt etwa 16 Trüffel."
+  ]
+ },
+ "veloute-chataignes": {
+  "titre": "Cremige Kastaniensuppe",
+  "description": "Eine sanfte und wärmende Kastaniensuppe, verfeinert mit gerösteten Haselnüssen. Die perfekte Vorspeise für das Festessen.",
+  "etapes": [
+   "Schneide Schalotte, Zwiebel und Knoblauch grob und schwitze sie in Öl und Butter mit einer Prise Salz an.",
+   "Gib die Kastanien und die zerbröselte Brühe hinzu und röste sie einige Minuten leicht an.",
+   "Bedecke alles knapp mit Wasser, gib das Lorbeerblatt dazu und lasse es abgedeckt 30 Minuten bei mittlerer bis schwacher Hitze köcheln.",
+   "Entferne das Lorbeerblatt und püriere die Suppe, nach Wunsch mit etwas Sahne für noch mehr Genuss. Schmecke mit Salz und Pfeffer ab.",
+   "Röste die Haselnüsse ohne Fett in einer Pfanne einige Minuten an, hacke sie grob und streue sie mit einem Schuss Olivenöl über die Suppe."
+  ]
+ },
+ "verrines-saumon-fume-concombre": {
+  "titre": "Lachs-Gurken-Gläschen",
+  "description": "Frische Gläschen, die Schichten aus Gurken-Dill-Creme und kleinen Räucherlachswürfeln abwechseln. Eine leichte und schnelle Festtagsvorspeise.",
+  "etapes": [
+   "Schäle die Gurke und schneide sie in sehr kleine Würfel. Schneide den Räucherlachs in kleine Stücke.",
+   "Verrühre den Quark mit den Gurkenwürfeln, dem Dill, Salz und Pfeffer.",
+   "Fülle diese Creme in einen Spritzbeutel oder einen abgeschnittenen Gefrierbeutel, das ist praktischer.",
+   "Gib in jedes Glas eine Schicht Gurkencreme, klopfe leicht, gib Lachs hinzu, wieder Creme und schließe mit Lachs ab.",
+   "Bis zum Servieren kalt stellen."
+  ]
+ },
+ "wellington-lentilles-chataignes": {
+  "titre": "Linsen-Kastanien-Wellington",
+  "description": "Eine Füllung aus Linsen, Pilzen und Maronen mit Kräutern, eingehüllt zwischen zwei Blätterteigen. Das einfachste pflanzliche Festtagsgericht.",
+  "etapes": [
+   "Hacke Pilze und Maronen fein und brate sie ein paar Minuten in Olivenöl mit der Sojasauce an.",
+   "Gib den gepressten Knoblauch, den Senf, die zerbröselte Brühe, das Tomatenmark, die Linsen sowie den gehackten Rosmarin und Thymian hinzu. Lasse alles 5 Minuten unter Rühren garen.",
+   "Lasse die Füllung 10 Minuten abkühlen, während du einen Blätterteig auf einem Backblech ausrollst.",
+   "Gib die Füllung in die Mitte und forme einen langen Riegel. Bedecke ihn mit dem zweiten Teig und drücke ihn gut an die Form an.",
+   "Schneide den Überschuss rundherum ab und verschließe die Ränder mit einer feuchten Gabel. Dekoriere mit den Teigresten und bestreiche alles mit Olivenöl.",
+   "Backe es 20 Minuten bei 200 °C, bis es schön goldbraun ist."
+  ]
+ },
+ "wellington-vegetal": {
+  "titre": "Pflanzliches Weihnachts-Wellington",
+  "description": "Ein veganer Braten aus Pilzen, Kichererbsen, Roter Bete und Nüssen im Blätterteigmantel. Preiswert, köstlich und 100 % pflanzlich.",
+  "etapes": [
+   "Hacke Pilze, Karotten, Sellerie, Zwiebel und Knoblauch fein und brate sie in der Pfanne an, bis das Wasser der Pilze verdampft ist.",
+   "Zerdrücke die Kichererbsen und reibe die Rote Bete. Mische sie mit dem Gemüse, den Nüssen, der Speisestärke, dem Tomatenmark, den Leinsamen, den Semmelbröseln, Kräutern, Paprikapulver, Salz und Pfeffer.",
+   "Lasse es abkühlen und forme aus dieser Masse eine große, feste Rolle.",
+   "Lege sie auf einen Blätterteig, verschließe den Teig und drücke die Ränder fest. Dekoriere mit Formen, die du aus dem zweiten Teig ausgestochen hast.",
+   "Verrühre geschmolzene Margarine, Sojamilch und Kurkuma und bestreiche den Teig damit.",
+   "Backe ihn 30 bis 40 Minuten bei 180 °C, bis der Teig schön goldbraun ist. Serviere dazu Röstkartoffeln und Erbsen."
   ]
  }
 }

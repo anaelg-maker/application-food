@@ -204,6 +204,14 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         </p>
       )}
 
+      {incompatibles.length === 0 && (restrictions.includes("halal") || restrictions.includes("casher")) && (
+        <p className="rounded-xl bg-creme-fonce/60 px-4 py-3 text-sm text-gris">
+          {restrictions.includes("casher")
+            ? t("Casher : prends la viande chez un boucher casher et des produits certifiés casher (fromage, bouillon, chocolat…).")
+            : t("Halal : prends la viande chez un boucher halal et des produits certifiés halal (bouillon, fromage, bonbons…).")}
+        </p>
+      )}
+
       {incompatibles.length > 0 && (
         <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm font-medium text-terracotta">
           {t("Attention : cette recette n'est pas {regimes}, comme indiqué dans ton profil.", {

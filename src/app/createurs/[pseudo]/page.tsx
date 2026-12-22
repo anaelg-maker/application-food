@@ -5,7 +5,8 @@ import { CarteRecette } from "@/components/carte-recette";
 import { PartagerLien } from "@/components/partager-lien";
 import { notesMoyennes } from "@/lib/avis";
 import { NOM_APPLI } from "@/lib/appli";
-import { recettesDuCreateur } from "@/lib/recettes";
+import { profilConnecte } from "@/lib/profil";
+import { chercherRecettes, recettesDuCreateur } from "@/lib/recettes";
 import { langueActuelle, traducteur } from "@/i18n/serveur";
 
 // Page d'un créateur : toutes les recettes inspirées de ses vidéos.
@@ -30,8 +31,21 @@ export async function generateMetadata({ params }: PageProps<"/createurs/[pseudo
 export default async function PageCreateur({ params }: PageProps<"/createurs/[pseudo]">) {
   const trouve = await recettesDuCreateur((await params).pseudo);
   if (!trouve) notFound();
-  const { createur, recettes } = trouve;
-  const [t, langue, moyennes] = await Promise.all([traducteur(), langueActuelle(), notesMoyennes()]);
+  const { createur } = trouve;
+  const [t, langue, moyennes, profil] = await Promise.all([traducteur(), langueActuelle(), notesMoyennes(), profilConnecte()]);
+  // Régime (halal, casher…), allergies et goûts du visiteur s'appliquent aussi ici.
+  const permises = profil
+    ? new Set(
+        (
+          await chercherRecettes({
+            restrictions: profil.regimes,
+            allergies: profil.allergies,
+            alimentsEvites: profil.aliments_evites,
+          })
+        ).map((r) => r.slug),
+      )
+    : null;
+  const recettes = permises ? trouve.recettes.filter((r) => permises.has(r.slug)) : trouve.recettes;
   const initiale = createur.pseudo.charAt(0).toUpperCase();
 
   return (

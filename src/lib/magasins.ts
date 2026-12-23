@@ -172,6 +172,44 @@ async function chercherCommunesNominatim(texte: string): Promise<Commune[]> {
   });
 }
 
+// Beaucoup de magasins n'ont pas d'adresse dans OpenStreetMap (Aldi, Biocoop…) : on la retrouve
+// à partir de leur position avec la Géoplateforme. Le numéro n'est gardé que si l'adresse trouvée est
+// tout près (moins de 60 m), sinon seulement la rue et la ville.
+async function adresseDe(lat: number, lon: number): Promise<string | null> {
+  const url = new URL("https://data.geopf.fr/geocodage/reverse");
+  url.searchParams.set("lat", String(lat));
+  url.searchParams.set("lon", String(lon));
+  url.searchParams.set("index", "address");
+  url.searchParams.set("limit", "1");
+  try {
+    const reponse = await fetch(url, { signal: AbortSignal.timeout(8000) });
+    if (!reponse.ok) return null;
+    const { features } = (await reponse.json()) as {
+      features: { properties: { housenumber?: string; street?: string; name?: string; postcode?: string; city?: string; distance?: number } }[];
+    };
+    const a = features[0]?.properties;
+    if (!a) return null;
+    const rueSeule = a.street ?? (a.housenumber ? null : a.name) ?? null;
+    const rue = a.housenumber && (a.distance ?? 999) < 60 ? [a.housenumber, a.street].filter(Boolean).join(" ") : rueSeule;
+    const ville = [a.postcode, a.city].filter(Boolean).join(" ");
+    return [rue, ville].filter(Boolean).join(", ") || null;
+  } catch {
+    return null;
+  }
+}
+
+// Complète les adresses manquantes (ou réduites à la ville), 8 demandes à la fois.
+export async function completerAdresses(magasins: MagasinTrouve[]): Promise<Map<string, string>> {
+  const aFaire = magasins.filter((m) => !m.adresse || !/\d|rue|avenue|boulevard|place|route|chemin|all[ée]e|quai|cours/i.test(m.adresse));
+  const trouvees = new Map<string, string>();
+  for (let i = 0; i < aFaire.length; i += 8) {
+    const lot = aFaire.slice(i, i + 8);
+    const adresses = await Promise.all(lot.map((m) => adresseDe(m.lat, m.lon)));
+    lot.forEach((m, k) => adresses[k] && trouvees.set(m.osm_id, adresses[k]!));
+  }
+  return trouvees;
+}
+
 // Code postal d'un point, pour le garder dans le profil à la place de la position exacte.
 export async function codePostalDe(lat: number, lon: number): Promise<string | null> {
   const url = new URL("https://data.geopf.fr/geocodage/reverse");

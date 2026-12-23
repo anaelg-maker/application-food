@@ -8,6 +8,7 @@ import {
   chercherBoucheries,
   chercherCommunes,
   chercherMagasins,
+  completerAdresses,
   codePostalDe,
   type Commune,
   type MagasinTrouve,
@@ -72,11 +73,21 @@ export function ChoixMagasin({
       if (regimeViande) {
         setBoucheries(null);
         chercherBoucheries(p.lat, p.lon, Math.max(km, 5), regimeViande)
-          .then((b) => setBoucheries(b.slice(0, 10)))
+          .then(async (b) => {
+            const liste = b.slice(0, 10);
+            setBoucheries(liste);
+            const adresses = await completerAdresses(liste);
+            if (adresses.size) setBoucheries((actuel) => actuel && actuel.map((m) => ({ ...m, adresse: adresses.get(m.osm_id) ?? m.adresse })));
+          })
           .catch(() => setBoucheries([]));
       }
       const liste = await chercherMagasins(p.lat, p.lon, km);
-      setMagasins(liste.slice(0, 60));
+      const affiches = liste.slice(0, 60);
+      setMagasins(affiches);
+      // Les adresses manquantes arrivent juste après, sans retarder la liste.
+      completerAdresses(affiches).then((adresses) => {
+        if (adresses.size) setMagasins((actuel) => actuel && actuel.map((m) => ({ ...m, adresse: adresses.get(m.osm_id) ?? m.adresse })));
+      });
     } catch {
       setErreur(t("La recherche de magasins n'a pas marché. Réessaie dans un instant."));
     } finally {

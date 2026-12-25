@@ -74,7 +74,7 @@ export default function PageReglement() {
       <section>
         <h2>Comment le gagnant est prévenu</h2>
         <p>
-          Par e-mail, à l&apos;adresse de son compte, depuis une adresse yummizy.com. Il a 14 jours pour répondre. Sans
+          Par e-mail, à l&apos;adresse de son compte. Il a 14 jours pour répondre. Sans
           réponse, un nouveau tirage a lieu. On ne demande jamais de carte bancaire, de mot de passe ni de paiement.
         </p>
       </section>

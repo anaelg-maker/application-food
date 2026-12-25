@@ -1,7 +1,7 @@
 -- Fichier généré par scripts/generer-seed.mjs : ne pas modifier à la main.
 -- Recettes de l'appli (data/recettes-exemple.json).
 
-delete from public.recettes where slug in ('pates-ail-huile-piment', 'tortilla-de-patatas', 'dal-lentilles-corail', 'riz-saute-aux-oeufs', 'borani-banjan', 'oyakodon', 'shakshuka', 'poulet-coco-curry-express', 'soupe-de-legumes-maison', 'chili-sin-carne');
+delete from public.recettes where slug in ('pates-ail-huile-piment', 'tortilla-de-patatas', 'dal-lentilles-corail', 'riz-saute-aux-oeufs', 'borani-banjan', 'oyakodon', 'shakshuka', 'poulet-coco-curry-express', 'soupe-de-legumes-maison', 'chili-sin-carne', 'curry-brocoli-pois-chiches');
 
 insert into public.ingredients (nom, rayon) values
   ('Blanc de poulet', 'boucherie'),
@@ -121,7 +121,6 @@ insert into public.ingredients (nom, rayon) values
   ('Bœuf émincé', 'boucherie'),
   ('Gochujang', 'epicerie'),
   ('Vinaigre de riz', 'epicerie'),
-  ('Brocoli', 'fruits_legumes'),
   ('Pois chiches en conserve', 'epicerie'),
   ('Pain pita', 'epicerie'),
   ('Yaourt végétal nature', 'frais'),
@@ -1416,60 +1415,6 @@ on conflict (recette_id, ingredient_id) do update set quantite = excluded.quanti
 insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
 select r.id, i.id, 1, 'c. à café', null, 14
 from public.recettes r, public.ingredients i where r.slug = 'bibimbap-cuiseur-riz' and i.nom = 'Vinaigre de riz'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-
-insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees, substitutions)
-values ('curry-brocoli-pois-chiches', 'Curry brocoli et pois chiches', 'Un curry végétarien au lait de coco prêt en 30 minutes, qui se garde très bien pour le lendemain.', 'indienne', 'facile', 10, 20, 3, 1.6, array['vegetarien', 'vegan', 'halal', 'casher', 'sans_gluten', 'sans_lactose']::text[], array['Fais revenir l''oignon émincé et l''ail dans l''huile.', 'Ajoute les épices et laisse-les griller une minute. Tu peux les remplacer par une cuillère de pâte de curry.', 'Ajoute les fleurettes de brocoli, les pois chiches et le lait de coco.', 'Laisse mijoter 20 minutes à feu doux, jusqu''à ce que le brocoli soit tendre.', 'Rectifie l''assaisonnement et sers avec un filet de citron vert et de la coriandre, avec du riz ou un naan.']::text[], '@thedailysaby', 'https://www.tiktok.com/@thedailysaby/video/7494554933627407638', '/recettes/curry-brocoli-pois-chiches.jpg', 'Image d''illustration générée par IA', null, 'plat', null, null, null, null, true, '[]'::jsonb)
-on conflict (slug) do update set titre = excluded.titre, description = excluded.description, origine = excluded.origine, difficulte = excluded.difficulte, temps_preparation_min = excluded.temps_preparation_min, temps_cuisson_min = excluded.temps_cuisson_min, portions = excluded.portions, cout_par_portion_euros = excluded.cout_par_portion_euros, regimes = excluded.regimes, etapes = excluded.etapes, credit_source = excluded.credit_source, credit_source_url = excluded.credit_source_url, image_url = excluded.image_url, image_credit = excluded.image_credit, image_source_url = excluded.image_source_url, type_repas = excluded.type_repas, kcal_par_portion = excluded.kcal_par_portion, proteines_g = excluded.proteines_g, glucides_g = excluded.glucides_g, lipides_g = excluded.lipides_g, macros_estimees = excluded.macros_estimees, substitutions = excluded.substitutions;
-
-delete from public.recette_ingredients where recette_id = (select id from public.recettes where slug = 'curry-brocoli-pois-chiches');
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'pièce', null, 0
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Brocoli'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'pièce', null, 1
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Oignon'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 2, 'gousse', null, 2
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Ail'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 250, 'g', 'égouttés', 3
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Pois chiches en conserve'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 40, 'cl', null, 4
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Lait de coco'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'c. à café', null, 5
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Paprika'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'c. à café', null, 6
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Curry en poudre'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'c. à café', null, 7
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Cumin'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'c. à café', 'ou curcuma', 8
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Garam masala'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'c. à soupe', null, 9
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Huile d''olive'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'pièce', 'facultatif', 10
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Citron vert'
-on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
-insert into public.recette_ingredients (recette_id, ingredient_id, quantite, unite, precision, ordre)
-select r.id, i.id, 1, 'poignée', 'facultatif', 11
-from public.recettes r, public.ingredients i where r.slug = 'curry-brocoli-pois-chiches' and i.nom = 'Coriandre fraîche'
 on conflict (recette_id, ingredient_id) do update set quantite = excluded.quantite, unite = excluded.unite, precision = excluded.precision, ordre = excluded.ordre;
 
 insert into public.recettes (slug, titre, description, origine, difficulte, temps_preparation_min, temps_cuisson_min, portions, cout_par_portion_euros, regimes, etapes, credit_source, credit_source_url, image_url, image_credit, image_source_url, type_repas, kcal_par_portion, proteines_g, glucides_g, lipides_g, macros_estimees, substitutions)

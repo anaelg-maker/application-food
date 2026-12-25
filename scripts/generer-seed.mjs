@@ -16,6 +16,8 @@ const tableau = (valeurs) =>
 const RECETTES_RETIREES = [
   "pates-ail-huile-piment", "tortilla-de-patatas", "dal-lentilles-corail", "riz-saute-aux-oeufs", "borani-banjan",
   "oyakodon", "shakshuka", "poulet-coco-curry-express", "soupe-de-legumes-maison", "chili-sin-carne",
+  // Retirée à la demande de la créatrice (25/12) : ne pas la remettre.
+  "curry-brocoli-pois-chiches",
 ];
 
 const lignes = [

@@ -8,6 +8,7 @@ import { revalidatePath } from "next/cache";
 import { LISTE_ALLERGENES, type Allergene } from "@/lib/allergenes";
 import { OBJECTIFS, ORIGINES, RESTRICTIONS, type Objectif, type Restriction } from "@/lib/libelles";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
+import { COOKIE_PUB, etiquetteValide } from "@/lib/pubs";
 import { creerClientServeur } from "@/lib/supabase/server";
 
 export type EtatFormulaire = { erreur?: string; message?: string };
@@ -35,18 +36,22 @@ export async function inscrire(_: EtatFormulaire, form: FormData): Promise<EtatF
   if (motDePasse.length < 8) return { erreur: "Le mot de passe doit faire au moins 8 caractères." };
 
   const origine = (await headers()).get("origin") ?? "";
+  // Venu d'une pub ? L'étiquette (ex. « fb-parents ») est gardée avec l'inscription, chez nous seulement.
+  const pot = await cookies();
+  const de = etiquetteValide(pot.get(COOKIE_PUB)?.value);
   const supabase = await creerClientServeur();
   const { data, error } = await supabase.auth.signUp({
     email,
     password: motDePasse,
     options: {
-      data: { prenom },
+      data: de ? { prenom, de } : { prenom },
       // Utilisé par le modèle d'e-mail par défaut. Le modèle conseillé dans le README
       // passe par /auth/confirm, qui marche aussi si on ouvre le lien dans un autre navigateur.
       emailRedirectTo: `${origine}/auth/callback?suite=${encodeURIComponent("/bienvenue")}`,
     },
   });
   if (error) return { erreur: traduire(error.message) };
+  if (de) pot.delete(COOKIE_PUB);
 
   // E-mail déjà utilisé : Supabase renvoie un faux compte sans identité, et n'envoie aucun mail.
   if (data.user && data.user.identities?.length === 0) {

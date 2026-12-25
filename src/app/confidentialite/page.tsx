@@ -59,7 +59,7 @@ export default async function PageConfidentialite() {
     <article className="mx-auto flex max-w-2xl flex-col gap-6 [&_h2]:font-titre [&_h2]:text-xl [&_h2]:font-extrabold [&_li]:ml-5 [&_li]:list-disc [&_p]:text-encre/90">
       <header>
         <h1 className="font-titre text-3xl font-extrabold">{t("Tes données et ta vie privée")}</h1>
-        <p className="mt-2 text-gris">{t("Dernière mise à jour : 21 décembre 2026")}</p>
+        <p className="mt-2 text-gris">{t("Dernière mise à jour : 25 décembre 2026")}</p>
       </header>
 
       <section className="flex flex-col gap-2">
@@ -88,6 +88,15 @@ export default async function PageConfidentialite() {
         <p>
           {t(
             "Toi seul. La base de données empêche les autres utilisateurs de lire ton profil. Tes données ne sont jamais envoyées à des publicitaires ni à des outils de statistiques.",
+          )}
+        </p>
+      </section>
+
+      <section className="flex flex-col gap-2">
+        <h2>{t("Si tu viens d'une de nos pubs")}</h2>
+        <p>
+          {t(
+            "Les liens de nos pubs portent une étiquette (par exemple « fb-parents »). On la garde dans un cookie le temps de ta visite, puis avec ton inscription, pour savoir quelle pub marche. On compte aussi les visites par étiquette et par jour, sans rien savoir de toi. Aucun outil de Meta, de TikTok ou d'un autre publicitaire n'est installé sur le site, et rien ne leur est envoyé.",
           )}
         </p>
       </section>

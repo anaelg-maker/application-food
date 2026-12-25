@@ -11,7 +11,7 @@ import { insecable } from "@/lib/typo";
 // Petit accueil en 3 écrans, montré une seule fois au premier lancement.
 const CLE = "yummizy-accueil-vu";
 // Pages où l'accueil gênerait (liens reçus par e-mail, pages légales).
-const PAGES_SANS_ACCUEIL = ["/auth", "/mot-de-passe", "/confidentialite", "/connexion", "/inscription", "/bienvenue"];
+const PAGES_SANS_ACCUEIL = ["/auth", "/mot-de-passe", "/confidentialite", "/reglement", "/connexion", "/inscription", "/bienvenue"];
 
 export function AccueilPremierLancement() {
   const t = useT();

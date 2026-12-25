@@ -36,7 +36,6 @@ export default function PageReglement() {
           <li>Toute personne de 18 ans ou plus qui habite en France.</li>
           <li>Il faut un compte Yummizy gratuit, encore ouvert au moment du tirage. Un seul compte par personne.</li>
           <li>Les comptes créés avant le jeu participent aussi.</li>
-          <li>L&apos;organisateur, sa famille proche et les comptes de test ne participent pas.</li>
         </ul>
       </section>
 
@@ -58,8 +57,8 @@ export default function PageReglement() {
         <h2>Quand a lieu le tirage</h2>
         <p>
           Le jeu commence le 25 décembre 2026. Il n&apos;a pas de date de fin fixée : il se termine quand Yummizy atteint
-          100 comptes, hors comptes de test. On l&apos;annonce alors sur TikTok et Instagram, et le tirage a lieu au hasard
-          dans les 7 jours qui suivent l&apos;annonce.
+          100 utilisateurs. On l&apos;annonce alors sur TikTok et Instagram, et le tirage a lieu au hasard dans les 7
+          jours qui suivent l&apos;annonce.
         </p>
       </section>
 

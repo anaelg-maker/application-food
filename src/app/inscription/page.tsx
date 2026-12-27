@@ -3,6 +3,7 @@ import { inscrire } from "@/app/compte/actions";
 import { AvertissementSupabase } from "@/components/avertissement-supabase";
 import { Champ, Formulaire } from "@/components/formulaire";
 import { titreTraduit, traducteur } from "@/i18n/serveur";
+import { BoutonGoogle } from "@/components/bouton-google";
 
 export const generateMetadata = titreTraduit("Créer un compte");
 
@@ -15,6 +16,7 @@ export default async function PageInscription() {
         <p className="mt-1 text-gris">{t("Gratuit, en 30 secondes. Tu choisiras ton régime et ton budget juste après.")}</p>
       </div>
       <AvertissementSupabase />
+      <BoutonGoogle suite="/bienvenue" />
       <Formulaire action={inscrire} boutonTexte="Créer mon compte">
         <Champ label="Prénom" name="prenom" autoComplete="given-name" required maxLength={60} />
         <Champ label="E-mail" name="email" type="email" autoComplete="email" required />

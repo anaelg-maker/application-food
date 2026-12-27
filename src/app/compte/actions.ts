@@ -24,6 +24,7 @@ function traduire(message: string) {
   if (message.includes("Email not confirmed")) return tt("Confirme d'abord ton e-mail grâce au lien reçu.");
   if (message.includes("Password should be")) return tt("Le mot de passe doit faire au moins 8 caractères.");
   if (message.includes("rate limit")) return tt("Trop de tentatives. Réessaie dans quelques minutes.");
+  if (message.includes("security purposes")) return tt("Attends une minute avant de redemander l'e-mail.");
   return tt("Une erreur est survenue. Réessaie.");
 }
 
@@ -58,15 +59,35 @@ export async function inscrire(_: EtatFormulaire, form: FormData): Promise<EtatF
     return { erreur: "Un compte existe déjà avec cet e-mail. Connecte-toi." };
   }
 
-  // Si Supabase demande de confirmer l'e-mail, il n'y a pas encore de session.
+  // Si Supabase demande de confirmer l'e-mail, il n'y a pas encore de session :
+  // on passe sur une vraie page « Va voir tes e-mails » (l'adresse reste dans un cookie d'une heure).
   if (!data.session) {
-    return {
-      message: tt(
-        "C'est presque fini : clique sur le lien qu'on vient de t'envoyer par e-mail pour activer ton compte. Tu ne le vois pas ? Regarde dans tes spams (courrier indésirable) : il y arrive parfois.",
-      ),
-    };
+    pot.set(COOKIE_INSCRIT, email, { httpOnly: true, sameSite: "lax", secure: true, path: "/", maxAge: 3600 });
+    redirect("/inscription/email");
   }
   redirect("/bienvenue");
+}
+
+const COOKIE_INSCRIT = "yummizy-inscrit";
+
+export async function emailEnAttente(): Promise<string | null> {
+  return (await cookies()).get(COOKIE_INSCRIT)?.value ?? null;
+}
+
+// « Je n'ai rien reçu » : renvoie l'e-mail d'activation à l'adresse de l'inscription.
+export async function renvoyerEmailActivation(_: EtatFormulaire): Promise<EtatFormulaire> {
+  if (!supabaseEstConfigure) return NON_CONFIGURE;
+  const email = await emailEnAttente();
+  if (!email) return { erreur: "On ne retrouve plus ton adresse. Recommence l'inscription, ou connecte-toi si ton compte est déjà activé." };
+  const origine = (await headers()).get("origin") ?? "";
+  const supabase = await creerClientServeur();
+  const { error } = await supabase.auth.resend({
+    type: "signup",
+    email,
+    options: { emailRedirectTo: `${origine}/auth/callback?suite=${encodeURIComponent("/bienvenue")}` },
+  });
+  if (error) return { erreur: traduire(error.message) };
+  return { message: tt("C'est renvoyé ! Regarde aussi dans tes spams.") };
 }
 
 export async function connecter(_: EtatFormulaire, form: FormData): Promise<EtatFormulaire> {
@@ -77,6 +98,11 @@ export async function connecter(_: EtatFormulaire, form: FormData): Promise<Etat
     email: String(form.get("email") ?? "").trim(),
     password: String(form.get("mot_de_passe") ?? ""),
   });
+  // Compte pas encore activé : on l'envoie sur la page qui explique quoi faire (et permet de renvoyer l'e-mail).
+  if (error?.message.includes("Email not confirmed")) {
+    (await cookies()).set(COOKIE_INSCRIT, String(form.get("email") ?? "").trim(), { httpOnly: true, sameSite: "lax", secure: true, path: "/", maxAge: 3600 });
+    redirect("/inscription/email");
+  }
   if (error) return { erreur: traduire(error.message) };
 
   // On retrouve la langue choisie sur un autre appareil.
@@ -255,4 +281,17 @@ export async function supprimerCompte(_: EtatFormulaire, form: FormData): Promis
   await supabase.auth.signOut();
   revalidatePath("/", "layout");
   redirect("/?compte=supprime");
+}
+
+// « Continuer avec Google » : Supabase renvoie l'adresse de la page Google, puis revient sur /auth/callback.
+export async function continuerAvecGoogle(form: FormData) {
+  if (!supabaseEstConfigure) return;
+  const suite = String(form.get("suite") ?? "/");
+  const origine = (await headers()).get("origin") ?? "";
+  const supabase = await creerClientServeur();
+  const { data, error } = await supabase.auth.signInWithOAuth({
+    provider: "google",
+    options: { redirectTo: `${origine}/auth/callback?suite=${encodeURIComponent(suite.startsWith("/") && !suite.startsWith("//") ? suite : "/")}` },
+  });
+  redirect(error || !data.url ? "/connexion?erreur=google" : data.url);
 }

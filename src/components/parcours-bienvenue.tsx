@@ -8,6 +8,7 @@ import { OBJECTIFS, ORIGINES, REGIMES, RESTRICTIONS } from "@/lib/libelles";
 import type { Profil } from "@/lib/profil";
 import { useT } from "@/i18n/client";
 import { insecable } from "@/lib/typo";
+import { CaseAccord } from "@/components/case-accord";
 
 const PUCE =
   "inline-flex min-h-11 items-center rounded-full border border-trait bg-carte px-4 text-sm font-medium peer-checked:border-sauge peer-checked:bg-sauge peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sauge";
@@ -103,15 +104,18 @@ export function ParcoursBienvenue({ profil }: { profil: Profil }) {
               <Puce key={r} name="regimes" value={r} libelle={t(REGIMES[r])} coche={profil.regimes.includes(r)} />
             ))}
           </div>
-          <label className="flex cursor-pointer items-start gap-3 rounded-xl bg-creme-fonce/60 p-3 text-sm">
-            <input type="checkbox" name="consentement_regimes" value="oui" defaultChecked={Boolean(profil.regimes_consentement_le)} className="mt-0.5 size-5 shrink-0 accent-sauge" />
-            <span>
-              {t("J'accepte que mes choix de régime soient enregistrés pour filtrer mes recettes. Personne d'autre ne les voit, et je peux les retirer à tout moment en décochant cette case.")}{" "}
-              <Link href="/confidentialite" target="_blank" className="font-medium text-sauge underline underline-offset-4">
-                {t("En savoir plus")}
-              </Link>
-            </span>
-          </label>
+          <CaseAccord
+            name="consentement_regimes"
+            pour="regimes"
+            coche={Boolean(profil.regimes_consentement_le)}
+            titre={t("Coche cette case pour enregistrer ton régime")}
+            titreOk={t("✓ Ton régime sera enregistré")}
+          >
+            {t("J'accepte que mes choix de régime soient enregistrés pour filtrer mes recettes. Personne d'autre ne les voit, et je peux les retirer à tout moment en décochant cette case.")}{" "}
+            <Link href="/confidentialite" target="_blank" className="font-medium text-sauge underline underline-offset-4">
+              {t("En savoir plus")}
+            </Link>
+          </CaseAccord>
           <p className="text-sm font-medium">{t("Ton objectif")}</p>
           <div className="-mt-2 flex flex-wrap gap-2">
             {[null, ...OBJECTIFS].map((o) => (
@@ -139,12 +143,15 @@ export function ParcoursBienvenue({ profil }: { profil: Profil }) {
               <Puce key={a} name="allergies" value={a} libelle={t(ALLERGENES[a])} coche={profil.allergies.includes(a)} />
             ))}
           </div>
-          <label className="flex cursor-pointer items-start gap-3 rounded-xl bg-creme-fonce/60 p-3 text-sm">
-            <input type="checkbox" name="consentement_allergies" value="oui" defaultChecked={Boolean(profil.allergies_consentement_le)} className="mt-0.5 size-5 shrink-0 accent-sauge" />
-            <span>
-              {t("J'accepte que mes allergies et intolérances soient enregistrées pour filtrer mes recettes. Personne d'autre ne les voit, et je peux les retirer à tout moment en décochant cette case.")}
-            </span>
-          </label>
+          <CaseAccord
+            name="consentement_allergies"
+            pour="allergies"
+            coche={Boolean(profil.allergies_consentement_le)}
+            titre={t("Coche cette case pour enregistrer tes allergies")}
+            titreOk={t("✓ Tes allergies seront enregistrées")}
+          >
+            {t("J'accepte que mes allergies et intolérances soient enregistrées pour filtrer mes recettes. Personne d'autre ne les voit, et je peux les retirer à tout moment en décochant cette case.")}
+          </CaseAccord>
           <p className="text-xs text-gris">{t("Les allergènes sont repérés à partir des ingrédients : vérifie toujours les étiquettes des produits.")}</p>
         </fieldset>
 
@@ -241,7 +248,7 @@ export function ParcoursBienvenue({ profil }: { profil: Profil }) {
         </div>
 
         {(alerte || etat.erreur) && (
-          <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm text-terracotta">
+          <p role="alert" className="rounded-xl border-2 border-sauge bg-sauge-clair px-4 py-3 text-sm font-semibold text-sauge-fonce">
             {alerte ?? t(etat.erreur!)}
           </p>
         )}

@@ -3,6 +3,7 @@ import { connecter } from "@/app/compte/actions";
 import { AvertissementSupabase } from "@/components/avertissement-supabase";
 import { Champ, Formulaire } from "@/components/formulaire";
 import { titreTraduit, traducteur } from "@/i18n/serveur";
+import { BoutonGoogle } from "@/components/bouton-google";
 
 export const generateMetadata = titreTraduit("Se connecter");
 
@@ -32,6 +33,12 @@ export default async function PageConnexion({ searchParams }: PageProps<"/connex
           </Link>
         </div>
       )}
+      {erreur === "google" && (
+        <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm text-terracotta">
+          {t("La connexion avec Google n'a pas marché. Réessaie, ou connecte-toi avec ton e-mail.")}
+        </p>
+      )}
+      <BoutonGoogle suite={typeof suite === "string" ? suite : "/"} />
       <Formulaire action={connecter} boutonTexte="Se connecter">
         <input type="hidden" name="suite" value={typeof suite === "string" ? suite : "/"} />
         <Champ label="E-mail" name="email" type="email" autoComplete="email" required />

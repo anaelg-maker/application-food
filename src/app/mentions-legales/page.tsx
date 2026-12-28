@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { EDITEUR, HEBERGEUR } from "@/lib/legal";
+import "server-only";
+import { editeur, HEBERGEUR } from "@/lib/legal";
 
 export const metadata: Metadata = {
   title: "Mentions légales",
@@ -11,6 +12,7 @@ const aCompleter = (valeur: string | null) => valeur ?? "[À compléter]";
 
 // En français seulement : obligation légale française (loi pour la confiance dans l'économie numérique).
 export default function PageMentionsLegales() {
+  const EDITEUR = editeur();
   return (
     <article
       lang="fr"

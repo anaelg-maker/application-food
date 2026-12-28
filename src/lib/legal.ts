@@ -1,15 +1,21 @@
 // Informations légales de l'éditeur (page /mentions-legales).
-// Les champs à null s'affichent « [À compléter] » : ils seront remplis avec l'accord d'anaël
-// une fois la micro-entreprise créée (SIRET attendu vers le 9 janvier 2027).
-export const EDITEUR = {
-  nom: null as string | null, // nom et prénom de l'entrepreneur individuel
-  statut: "Entrepreneur individuel (micro-entreprise)",
-  adresse: null as string | null,
-  siret: null as string | null,
-  telephone: null as string | null,
-  email: "contact@yummizy.com",
-  directeurPublication: null as string | null, // en général le même nom que l'éditeur
-};
+// Un champ vide s'affiche « [À compléter] ».
+// Le dépôt GitHub est public : le nom, l'adresse, le SIRET et le téléphone ne sont JAMAIS écrits ici.
+// Ils viennent des variables d'environnement Vercel (lues côté serveur, sans NEXT_PUBLIC_).
+// Après un changement dans Vercel, il faut redéployer pour que la page les prenne.
+const env = (nom: string) => process.env[nom]?.trim() || null;
+
+export function editeur() {
+  return {
+    nom: env("MENTIONS_NOM"), // nom et prénom de l'entrepreneur individuel
+    statut: "Entrepreneur individuel (micro-entreprise)",
+    adresse: env("MENTIONS_ADRESSE"),
+    siret: env("MENTIONS_SIRET"),
+    telephone: env("MENTIONS_TELEPHONE"),
+    email: "contact@yummizy.com",
+    directeurPublication: env("MENTIONS_DIRECTEUR_PUBLICATION"), // vide = même nom que l'éditeur
+  };
+}
 
 export const HEBERGEUR = {
   nom: "Vercel Inc.",

@@ -54,6 +54,7 @@ export default async function PageRecettes({ searchParams }: PageProps<"/">) {
     allergies: profil?.allergies,
     alimentsEvites: profil?.aliments_evites,
     cuisinesPreferees: profil?.cuisines_preferees,
+    equipements: profil?.equipements ?? null,
   };
   const trouvees = await chercherRecettes(filtresRecherche);
 

@@ -1,4 +1,5 @@
 import { NOM_APPLI } from "@/lib/appli";
+import { AFFILIATION_ACTIVE } from "@/lib/legal";
 import { tt } from "@/i18n/langues";
 import { titreTraduit, traducteur } from "@/i18n/serveur";
 
@@ -100,6 +101,17 @@ export default async function PageConfidentialite() {
           )}
         </p>
       </section>
+
+      {AFFILIATION_ACTIVE && (
+        <section className="flex flex-col gap-2">
+          <h2>{t("Quand tu commandes sur un drive")}</h2>
+          <p>
+            {t(
+              "Certains boutons « Commander » sont des liens affiliés : si tu passes commande, le magasin peut nous verser une petite commission, sans surcoût pour toi. Le lien indique seulement que tu viens de Yummizy. Ton profil, ton régime, tes allergies et ta liste ne sont jamais transmis au magasin ni au réseau d'affiliation.",
+            )}
+          </p>
+        </section>
+      )}
 
       <section className="flex flex-col gap-2">
         <h2>{t("Où elles sont stockées")}</h2>

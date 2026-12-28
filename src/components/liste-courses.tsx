@@ -3,6 +3,7 @@
 import { useEffect, useState, useTransition } from "react";
 import { rangerAuPlacard } from "@/app/placard/actions";
 import { formaterQuantite, type RayonCourses } from "@/lib/courses";
+import { AFFILIATION_ACTIVE } from "@/lib/legal";
 import { useLangue, useT } from "@/i18n/client";
 
 // Liste cochable. Les cases cochées sont gardées sur cet appareil, pour la semaine en cours.
@@ -119,6 +120,11 @@ export function ListeCourses({
           <p className="text-center text-xs text-gris">
             {t("Ta liste est copiée en même temps. Le panier rempli automatiquement arrivera plus tard.")}
           </p>
+          {AFFILIATION_ACTIVE && (
+            <p className="text-center text-xs text-gris">
+              {t("Yummizy peut toucher une petite commission sur ta commande, sans aucun surcoût pour toi.")}
+            </p>
+          )}
         </div>
       )}
       <div className="flex flex-wrap items-center justify-between gap-3">

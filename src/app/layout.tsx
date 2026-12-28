@@ -61,7 +61,18 @@ export default async function RootLayout({ children }: LayoutProps<"/">) {
             </Link>
           </div>
         </header>
-        <main className="mx-auto max-w-5xl px-4 pt-6 pb-28 md:pb-12">{children}</main>
+        <main className="mx-auto max-w-5xl px-4 pt-6 pb-8">{children}</main>
+        <footer className="mx-auto flex max-w-5xl flex-wrap justify-center gap-x-4 gap-y-1 px-4 pb-28 text-xs text-gris md:pb-8">
+          <Link href="/mentions-legales" className="underline-offset-4 hover:underline">
+            {t("Mentions légales")}
+          </Link>
+          <Link href="/confidentialite" className="underline-offset-4 hover:underline">
+            {t("Confidentialité")}
+          </Link>
+          <a href="mailto:contact@yummizy.com" className="underline-offset-4 hover:underline">
+            contact@yummizy.com
+          </a>
+        </footer>
         <NavigationBas />
         <ServiceWorker />
         <OuvertureNotification />

@@ -1,3 +1,4 @@
+import { besoinsDe, faisabilite, type Equipement } from "./equipement";
 import "server-only";
 import exemples from "../../data/recettes-exemple.json";
 import { allergenesDeLaRecette, contientAliment, type Allergene } from "./allergenes";
@@ -62,6 +63,7 @@ export type Filtres = {
   allergies?: Allergene[];
   alimentsEvites?: string[];
   cuisinesPreferees?: string[];
+  equipements?: Equipement[] | null;
 };
 
 const recettesExemple: Recette[] = (exemples as Omit<Recette, "temps_total_min" | "type_repas">[]).map((r) => ({
@@ -152,6 +154,7 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
   const titresFrancais = new Map(francaises.map((r) => [r.slug, r.titre]));
 
   const restrictions = filtres.restrictions ?? [];
+  const francaisesParSlug = new Map(francaises.map((r) => [r.slug, r]));
   return recettes
     .map((origine) => ({ origine, r: adapterRecette(origine, restrictions).recette }))
     .filter(({ origine, r }) => {
@@ -175,6 +178,10 @@ export async function chercherRecettes(filtres: Filtres): Promise<Recette[]> {
     if (filtres.origine && r.origine !== filtres.origine) return false;
     if (filtres.prixMax && r.cout_par_portion_euros > filtres.prixMax) return false;
     if (!compatible(origine, r, restrictions)) return false;
+    if (filtres.equipements) {
+      const fr = francaisesParSlug.get(r.slug) ?? r;
+      if (!faisabilite(besoinsDe(fr.titre, fr.etapes), filtres.equipements).faisable) return false;
+    }
     if (filtres.objectif && !r.regimes.includes(filtres.objectif)) return false;
     if (filtres.allergies?.length) {
       const presents = allergenesDeLaRecette(r.ingredients);

@@ -1,6 +1,7 @@
 import "server-only";
 import { cache } from "react";
 import { LISTE_ALLERGENES, type Allergene } from "./allergenes";
+import { EQUIPEMENTS, type Equipement } from "./equipement";
 import { RESTRICTIONS, type Objectif, type Restriction } from "./libelles";
 import { supabaseEstConfigure } from "./supabase/config";
 import { creerClientServeur } from "./supabase/server";
@@ -22,6 +23,8 @@ export type Profil = {
   aliments_evites: string[];
   cuisines_preferees: string[];
   prefere_bio: boolean;
+  // null : pas encore renseigné, toutes les recettes restent visibles.
+  equipements: Equipement[] | null;
 };
 
 export type Magasin = {
@@ -46,7 +49,7 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
 
   const { data, error } = await supabase
     .from("profils")
-    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal, magasin_osm_id, magasin_nom, magasin_enseigne, magasin_adresse, magasin_lat, magasin_lon, boucherie_osm_id, boucherie_nom, boucherie_adresse, allergies, allergies_consentement_le, aliments_evites, cuisines_preferees, prefere_bio")
+    .select("id, prenom, nb_personnes, budget_hebdo_euros, regimes, regimes_consentement_le, objectif, code_postal, magasin_osm_id, magasin_nom, magasin_enseigne, magasin_adresse, magasin_lat, magasin_lon, boucherie_osm_id, boucherie_nom, boucherie_adresse, allergies, allergies_consentement_le, aliments_evites, cuisines_preferees, prefere_bio, equipements")
     .eq("id", id)
     .maybeSingle();
   // Pas de ligne : le profil sera créé au premier enregistrement.
@@ -71,6 +74,9 @@ export const profilConnecte = cache(async (): Promise<Profil | null> => {
     aliments_evites: (data?.aliments_evites ?? []) as string[],
     cuisines_preferees: (data?.cuisines_preferees ?? []) as string[],
     prefere_bio: Boolean(data?.prefere_bio),
+    equipements: data?.equipements
+      ? (data.equipements as string[]).filter((e): e is Equipement => (EQUIPEMENTS as readonly string[]).includes(e))
+      : null,
     boucherie:
       data?.boucherie_osm_id && data.boucherie_nom
         ? { osm_id: data.boucherie_osm_id, nom: data.boucherie_nom, adresse: data.boucherie_adresse }

@@ -1,5 +1,6 @@
 "use server";
 
+import { EQUIPEMENTS, type Equipement } from "@/lib/equipement";
 import { COOKIE_LANGUE, estLangue, tt } from "@/i18n/langues";
 import { langueActuelle } from "@/i18n/serveur";
 import { cookies, headers } from "next/headers";
@@ -220,6 +221,14 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
     .filter((c) => c in ORIGINES)
     .slice(0, 20);
 
+  // Appareils : seulement si le formulaire les contient (le parcours de bienvenue ne les demande pas).
+  const equipements = form.has("equipements_formulaire")
+    ? form
+        .getAll("equipements")
+        .map(String)
+        .filter((e): e is Equipement => (EQUIPEMENTS as readonly string[]).includes(e))
+    : undefined;
+
   // On garde la date du premier accord, lue en base (jamais envoyée par le navigateur).
   const { data: actuel } = await supabase
     .from("profils")
@@ -246,6 +255,7 @@ export async function enregistrerProfil(_: EtatFormulaire, form: FormData): Prom
       aliments_evites: alimentsEvites,
       cuisines_preferees: cuisinesPreferees,
       prefere_bio: form.get("bio") === "oui",
+      ...(equipements ? { equipements } : {}),
       langue: await langueActuelle(),
     })
     .select("id");

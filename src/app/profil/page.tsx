@@ -1,3 +1,4 @@
+import { EQUIPEMENTS, LIBELLES_EQUIPEMENT } from "@/lib/equipement";
 import Link from "next/link";
 import { deconnecter, enregistrerProfil, supprimerCompte } from "@/app/compte/actions";
 import { Champ, Formulaire } from "@/components/formulaire";
@@ -198,6 +199,30 @@ export default async function PageProfil({ searchParams }: PageProps<"/profil">)
               ))}
           </div>
           </details>
+        </fieldset>
+
+        <fieldset className="flex flex-col gap-2">
+          <legend className="text-sm font-medium">{t("Ta cuisine : ce que tu as chez toi")}</legend>
+          <p className="text-sm text-gris">
+            {t("Décoche ce que tu n'as pas. Les recettes impossibles sans cet appareil seront cachées, et adaptées quand c'est possible.")}
+          </p>
+          <input type="hidden" name="equipements_formulaire" value="1" />
+          <div className="flex flex-wrap gap-2">
+            {EQUIPEMENTS.map((e) => (
+              <label key={e} className="cursor-pointer">
+                <input
+                  type="checkbox"
+                  name="equipements"
+                  value={e}
+                  defaultChecked={profil.equipements === null || profil.equipements.includes(e)}
+                  className="peer sr-only"
+                />
+                <span className="inline-flex min-h-11 items-center rounded-full border border-trait bg-carte px-4 text-sm font-medium peer-checked:border-sauge peer-checked:bg-sauge peer-checked:text-white peer-focus-visible:outline-3 peer-focus-visible:outline-offset-2 peer-focus-visible:outline-sauge">
+                  {t(LIBELLES_EQUIPEMENT[e])}
+                </span>
+              </label>
+            ))}
+          </div>
         </fieldset>
 
         <div className="grid grid-cols-2 gap-4">

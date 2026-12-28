@@ -1158,5 +1158,15 @@
  "Yaourt nature": "Naturjoghurt",
  "Yaourt végétal nature": "Pflanzlicher Naturjoghurt",
  "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy befindet sich in der Testphase. Bei Fragen zu deinen Daten: contact@yummizy.com.",
- "Dernière mise à jour : 28 décembre 2026": "Zuletzt aktualisiert: 28. Dezember 2026"
+ "Dernière mise à jour : 28 décembre 2026": "Zuletzt aktualisiert: 28. Dezember 2026",
+ "Air fryer": "Heißluftfritteuse",
+ "Attention : il faut un appareil que tu n'as pas indiqué dans ton profil ({appareils}).": "Achtung: Du brauchst ein Gerät, das du nicht in deinem Profil angegeben hast ({appareils}).",
+ "Décoche ce que tu n'as pas. Les recettes impossibles sans cet appareil seront cachées, et adaptées quand c'est possible.": "Wähle ab, was du nicht hast. Rezepte, die ohne dieses Gerät nicht möglich sind, werden ausgeblendet und nach Möglichkeit angepasst.",
+ "Four": "Backofen",
+ "Micro-ondes": "Mikrowelle",
+ "Mixeur ou blender": "Mixer oder Blender",
+ "Pas d'air fryer ? Fais-la au four : environ 20 °C de plus et quelques minutes de plus.": "Keine Heißluftfritteuse? Mach es im Backofen: ca. 20 °C mehr und ein paar Minuten länger.",
+ "Pas de four ? Fais-la au air fryer, si le plat rentre dans le panier : environ 20 °C de moins et 20 % de temps en moins, en surveillant la fin.": "Kein Backofen? Mach es in der Heißluftfritteuse, wenn das Gericht in den Korb passt: ca. 20 °C weniger und 20 % weniger Zeit, dabei das Ende im Auge behalten.",
+ "Pas de micro-ondes ? Fais-le à la casserole ou à la poêle, à feu doux.": "Keine Mikrowelle? Mach es im Topf oder in der Pfanne bei schwacher Hitze.",
+ "Ta cuisine : ce que tu as chez toi": "Deine Küche: Was du zu Hause hast"
 }

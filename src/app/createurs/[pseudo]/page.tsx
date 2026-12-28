@@ -41,6 +41,7 @@ export default async function PageCreateur({ params }: PageProps<"/createurs/[ps
             restrictions: profil.regimes,
             allergies: profil.allergies,
             alimentsEvites: profil.aliments_evites,
+            equipements: profil.equipements,
           })
         ).map((r) => r.slug),
       )

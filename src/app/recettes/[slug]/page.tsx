@@ -1,3 +1,4 @@
+import { besoinsDe, EQUIPEMENTS, faisabilite, LIBELLES_EQUIPEMENT } from "@/lib/equipement";
 import type { Metadata } from "next";
 import { gestesParEtape } from "@/lib/gestes";
 import { VoirGeste } from "@/components/voir-geste";
@@ -50,6 +51,11 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
   const allergenes = allergenesDeLaRecette(recette.ingredients);
   const alerte = allergenes.filter((a) => profil?.allergies.includes(a));
   const gestes = gestesParEtape(recette.etapes_fr ?? recette.etapes);
+  const besoins = besoinsDe(recette.titre, recette.etapes_fr ?? recette.etapes);
+  const cuisine = faisabilite(besoins, profil?.equipements ?? null);
+  const manquants = profil?.equipements
+    ? EQUIPEMENTS.filter((e) => besoins[e] && !profil.equipements!.includes(e))
+    : [];
 
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-6">
@@ -219,6 +225,21 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
           })}
         </p>
       )}
+
+      {!cuisine.faisable && manquants.length > 0 && (
+        <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm font-medium text-terracotta">
+          {t("Attention : il faut un appareil que tu n'as pas indiqué dans ton profil ({appareils}).", {
+            appareils: manquants.map((e) => t(LIBELLES_EQUIPEMENT[e]).toLowerCase()).join(", "),
+          })}
+        </p>
+      )}
+
+      {cuisine.faisable &&
+        cuisine.astuces.map((astuce) => (
+          <p key={astuce} className="rounded-xl bg-pousse-clair px-4 py-3 text-sm text-pousse-fonce">
+            {t(astuce)}
+          </p>
+        ))}
 
       {alerte.length > 0 && (
         <p role="alert" className="rounded-xl bg-terracotta-clair px-4 py-3 text-sm font-medium text-terracotta">

@@ -1158,5 +1158,15 @@
  "Yaourt nature": "Yogur natural",
  "Yaourt végétal nature": "Yogur vegetal natural",
  "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy está en fase de pruebas. Para cualquier pregunta sobre tus datos: contact@yummizy.com.",
- "Dernière mise à jour : 28 décembre 2026": "Última actualización: 28 de diciembre de 2026"
+ "Dernière mise à jour : 28 décembre 2026": "Última actualización: 28 de diciembre de 2026",
+ "Air fryer": "Freidora de aire",
+ "Attention : il faut un appareil que tu n'as pas indiqué dans ton profil ({appareils}).": "Atención: necesitas un electrodoméstico que no has indicado en tu perfil ({appareils}).",
+ "Décoche ce que tu n'as pas. Les recettes impossibles sans cet appareil seront cachées, et adaptées quand c'est possible.": "Desmarca lo que no tengas. Las recetas imposibles sin este electrodoméstico se ocultarán y se adaptarán cuando sea posible.",
+ "Four": "Horno",
+ "Micro-ondes": "Microondas",
+ "Mixeur ou blender": "Batidora o licuadora",
+ "Pas d'air fryer ? Fais-la au four : environ 20 °C de plus et quelques minutes de plus.": "¿Sin freidora de aire? Hazla al horno: unos 20 °C más y unos minutos más.",
+ "Pas de four ? Fais-la au air fryer, si le plat rentre dans le panier : environ 20 °C de moins et 20 % de temps en moins, en surveillant la fin.": "¿Sin horno? Hazla en la freidora de aire, si el recipiente cabe en la cesta: unos 20 °C menos y un 20 % menos de tiempo, vigilando al final.",
+ "Pas de micro-ondes ? Fais-le à la casserole ou à la poêle, à feu doux.": "¿Sin microondas? Hazlo en un cazo o en la sartén, a fuego lento.",
+ "Ta cuisine : ce que tu as chez toi": "Tu cocina: lo que tienes en casa"
 }

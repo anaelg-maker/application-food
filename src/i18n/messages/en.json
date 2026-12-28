@@ -1158,5 +1158,15 @@
  "Yaourt nature": "Plain yoghurt",
  "Yaourt végétal nature": "Plain plant-based yoghurt",
  "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy is in its testing phase. For any question about your data: contact@yummizy.com.",
- "Dernière mise à jour : 28 décembre 2026": "Last updated: 28 December 2026"
+ "Dernière mise à jour : 28 décembre 2026": "Last updated: 28 December 2026",
+ "Air fryer": "Air fryer",
+ "Attention : il faut un appareil que tu n'as pas indiqué dans ton profil ({appareils}).": "Warning: this requires an appliance you haven't listed in your profile ({appareils}).",
+ "Décoche ce que tu n'as pas. Les recettes impossibles sans cet appareil seront cachées, et adaptées quand c'est possible.": "Uncheck anything you don't have. Recipes that aren't possible without this appliance will be hidden, and adapted where possible.",
+ "Four": "Oven",
+ "Micro-ondes": "Microwave",
+ "Mixeur ou blender": "Mixer or blender",
+ "Pas d'air fryer ? Fais-la au four : environ 20 °C de plus et quelques minutes de plus.": "No air fryer? Cook it in the oven: about 20 °C higher and a few extra minutes.",
+ "Pas de four ? Fais-la au air fryer, si le plat rentre dans le panier : environ 20 °C de moins et 20 % de temps en moins, en surveillant la fin.": "No oven? Cook it in the air fryer if the dish fits in the basket: about 20 °C lower and 20% less time, keeping an eye on it near the end.",
+ "Pas de micro-ondes ? Fais-le à la casserole ou à la poêle, à feu doux.": "No microwave? Heat it in a saucepan or frying pan over a low heat.",
+ "Ta cuisine : ce que tu as chez toi": "Your kitchen: what you have at home"
 }

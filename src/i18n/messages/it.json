@@ -1158,5 +1158,15 @@
  "Yaourt nature": "Yogurt naturale",
  "Yaourt végétal nature": "Yogurt vegetale al naturale",
  "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy è in fase di test. Per qualsiasi domanda sui tuoi dati: contact@yummizy.com.",
- "Dernière mise à jour : 28 décembre 2026": "Ultimo aggiornamento: 28 dicembre 2026"
+ "Dernière mise à jour : 28 décembre 2026": "Ultimo aggiornamento: 28 dicembre 2026",
+ "Air fryer": "Friggitrice ad aria",
+ "Attention : il faut un appareil que tu n'as pas indiqué dans ton profil ({appareils}).": "Attenzione: serve un elettrodomestico che non hai indicato nel tuo profilo ({appareils}).",
+ "Décoche ce que tu n'as pas. Les recettes impossibles sans cet appareil seront cachées, et adaptées quand c'est possible.": "Deseleziona ciò che non hai. Le ricette impossibili senza questo elettrodomestico saranno nascoste e adattate quando possibile.",
+ "Four": "Forno",
+ "Micro-ondes": "Microonde",
+ "Mixeur ou blender": "Mixer o frullatore",
+ "Pas d'air fryer ? Fais-la au four : environ 20 °C de plus et quelques minutes de plus.": "Non hai la friggitrice ad aria? Falla al forno: circa 20 °C in più e qualche minuto in più.",
+ "Pas de four ? Fais-la au air fryer, si le plat rentre dans le panier : environ 20 °C de moins et 20 % de temps en moins, en surveillant la fin.": "Non hai il forno? Falla nella friggitrice ad aria, se il piatto entra nel cestello: circa 20 °C in meno e il 20% di tempo in meno, controllando verso la fine.",
+ "Pas de micro-ondes ? Fais-le à la casserole ou à la poêle, à feu doux.": "Non hai il microonde? Fallo in pentola o in padella, a fuoco lento.",
+ "Ta cuisine : ce que tu as chez toi": "La tua cucina: cosa hai a casa"
 }

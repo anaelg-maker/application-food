@@ -1032,7 +1032,7 @@
  "Ta position sert seulement à trouver les magasins proches. Elle n'est pas enregistrée.": "Your location is only used to find nearby stores. It isn't saved.",
  "Ta semaine est vide.": "Your week is empty.",
  "Tahiné": "Tahini",
- "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. [À compléter : durée de conservation des comptes inactifs, par exemple 3 ans.]": "For as long as your account exists. If you delete it, everything is erased immediately. [To be completed: retention period for inactive accounts, e.g. 3 years.]",
+ "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. Si tu ne te connectes pas pendant 3 ans, ton compte et toutes tes données sont supprimés.": "For as long as your account exists. If you delete it, everything is erased immediately. If you don't sign in for 3 years, your account and all your data are deleted.",
  "Temps": "Time",
  "tendre": "tender",
  "Tes allergies et intolérances": "Your allergies and intolerances",
@@ -1157,5 +1157,6 @@
  "Yaourt grec": "Greek yoghurt",
  "Yaourt nature": "Plain yoghurt",
  "Yaourt végétal nature": "Plain plant-based yoghurt",
- "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy is in its testing phase. For any question about your data: contact@yummizy.com."
+ "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy is in its testing phase. For any question about your data: contact@yummizy.com.",
+ "Dernière mise à jour : 28 décembre 2026": "Last updated: 28 December 2026"
 }

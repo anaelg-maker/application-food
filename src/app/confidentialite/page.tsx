@@ -59,7 +59,7 @@ export default async function PageConfidentialite() {
     <article className="mx-auto flex max-w-2xl flex-col gap-6 [&_h2]:font-titre [&_h2]:text-xl [&_h2]:font-extrabold [&_li]:ml-5 [&_li]:list-disc [&_p]:text-encre/90">
       <header>
         <h1 className="font-titre text-3xl font-extrabold">{t("Tes données et ta vie privée")}</h1>
-        <p className="mt-2 text-gris">{t("Dernière mise à jour : 25 décembre 2026")}</p>
+        <p className="mt-2 text-gris">{t("Dernière mise à jour : 28 décembre 2026")}</p>
       </header>
 
       <section className="flex flex-col gap-2">
@@ -110,7 +110,7 @@ export default async function PageConfidentialite() {
         <h2>{t("Combien de temps")}</h2>
         <p>
           {t(
-            "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. [À compléter : durée de conservation des comptes inactifs, par exemple 3 ans.]",
+            "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. Si tu ne te connectes pas pendant 3 ans, ton compte et toutes tes données sont supprimés.",
           )}
         </p>
       </section>

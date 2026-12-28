@@ -1032,7 +1032,7 @@
  "Ta position sert seulement à trouver les magasins proches. Elle n'est pas enregistrée.": "La tua posizione serve solo a trovare i negozi vicini. Non viene salvata.",
  "Ta semaine est vide.": "La tua settimana è vuota.",
  "Tahiné": "Tahina",
- "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. [À compléter : durée de conservation des comptes inactifs, par exemple 3 ans.]": "Finché il tuo account existe. Se lo elimini, tutto viene cancellato immediatamente. [Da completare: durata di conservazione degli account inattivi, ad esempio 3 anni.]",
+ "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. Si tu ne te connectes pas pendant 3 ans, ton compte et toutes tes données sont supprimés.": "Finché il tuo account esiste. Se lo elimini, tutto viene cancellato subito. Se non accedi per 3 anni, il tuo account e tutti i tuoi dati vengono eliminati.",
  "Temps": "Tempo",
  "tendre": "tenero",
  "Tes allergies et intolérances": "Le tue allergie e intolleranze",
@@ -1157,5 +1157,6 @@
  "Yaourt grec": "Yogurt greco",
  "Yaourt nature": "Yogurt naturale",
  "Yaourt végétal nature": "Yogurt vegetale al naturale",
- "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy è in fase di test. Per qualsiasi domanda sui tuoi dati: contact@yummizy.com."
+ "Yummizy est en phase de test. Pour toute question sur tes données : contact@yummizy.com.": "Yummizy è in fase di test. Per qualsiasi domanda sui tuoi dati: contact@yummizy.com.",
+ "Dernière mise à jour : 28 décembre 2026": "Ultimo aggiornamento: 28 dicembre 2026"
 }

@@ -1032,7 +1032,7 @@
  "Ta position sert seulement à trouver les magasins proches. Elle n'est pas enregistrée.": "Tu ubicación solo sirve para encontrar tiendas cercanas. No se guarda.",
  "Ta semaine est vide.": "Tu semana está vacía.",
  "Tahiné": "Tahini",
- "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. [À compléter : durée de conservation des comptes inactifs, par exemple 3 ans.]": "Mientras exista tu cuenta. Si la eliminas, todo se borra inmediatamente. [Por completar: tiempo de conservación de las cuentas inactivas, por ejemplo 3 años.]",
+ "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. Si tu ne te connectes pas pendant 3 ans, ton compte et toutes tes données sont supprimés.": "Mientras tu cuenta exista. Si la eliminas, todo se borra de inmediato. Si no inicias sesión durante 3 años, tu cuenta y todos tus datos se eliminan.",
  "Temps": "Tiempo",
  "tendre": "tierno",
  "Tes allergies et intolérances": "Tus alergias e intolerancias",
@@ -1161,5 +1161,6 @@
  "Mentions légales": "Aviso legal",
  "Yummizy peut toucher une petite commission sur ta commande, sans aucun surcoût pour toi.": "Yummizy puede recibir una pequeña comisión por tu pedido, sin ningún coste adicional para ti.",
  "Quand tu commandes sur un drive": "Cuando haces un pedido en un supermercado online",
- "Certains boutons « Commander » sont des liens affiliés : si tu passes commande, le magasin peut nous verser une petite commission, sans surcoût pour toi. Le lien indique seulement que tu viens de Yummizy. Ton profil, ton régime, tes allergies et ta liste ne sont jamais transmis au magasin ni au réseau d'affiliation.": "Algunos botones «Pedir» son enlaces de afiliado: si haces un pedido, la tienda puede pagarnos una pequeña comisión, sin coste adicional para ti. El enlace solo indica que vienes de Yummizy. Tu perfil, tu dieta, tus alergias y tu lista nunca se envían a la tienda ni a la red de afiliación."
+ "Certains boutons « Commander » sont des liens affiliés : si tu passes commande, le magasin peut nous verser une petite commission, sans surcoût pour toi. Le lien indique seulement que tu viens de Yummizy. Ton profil, ton régime, tes allergies et ta liste ne sont jamais transmis au magasin ni au réseau d'affiliation.": "Algunos botones «Pedir» son enlaces de afiliado: si haces un pedido, la tienda puede pagarnos una pequeña comisión, sin coste adicional para ti. El enlace solo indica que vienes de Yummizy. Tu perfil, tu dieta, tus alergias y tu lista nunca se envían a la tienda ni a la red de afiliación.",
+ "Dernière mise à jour : 28 décembre 2026": "Última actualización: 28 de diciembre de 2026"
 }

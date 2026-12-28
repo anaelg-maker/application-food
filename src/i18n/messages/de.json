@@ -1032,7 +1032,7 @@
  "Ta position sert seulement à trouver les magasins proches. Elle n'est pas enregistrée.": "Dein Standort wird nur genutzt, um nahegelegene Märkte zu finden. Er wird nicht gespeichert.",
  "Ta semaine est vide.": "Deine Woche ist leer.",
  "Tahiné": "Tahini",
- "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. [À compléter : durée de conservation des comptes inactifs, par exemple 3 ans.]": "Solange dein Konto besteht. Wenn du es löschst, wird alles sofort entfernt. [Noch zu ergänzen: Aufbewahrungsdauer inaktiver Konten, z. B. 3 Jahre.]",
+ "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. Si tu ne te connectes pas pendant 3 ans, ton compte et toutes tes données sont supprimés.": "Solange dein Konto besteht. Wenn du es löschst, wird alles sofort gelöscht. Wenn du dich 3 Jahre lang nicht anmeldest, werden dein Konto und alle deine Daten gelöscht.",
  "Temps": "Zeit",
  "tendre": "zart",
  "Tes allergies et intolérances": "Deine Allergien und Unverträglichkeiten",
@@ -1161,5 +1161,6 @@
  "Mentions légales": "Impressum",
  "Yummizy peut toucher une petite commission sur ta commande, sans aucun surcoût pour toi.": "Yummizy erhält eventuell eine kleine Provision für deine Bestellung, ohne Mehrkosten für dich.",
  "Quand tu commandes sur un drive": "Wenn du bei einem Online-Supermarkt bestellst",
- "Certains boutons « Commander » sont des liens affiliés : si tu passes commande, le magasin peut nous verser une petite commission, sans surcoût pour toi. Le lien indique seulement que tu viens de Yummizy. Ton profil, ton régime, tes allergies et ta liste ne sont jamais transmis au magasin ni au réseau d'affiliation.": "Manche „Bestellen“-Buttons sind Affiliate-Links: Wenn du bestellst, kann uns der Laden eine kleine Provision zahlen, ohne Mehrkosten für dich. Der Link zeigt nur, dass du von Yummizy kommst. Dein Profil, deine Ernährungsweise, deine Allergien und deine Liste werden nie an den Laden oder das Affiliate-Netzwerk weitergegeben."
+ "Certains boutons « Commander » sont des liens affiliés : si tu passes commande, le magasin peut nous verser une petite commission, sans surcoût pour toi. Le lien indique seulement que tu viens de Yummizy. Ton profil, ton régime, tes allergies et ta liste ne sont jamais transmis au magasin ni au réseau d'affiliation.": "Manche „Bestellen“-Buttons sind Affiliate-Links: Wenn du bestellst, kann uns der Laden eine kleine Provision zahlen, ohne Mehrkosten für dich. Der Link zeigt nur, dass du von Yummizy kommst. Dein Profil, deine Ernährungsweise, deine Allergien und deine Liste werden nie an den Laden oder das Affiliate-Netzwerk weitergegeben.",
+ "Dernière mise à jour : 28 décembre 2026": "Zuletzt aktualisiert: 28. Dezember 2026"
 }

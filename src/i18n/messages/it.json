@@ -1032,7 +1032,7 @@
  "Ta position sert seulement à trouver les magasins proches. Elle n'est pas enregistrée.": "La tua posizione serve solo a trovare i negozi vicini. Non viene salvata.",
  "Ta semaine est vide.": "La tua settimana è vuota.",
  "Tahiné": "Tahina",
- "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. [À compléter : durée de conservation des comptes inactifs, par exemple 3 ans.]": "Finché il tuo account existe. Se lo elimini, tutto viene cancellato immediatamente. [Da completare: durata di conservazione degli account inattivi, ad esempio 3 anni.]",
+ "Tant que ton compte existe. Si tu le supprimes, tout est effacé immédiatement. Si tu ne te connectes pas pendant 3 ans, ton compte et toutes tes données sont supprimés.": "Finché il tuo account esiste. Se lo elimini, tutto viene cancellato subito. Se non accedi per 3 anni, il tuo account e tutti i tuoi dati vengono eliminati.",
  "Temps": "Tempo",
  "tendre": "tenero",
  "Tes allergies et intolérances": "Le tue allergie e intolleranze",
@@ -1161,5 +1161,6 @@
  "Mentions légales": "Note legali",
  "Yummizy peut toucher une petite commission sur ta commande, sans aucun surcoût pour toi.": "Yummizy può ricevere una piccola commissione sul tuo ordine, senza alcun costo aggiuntivo per te.",
  "Quand tu commandes sur un drive": "Quando ordini su un supermercato online",
- "Certains boutons « Commander » sont des liens affiliés : si tu passes commande, le magasin peut nous verser une petite commission, sans surcoût pour toi. Le lien indique seulement que tu viens de Yummizy. Ton profil, ton régime, tes allergies et ta liste ne sont jamais transmis au magasin ni au réseau d'affiliation.": "Alcuni pulsanti «Ordina» sono link di affiliazione: se fai un ordine, il negozio può versarci una piccola commissione, senza costi aggiuntivi per te. Il link indica solo che arrivi da Yummizy. Il tuo profilo, la tua dieta, le tue allergie e la tua lista non vengono mai trasmessi al negozio né alla rete di affiliazione."
+ "Certains boutons « Commander » sont des liens affiliés : si tu passes commande, le magasin peut nous verser une petite commission, sans surcoût pour toi. Le lien indique seulement que tu viens de Yummizy. Ton profil, ton régime, tes allergies et ta liste ne sont jamais transmis au magasin ni au réseau d'affiliation.": "Alcuni pulsanti «Ordina» sono link di affiliazione: se fai un ordine, il negozio può versarci una piccola commissione, senza costi aggiuntivi per te. Il link indica solo che arrivi da Yummizy. Il tuo profilo, la tua dieta, le tue allergie e la tua lista non vengono mai trasmessi al negozio né alla rete di affiliazione.",
+ "Dernière mise à jour : 28 décembre 2026": "Ultimo aggiornamento: 28 dicembre 2026"
 }

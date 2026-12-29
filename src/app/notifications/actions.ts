@@ -3,6 +3,9 @@
 import { z } from "zod";
 import { supabaseEstConfigure } from "@/lib/supabase/config";
 import { creerClientServeur } from "@/lib/supabase/server";
+import { envoyerNotification } from "@/lib/notifications";
+import { tt } from "@/i18n/langues";
+import { traducteur } from "@/i18n/serveur";
 
 const Appareil = z.object({
   jeton: z.string().min(10).max(4096),
@@ -22,7 +25,16 @@ export async function enregistrerAppareil(jeton: string, plateforme: string): Pr
   const { error } = await supabase
     .from("appareils_notifications")
     .upsert({ ...appareil.data, utilisateur_id: utilisateurId, vu_le: new Date().toISOString() });
-  return { ok: !error };
+  if (error) return { ok: false };
+
+  // Message de bienvenue tout de suite : la personne voit que les rappels marchent.
+  const t = await traducteur();
+  await envoyerNotification(appareil.data.plateforme, appareil.data.jeton, {
+    titre: t(tt("Rappels activés ✅")),
+    texte: t(tt("Chaque dimanche matin, un petit message pour choisir tes recettes de la semaine.")),
+    lien: "/semaine",
+  }).catch(() => "erreur");
+  return { ok: true };
 }
 
 // Arrête les rappels sur ce téléphone.

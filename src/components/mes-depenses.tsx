@@ -3,6 +3,7 @@
 import { useActionState, useRef, useState } from "react";
 import { ajouterDepense, supprimerDepense, type EtatDepense } from "@/app/courses/depenses-actions";
 import { reduirePhoto } from "@/components/import-recette";
+import { CaseAccordIA, useAccordIA } from "@/components/accord-ia";
 import type { BilanDepenses } from "@/lib/depenses";
 import { formaterPrix } from "@/lib/libelles";
 import { useLangue, useT } from "@/i18n/client";
@@ -44,6 +45,7 @@ export function MesDepenses({ bilan, budget, iaActive }: { bilan: BilanDepenses;
   const [etat, envoyer, enCours] = useActionState<EtatDepense, FormData>(ajouterDepense, {});
   const [lecture, setLecture] = useState(false);
   const formulaireTicket = useRef<HTMLFormElement>(null);
+  const [accordIA, setAccordIA] = useAccordIA();
   const prix = (n: number) => formaterPrix(n, locale);
 
   return (
@@ -55,15 +57,18 @@ export function MesDepenses({ bilan, budget, iaActive }: { bilan: BilanDepenses;
       <JaugeDepenses bilan={bilan} budget={budget} />
 
       {iaActive && (
-        <form ref={formulaireTicket} action={envoyer}>
+        <form ref={formulaireTicket} action={envoyer} className="flex flex-col gap-2">
+          <CaseAccordIA accord={accordIA} onChange={setAccordIA} />
           <label
-            className={`flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-sauge px-5 text-center font-semibold text-white hover:bg-sauge-fonce ${enCours ? "pointer-events-none opacity-60" : ""}`}
+            aria-disabled={!accordIA}
+            className={`flex min-h-12 cursor-pointer items-center justify-center rounded-full bg-sauge px-5 text-center font-semibold text-white hover:bg-sauge-fonce ${enCours || !accordIA ? "pointer-events-none opacity-60" : ""}`}
           >
             {enCours && lecture ? t("L'IA lit ton ticket… (environ 10 s)") : t("📸 Photo de mon ticket")}
             <input
               type="file"
               accept="image/*"
               className="sr-only"
+              disabled={!accordIA}
               onChange={async (e) => {
                 const f = e.currentTarget.files?.[0];
                 if (!f) return;

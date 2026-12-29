@@ -3,6 +3,7 @@
 import { useActionState, useRef, useState } from "react";
 import { importerRecette, type EtatImport } from "@/app/mes-recettes/actions";
 import { useT } from "@/i18n/client";
+import { CaseAccordIA, useAccordIA } from "@/components/accord-ia";
 
 // Réduit la photo dans le navigateur (1600 px, JPEG) : envoi plus rapide et moins cher.
 export async function reduirePhoto(fichier: File): Promise<File> {
@@ -24,6 +25,7 @@ export function ImportRecette({ actif }: { actif: boolean }) {
   const [etat, envoyer, enCours] = useActionState<EtatImport, FormData>(importerRecette, {});
   const [nomPhoto, setNomPhoto] = useState<string | null>(null);
   const photoReduite = useRef<File | null>(null);
+  const [accordIA, setAccordIA] = useAccordIA();
   const t = useT();
 
   return (
@@ -66,9 +68,10 @@ export function ImportRecette({ actif }: { actif: boolean }) {
           }}
         />
       </label>
+      {actif && <CaseAccordIA accord={accordIA} onChange={setAccordIA} />}
       <button
         type="submit"
-        disabled={!actif || enCours}
+        disabled={!actif || enCours || !accordIA}
         className="min-h-12 rounded-full bg-sauge px-6 font-semibold text-white hover:bg-sauge-fonce disabled:opacity-60"
       >
         {enCours ? t("L'IA lit ta recette… (environ 20 s)") : t("Ajouter à mes recettes")}

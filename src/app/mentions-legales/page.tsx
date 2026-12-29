@@ -30,6 +30,7 @@ export default function PageMentionsLegales() {
         </p>
         <p>Adresse : {aCompleter(EDITEUR.adresse)}</p>
         <p>SIRET : {aCompleter(EDITEUR.siret)}</p>
+        {EDITEUR.rcs && <p>Immatriculation : {EDITEUR.rcs}</p>}
         <p>Téléphone : {aCompleter(EDITEUR.telephone)}</p>
         <p>
           E-mail :{" "}

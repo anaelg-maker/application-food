@@ -11,6 +11,7 @@ export function editeur() {
     statut: "Entrepreneur individuel (micro-entreprise)",
     adresse: env("MENTIONS_ADRESSE"),
     siret: env("MENTIONS_SIRET"),
+    rcs: env("MENTIONS_RCS"), // ex. « 123 456 789 R.C.S. Ville », affiché seulement s'il est rempli
     telephone: env("MENTIONS_TELEPHONE"),
     email: "contact@yummizy.com",
     directeurPublication: env("MENTIONS_DIRECTEUR_PUBLICATION"), // vide = même nom que l'éditeur

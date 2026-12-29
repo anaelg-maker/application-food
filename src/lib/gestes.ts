@@ -188,7 +188,8 @@ export const GESTES: Geste[] = [
     youtube: "IZ5b5kL6BPY",
     auteur: "L'atelier des Chefs",
     titre: tt("Réussir une béchamel"),
-    motif: /béchamel|\broux\b/i,
+    // « roux » seulement comme préparation (« un roux ») : pas le sucre roux.
+    motif: /béchamel|\b(un|le|ce|du|au) roux\b/i,
     conseils: [
       tt("Fais fondre le beurre, ajoute la même quantité de farine et remue 1 à 2 minutes sur feu moyen."),
       tt("Verse le lait froid petit à petit en fouettant sans arrêt : c'est ce qui évite les grumeaux."),
@@ -200,7 +201,8 @@ export const GESTES: Geste[] = [
     youtube: "HcxJkjJswPM",
     auteur: "L'atelier des Chefs",
     titre: tt("Pocher un œuf"),
-    motif: /poch[ée]/i,
+    // Il faut un œuf à côté : pas la « poche à douille ».
+    motif: /poch[ée](?! à)[^.]{0,20}œufs?|œufs?[^.]{0,20}poché/i,
     conseils: [
       tt("Eau frémissante (pas à gros bouillons) avec un trait de vinaigre, sans sel."),
       tt("Casse l'œuf dans une tasse, crée un léger tourbillon et fais-le glisser au centre."),

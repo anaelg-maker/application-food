@@ -24,6 +24,7 @@ export async function generateMetadata({ params }: PageProps<"/createurs/[pseudo
   return {
     title: titre,
     description,
+    alternates: { canonical: `/createurs/${encodeURIComponent(trouve.createur.pseudo)}` },
     openGraph: { title: `${titre} · ${NOM_APPLI}`, description, images: image ? [image] : undefined },
   };
 }

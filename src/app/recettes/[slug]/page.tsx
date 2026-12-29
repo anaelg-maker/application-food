@@ -12,7 +12,9 @@ import { ajouterALaSemaine, retirerDeLaSemaine } from "@/app/semaine/actions";
 import { BoutonEnvoi } from "@/components/bouton-semaine";
 import { profilConnecte } from "@/lib/profil";
 import { ALLERGENES, allergenesDeLaRecette } from "@/lib/allergenes";
+import { NOM_APPLI } from "@/lib/appli";
 import { formaterQuantite } from "@/lib/courses";
+import { donneesStructurees, enJsonLd } from "@/lib/donnees-structurees";
 import { pseudoCreateur, trouverRecette } from "@/lib/recettes";
 import { adapterRecette, compatible } from "@/lib/regimes";
 import { maSemaine } from "@/lib/semaine";
@@ -22,7 +24,16 @@ import { langueActuelle, traducteur } from "@/i18n/serveur";
 export async function generateMetadata({ params }: PageProps<"/recettes/[slug]">): Promise<Metadata> {
   const recette = await trouverRecette((await params).slug);
   const t = await traducteur();
-  return { title: recette?.titre ?? t("Recette introuvable") };
+  if (!recette) return { title: t("Recette introuvable") };
+  const { titre, description, slug, image_url: image } = recette;
+  const url = `/recettes/${encodeURIComponent(slug)}`;
+  return {
+    title: titre,
+    description,
+    alternates: { canonical: url },
+    openGraph: { type: "article", url, siteName: NOM_APPLI, title: titre, description, images: image ? [image] : undefined },
+    twitter: { card: "summary_large_image" },
+  };
 }
 
 
@@ -59,6 +70,10 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
 
   return (
     <article className="mx-auto flex max-w-2xl flex-col gap-6">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: enJsonLd(donneesStructurees(recette, { t, langue, locale, moyenne })) }}
+      />
       <Link href="/" className="inline-flex min-h-11 items-center gap-1 self-start text-sm font-medium text-gris hover:text-encre">
         <IconeRetour />
         {t("Toutes les recettes")}

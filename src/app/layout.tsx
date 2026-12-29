@@ -7,7 +7,7 @@ import { Logo } from "@/components/logo";
 import { NavigationBas, NavigationHaut } from "@/components/navigation";
 import { OuvertureNotification } from "@/components/rappels-notifications";
 import { ServiceWorker } from "@/components/service-worker";
-import { COULEUR_FOND, DESCRIPTION_APPLI, NOM_APPLI } from "@/lib/appli";
+import { COULEUR_FOND, DESCRIPTION_APPLI, NOM_APPLI, URL_SITE } from "@/lib/appli";
 import { FournisseurLangue } from "@/i18n/client";
 import { langueActuelle, messagesDe, traducteur } from "@/i18n/serveur";
 import "./globals.css";
@@ -18,6 +18,7 @@ const jakarta = Plus_Jakarta_Sans({ variable: "--font-jakarta", subsets: ["latin
 export async function generateMetadata(): Promise<Metadata> {
   const t = await traducteur();
   return {
+  metadataBase: new URL(URL_SITE),
   title: { default: NOM_APPLI, template: `%s · ${NOM_APPLI}` },
   description: t(DESCRIPTION_APPLI),
   applicationName: NOM_APPLI,

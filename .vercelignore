@@ -1,3 +1,6 @@
 # Les projets Android / iOS ne servent pas au site.
 mobile/android
 mobile/ios
+
+# Consignes pour Claude : ne servent pas au site.
+.claude

@@ -3,7 +3,7 @@ import type { CapacitorConfig } from "@capacitor/cli";
 // Les applis Android et iOS affichent le site en ligne dans une fenêtre plein écran :
 // chaque mise en ligne du site met aussi les applis à jour, sans repasser par les stores.
 // Voir mobile/README.md pour changer le nom, le logo ou l'adresse du site.
-const ADRESSE_SITE = "https://application-food-gwrs.vercel.app";
+const ADRESSE_SITE = "https://www.yummizy.com";
 
 const config: CapacitorConfig = {
   // Identifiant unique de l'appli dans les stores. ⚠️ Il ne pourra PLUS changer après la
@@ -18,6 +18,9 @@ const config: CapacitorConfig = {
     errorPath: "index.html",
   },
   backgroundColor: "#fff5e6",
+  // Permet au site de savoir qu'il tourne dans l'appli (ex. : cacher « Continuer avec Google »,
+  // que Google refuse dans les fenêtres d'appli).
+  appendUserAgent: "YummizyApp",
   android: { allowMixedContent: false },
   ios: { contentInset: "never", scrollEnabled: true },
   plugins: {

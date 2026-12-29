@@ -1,0 +1,63 @@
+# Envoie l'appli iPhone à Apple (TestFlight puis App Store). Lancement à la main :
+# onglet Actions > « Envoi App Store » > Run workflow.
+# Secrets à créer dans GitHub (Settings > Secrets and variables > Actions), JAMAIS dans le chat :
+#   APPLE_TEAM_ID   : identifiant d'équipe Apple (10 caractères, page Membership du compte développeur)
+#   ASC_KEY_ID      : identifiant de la clé API App Store Connect (rôle Admin)
+#   ASC_ISSUER_ID   : « Issuer ID » affiché au-dessus de la liste des clés
+#   ASC_KEY_P8      : contenu complet du fichier .p8 téléchargé (de -----BEGIN à END-----)
+# Xcode crée lui-même les certificats et profils (signature gérée dans le cloud par Apple).
+name: Envoi App Store
+
+on:
+  workflow_dispatch:
+
+jobs:
+  ios:
+    runs-on: macos-26
+    defaults: { run: { working-directory: mobile } }
+    steps:
+      - uses: actions/checkout@v5
+      - uses: maxim-lobanov/setup-xcode@v1
+        with: { xcode-version: latest-stable }
+      - uses: actions/setup-node@v5
+        with: { node-version: 24, cache: npm, cache-dependency-path: mobile/package-lock.json }
+      - run: npm ci
+      - run: npx cap sync ios
+      - name: Clé API App Store Connect
+        env: { ASC_KEY_P8: "${{ secrets.ASC_KEY_P8 }}" }
+        run: |
+          mkdir -p "$RUNNER_TEMP/cle"
+          printf '%s' "$ASC_KEY_P8" > "$RUNNER_TEMP/cle/AuthKey.p8"
+      - name: Fabriquer l'archive signée
+        run: >
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Release
+          -destination "generic/platform=iOS" -archivePath "$RUNNER_TEMP/Yummizy.xcarchive"
+          -allowProvisioningUpdates
+          -authenticationKeyPath "$RUNNER_TEMP/cle/AuthKey.p8"
+          -authenticationKeyID "${{ secrets.ASC_KEY_ID }}"
+          -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}"
+          DEVELOPMENT_TEAM="${{ secrets.APPLE_TEAM_ID }}"
+          CODE_SIGN_STYLE=Automatic
+          CURRENT_PROJECT_VERSION="${{ github.run_number }}"
+          archive
+      - name: Envoyer à App Store Connect
+        run: |
+          cat > "$RUNNER_TEMP/export.plist" <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>${{ secrets.APPLE_TEAM_ID }}</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath "$RUNNER_TEMP/Yummizy.xcarchive" \
+          -exportOptionsPlist "$RUNNER_TEMP/export.plist" -exportPath "$RUNNER_TEMP/export" \
+          -allowProvisioningUpdates \
+          -authenticationKeyPath "$RUNNER_TEMP/cle/AuthKey.p8" \
+          -authenticationKeyID "${{ secrets.ASC_KEY_ID }}" \
+          -authenticationKeyIssuerID "${{ secrets.ASC_ISSUER_ID }}"
+      - if: always()
+        run: rm -rf "$RUNNER_TEMP/cle"

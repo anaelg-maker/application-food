@@ -210,6 +210,11 @@ export async function origineDisponibles(): Promise<string[]> {
   return [...new Set(recettes.map((r) => r.origine))].sort();
 }
 
+// Adresses de toutes les recettes publiées, pour le plan du site.
+export async function tousLesSlugs(): Promise<string[]> {
+  return (await recettesFrancaises()).map((r) => r.slug);
+}
+
 export async function trouverRecette(slug: string): Promise<Recette | null> {
   const recettes = await toutesLesRecettes();
   return recettes.find((r) => r.slug === slug) ?? null;

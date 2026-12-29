@@ -1,0 +1,57 @@
+# Fabrication et envoi de l'appli iPhone avec Codemagic (gratuit : 500 minutes de Mac par mois).
+# Solution de secours si les Mac de GitHub Actions ne sont pas disponibles.
+# Dans Codemagic : Teams > Integrations > App Store Connect > ajouter la clé API sous le nom « Yummizy ».
+workflows:
+  verification-ios:
+    name: Vérifier la fabrication iPhone (sans signature)
+    instance_type: mac_mini_m2
+    max_build_duration: 40
+    environment:
+      xcode: 26.3
+      node: 24
+    triggering:
+      events: [push]
+      branch_patterns:
+        - pattern: main
+    when:
+      changeset:
+        includes: ["mobile/"]
+    scripts:
+      - name: Installer
+        working_directory: mobile
+        script: npm ci && npx cap sync ios
+      - name: Compiler pour le simulateur
+        working_directory: mobile
+        script: >
+          xcodebuild -project ios/App/App.xcodeproj -scheme App -configuration Debug
+          -sdk iphonesimulator -destination "generic/platform=iOS Simulator"
+          CODE_SIGNING_ALLOWED=NO build
+
+  envoi-app-store:
+    name: Envoyer à l'App Store (TestFlight)
+    instance_type: mac_mini_m2
+    max_build_duration: 60
+    integrations:
+      app_store_connect: Yummizy
+    environment:
+      xcode: 26.3
+      node: 24
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: com.yummizy.app
+    scripts:
+      - name: Installer
+        working_directory: mobile
+        script: npm ci && npx cap sync ios
+      - name: Profils de signature
+        script: xcode-project use-profiles --project mobile/ios/App/App.xcodeproj
+      - name: Fabriquer l'appli signée
+        script: >
+          xcode-project build-ipa --project mobile/ios/App/App.xcodeproj --scheme App
+          --archive-xcargs "CURRENT_PROJECT_VERSION=$((BUILD_NUMBER + 100))"
+    artifacts:
+      - build/ios/ipa/*.ipa
+    publishing:
+      app_store_connect:
+        auth: integration
+        submit_to_testflight: true

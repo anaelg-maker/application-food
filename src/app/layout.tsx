@@ -22,6 +22,8 @@ export async function generateMetadata(): Promise<Metadata> {
   title: { default: NOM_APPLI, template: `%s · ${NOM_APPLI}` },
   description: t(DESCRIPTION_APPLI),
   applicationName: NOM_APPLI,
+  // Preuve pour Google Search Console que le site est à nous : ne pas retirer.
+  verification: { google: "Tdgxq8VVxQqQ1Ee0TWjfph3ynrxGcj6AbaLImBcoVOY" },
   // Installé sur l'écran d'accueil d'un iPhone : plein écran, nom et icône de l'appli.
   // Icônes : src/app/icon.svg, favicon.ico et apple-icon.png (voir marque/README.md).
   appleWebApp: { capable: true, title: NOM_APPLI, statusBarStyle: "default" },

@@ -28,7 +28,7 @@ jobs:
           path: mobile/android/app/build/outputs/apk/debug/app-debug.apk
 
   ios:
-    runs-on: macos-15
+    runs-on: macos-15-intel
     timeout-minutes: 45
     defaults: { run: { working-directory: mobile } }
     steps:

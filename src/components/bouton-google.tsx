@@ -1,11 +1,13 @@
 import { continuerAvecGoogle } from "@/app/compte/actions";
 import { googleActive } from "@/lib/connexion-google";
 import { traducteur } from "@/i18n/serveur";
+import { headers } from "next/headers";
 
 // Bouton « Continuer avec Google » + séparateur « ou ». Rien n'est affiché tant que Google n'est pas activé.
 export async function BoutonGoogle({ suite = "/" }: { suite?: string }) {
-  const [active, t] = await Promise.all([googleActive(), traducteur()]);
-  if (!active) return null;
+  const [active, t, entetes] = await Promise.all([googleActive(), traducteur(), headers()]);
+  // Dans l'appli iPhone/Android, Google refuse la connexion (fenêtre d'appli) : on garde l'e-mail seul.
+  if (!active || entetes.get("user-agent")?.includes("YummizyApp")) return null;
   return (
     <div className="flex flex-col gap-4">
       <form action={continuerAvecGoogle}>

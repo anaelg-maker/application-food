@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDevelopmentRegion</key>
-	<string>en</string>
+	<string>fr</string>
 	<key>CFBundleDisplayName</key>
         <string>Yummizy</string>
 	<key>CFBundleExecutable</key>
@@ -31,13 +31,19 @@
 	<string>LaunchScreen</string>
 	<key>UIRequiredDeviceCapabilities</key>
 	<array>
-		<string>armv7</string>
+		<string>arm64</string>
 	</array>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>NSCameraUsageDescription</key>
+	<string>Yummizy utilise l'appareil photo seulement quand tu le demandes : pour prendre en photo une recette à ajouter ou ton ticket de caisse.</string>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Yummizy ouvre tes photos seulement quand tu choisis une image de recette ou de ticket à ajouter.</string>
+	<key>NSLocationWhenInUseUsageDescription</key>
+	<string>Yummizy utilise ta position pour trouver les magasins proches de chez toi. Elle n'est jamais enregistrée.</string>
 	<key>UISupportedInterfaceOrientations</key>
 	<array>
 		<string>UIInterfaceOrientationPortrait</string>
-		<string>UIInterfaceOrientationLandscapeLeft</string>
-		<string>UIInterfaceOrientationLandscapeRight</string>
 	</array>
 	<key>UISupportedInterfaceOrientations~ipad</key>
 	<array>

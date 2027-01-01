@@ -1,6 +1,6 @@
 import { NOM_APPLI, URL_SITE } from "./appli";
 import { formaterQuantite } from "./courses";
-import { libelleOrigine } from "./libelles";
+import { DIFFICULTES, libelleOrigine, REGIMES, TYPES_REPAS } from "./libelles";
 import type { Recette } from "./recettes";
 
 // Fiche de la recette au format schema.org, lue par Google (photo, temps, ingrédients…).
@@ -27,7 +27,10 @@ export function donneesStructurees(
     image: recette.image_url ? [new URL(recette.image_url, URL_SITE).href] : undefined,
     author: { "@type": "Organization", name: NOM_APPLI, url: URL_SITE },
     isBasedOn: recette.credit_source_url ?? undefined,
+    recipeCategory: t(TYPES_REPAS[recette.type_repas]),
     recipeCuisine: t(libelleOrigine(recette.origine)),
+    // Google demande de ne pas y répéter la catégorie ni la cuisine.
+    keywords: [DIFFICULTES[recette.difficulte], ...recette.regimes.map((r) => REGIMES[r])].map((mot) => t(mot)).join(", "),
     recipeYield: String(recette.portions),
     prepTime: `PT${recette.temps_preparation_min}M`,
     cookTime: `PT${recette.temps_cuisson_min}M`,
@@ -35,7 +38,7 @@ export function donneesStructurees(
     recipeIngredient: recette.ingredients.map((i) =>
       [formaterQuantite(i.quantite, i.unite, t, locale), t(i.nom)].filter(Boolean).join(" "),
     ),
-    recipeInstructions: recette.etapes.map((text) => ({ "@type": "HowToStep", text })),
+    recipeInstructions: recette.etapes.map((text, n) => ({ "@type": "HowToStep", text, url: `${url}#etape-${n + 1}` })),
     nutrition:
       recette.kcal_par_portion == null
         ? undefined

@@ -293,7 +293,7 @@ export default async function PageRecette({ params }: PageProps<"/recettes/[slug
         <h2 className="font-titre text-xl font-extrabold">{t("Étapes")}</h2>
         <ol className="mt-3 flex flex-col gap-4">
           {recette.etapes.map((etape, n) => (
-            <li key={n} className="flex gap-4">
+            <li key={n} id={`etape-${n + 1}`} className="flex scroll-mt-24 gap-4">
               <span className="flex size-8 shrink-0 items-center justify-center rounded-full bg-sauge font-semibold text-white">
                 {n + 1}
               </span>
